@@ -150,8 +150,8 @@ describe('Suite di Test BoxGames - Modulo NATIVO IMPOSTORE', () => {
   });
 
   // 14: Verifica esattezza numerica e integrità del dataset definitivo
-  test('14: Verifica esattezza numerica e integrità del dataset definitivo (2250 parole, 500 coppie, 11 categorie)', () => {
-    expect(WORDS_DATASET.length).toBeGreaterThanOrEqual(2250);
+  test('14: Verifica esattezza numerica e integrità del dataset definitivo (1974 parole, 500 coppie, 11 categorie)', () => {
+    expect(WORDS_DATASET.length).toBeGreaterThanOrEqual(1974);
     expect(QUESTIONS_DATASET.length).toBeGreaterThanOrEqual(500);
     expect(DEFAULT_CATEGORIES.length).toBe(11);
   });
@@ -301,6 +301,82 @@ describe('Suite di Test BoxGames - Modulo NATIVO IMPOSTORE', () => {
       ];
       const canImport = PlayersAdapter.canImportFromBoxGames(insufficient);
       expect(canImport.canImport).toBe(false);
+    });
+  });
+
+  // 26: Controllo qualità e integrità categoria 'Gli Sbandati'
+  describe('Categoria Gli Sbandati (Qualità editoriale e filtro esclusivo)', () => {
+    test('Filtro esclusivo: estrae unicamente parole appartenenti a sbandati', () => {
+      const selection = GameEngine.selectWord(WORDS_DATASET, ['sbandati'], []);
+      expect(selection.word).not.toBeNull();
+      expect(selection.word?.categoryId).toBe('sbandati');
+      expect(selection.word?.word).toBeDefined();
+      expect(selection.word?.hint).toBeDefined();
+    });
+
+    test('30+ estrazioni simulate con anti-ripetizione attiva e verifica indizi', () => {
+      const usedIds: string[] = [];
+      const extractedWords: string[] = [];
+      const players = ['Leo', 'Sara', 'Tommy', 'Bea', 'Fede'];
+
+      for (let i = 0; i < 35; i++) {
+        const selection = GameEngine.selectWord(WORDS_DATASET, ['sbandati'], usedIds);
+        expect(selection.word).not.toBeNull();
+        expect(selection.word?.categoryId).toBe('sbandati');
+        expect(selection.isExhausted).toBe(false);
+
+        const word = selection.word!;
+        expect(extractedWords).not.toContain(word.word.toLowerCase());
+        extractedWords.push(word.word.toLowerCase());
+        usedIds.push(word.id);
+
+        // Verifica assegnazione ruoli con parola e indizio
+        const roles = GameEngine.assignRoles(players, 1, {
+          mode: 'classic',
+          word: word.word,
+          hint: word.hint,
+          hintEnabled: true,
+        });
+
+        const normal = roles.filter((r) => !r.isImpostor);
+        const impostor = roles.find((r) => r.isImpostor);
+
+        expect(normal.every((p) => p.word === word.word)).toBe(true);
+        expect(impostor?.hint).toBe(word.hint);
+        expect(impostor?.word).toBeUndefined();
+      }
+
+      expect(extractedWords).toHaveLength(35);
+    });
+
+    test('Non contiene parole generiche o intrusive (Lavastoviglie, Groot, Albero)', () => {
+      const sbandatiWords = WORDS_DATASET.filter((w) => w.categoryId === 'sbandati');
+      const badTerms = ['lavastoviglie', 'groot'];
+      for (const w of sbandatiWords) {
+        expect(badTerms).not.toContain(w.word.toLowerCase());
+        expect(w.hint.toLowerCase()).not.toBe('albero');
+      }
+    });
+
+    test('Contiene le coppie iconiche editoriali previste per Gli Sbandati', () => {
+      const sbandatiWords = WORDS_DATASET.filter((w) => w.categoryId === 'sbandati');
+      const byWord = new Map(sbandatiWords.map((w) => [w.word.toLowerCase(), w.hint]));
+
+      expect(byWord.get('pusher')).toBe('Farmacista');
+      expect(byWord.get('preservativo')).toBe('Palloncino');
+      expect(byWord.get('sbirro')).toBe('Buttafuori');
+      expect(byWord.get('motel')).toBe('Ostello');
+      expect(byWord.get('amante')).toBe('Fidanzata');
+      expect(byWord.get('onlyfans')).toBe('Pornhub');
+      expect(byWord.get('sbronza')).toBe('Sonnolenza');
+      expect(byWord.get('scappatella')).toBe('Vacanza');
+      expect(byWord.get('kamasutra')).toBe('Ginnastica');
+      expect(byWord.get('tinder')).toBe('Badoo');
+      expect(byWord.get('ghosting')).toBe('Visualizzato');
+      expect(byWord.get('afterparty')).toBe('Alba');
+      expect(byWord.get('corna')).toBe('Cervo');
+      expect(byWord.get('etilometro')).toBe('Trombetta');
+      expect(byWord.get('kebab')).toBe('Cornetto');
     });
   });
 });

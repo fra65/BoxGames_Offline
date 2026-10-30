@@ -9000,4503 +9000,2847 @@
     "hint": "Ricerca"
   },
   {
-    "id": "sbandati_word_0001",
+    "id": "sbandati-0001",
     "categoryId": "sbandati",
-    "word": "Vodka",
-    "hint": "Shot"
+    "word": "Pusher",
+    "hint": "Farmacista"
   },
   {
-    "id": "sbandati_word_0002",
+    "id": "sbandati-0002",
     "categoryId": "sbandati",
-    "word": "Tequila",
-    "hint": "Sale"
-  },
-  {
-    "id": "sbandati_word_0003",
-    "categoryId": "sbandati",
-    "word": "Rum",
-    "hint": "Cola"
-  },
-  {
-    "id": "sbandati_word_0004",
-    "categoryId": "sbandati",
-    "word": "Gin",
-    "hint": "Tonica"
-  },
-  {
-    "id": "sbandati_word_0005",
-    "categoryId": "sbandati",
-    "word": "Whisky",
-    "hint": "Ghiaccio"
-  },
-  {
-    "id": "sbandati_word_0006",
-    "categoryId": "sbandati",
-    "word": "Birra",
-    "hint": "Schiuma"
-  },
-  {
-    "id": "sbandati_word_0007",
-    "categoryId": "sbandati",
-    "word": "Spritz",
-    "hint": "Aperitivo"
-  },
-  {
-    "id": "sbandati_word_0008",
-    "categoryId": "sbandati",
-    "word": "Prosecco",
-    "hint": "Brindisi"
-  },
-  {
-    "id": "sbandati_word_0009",
-    "categoryId": "sbandati",
-    "word": "Sambuca",
-    "hint": "Caffè"
-  },
-  {
-    "id": "sbandati_word_0010",
-    "categoryId": "sbandati",
-    "word": "Grappa",
-    "hint": "Digestivo"
-  },
-  {
-    "id": "sbandati_word_0011",
-    "categoryId": "sbandati",
-    "word": "Amaro",
-    "hint": "Finecena"
-  },
-  {
-    "id": "sbandati_word_0012",
-    "categoryId": "sbandati",
-    "word": "Limoncello",
-    "hint": "Limone"
-  },
-  {
-    "id": "sbandati_word_0013",
-    "categoryId": "sbandati",
-    "word": "Cocktail",
-    "hint": "Barman"
-  },
-  {
-    "id": "sbandati_word_0014",
-    "categoryId": "sbandati",
-    "word": "Shot",
-    "hint": "Bicchierino"
-  },
-  {
-    "id": "sbandati_word_0015",
-    "categoryId": "sbandati",
-    "word": "Sbronza",
-    "hint": "Sbornia"
-  },
-  {
-    "id": "sbandati_word_0016",
-    "categoryId": "sbandati",
-    "word": "Ubriaco",
-    "hint": "Sbandare"
-  },
-  {
-    "id": "sbandati_word_0017",
-    "categoryId": "sbandati",
-    "word": "Hangover",
-    "hint": "Malditesta"
-  },
-  {
-    "id": "sbandati_word_0018",
-    "categoryId": "sbandati",
-    "word": "Postumi",
-    "hint": "Nausea"
-  },
-  {
-    "id": "sbandati_word_0019",
-    "categoryId": "sbandati",
-    "word": "Discoteca",
+    "word": "Sbirro",
     "hint": "Buttafuori"
   },
   {
-    "id": "sbandati_word_0020",
+    "id": "sbandati-0003",
     "categoryId": "sbandati",
-    "word": "Buttafuori",
-    "hint": "Ingresso"
+    "word": "Preservativo",
+    "hint": "Palloncino"
   },
   {
-    "id": "sbandati_word_0021",
+    "id": "sbandati-0004",
     "categoryId": "sbandati",
-    "word": "DJ",
-    "hint": "Console"
+    "word": "Motel",
+    "hint": "Ostello"
   },
   {
-    "id": "sbandati_word_0022",
+    "id": "sbandati-0005",
     "categoryId": "sbandati",
-    "word": "Rave",
-    "hint": "Musica"
+    "word": "Amante",
+    "hint": "Fidanzata"
   },
   {
-    "id": "sbandati_word_0023",
+    "id": "sbandati-0006",
     "categoryId": "sbandati",
-    "word": "Festival",
-    "hint": "Palco"
+    "word": "OnlyFans",
+    "hint": "Pornhub"
   },
   {
-    "id": "sbandati_word_0024",
+    "id": "sbandati-0007",
     "categoryId": "sbandati",
-    "word": "Karaoke",
-    "hint": "Stonare"
+    "word": "Kamasutra",
+    "hint": "Ginnastica"
   },
   {
-    "id": "sbandati_word_0025",
+    "id": "sbandati-0008",
     "categoryId": "sbandati",
-    "word": "Aperitivo",
-    "hint": "Spritz"
+    "word": "Tinder",
+    "hint": "Badoo"
   },
   {
-    "id": "sbandati_word_0026",
+    "id": "sbandati-0009",
     "categoryId": "sbandati",
-    "word": "Apericena",
-    "hint": "Buffet"
+    "word": "Ghosting",
+    "hint": "Visualizzato"
   },
   {
-    "id": "sbandati_word_0027",
-    "categoryId": "sbandati",
-    "word": "Tavolata",
-    "hint": "Amici"
-  },
-  {
-    "id": "sbandati_word_0028",
-    "categoryId": "sbandati",
-    "word": "Brindisi",
-    "hint": "Calici"
-  },
-  {
-    "id": "sbandati_word_0029",
-    "categoryId": "sbandati",
-    "word": "Pre-serata",
-    "hint": "Preparativi"
-  },
-  {
-    "id": "sbandati_word_0030",
+    "id": "sbandati-0010",
     "categoryId": "sbandati",
     "word": "Afterparty",
     "hint": "Alba"
   },
   {
-    "id": "sbandati_word_0031",
+    "id": "sbandati-0011",
     "categoryId": "sbandati",
-    "word": "Tavolino",
-    "hint": "Prenotazione"
+    "word": "Corna",
+    "hint": "Cervo"
   },
   {
-    "id": "sbandati_word_0032",
-    "categoryId": "sbandati",
-    "word": "Privé",
-    "hint": "Divanetti"
-  },
-  {
-    "id": "sbandati_word_0033",
-    "categoryId": "sbandati",
-    "word": "Pista",
-    "hint": "Ballo"
-  },
-  {
-    "id": "sbandati_word_0034",
-    "categoryId": "sbandati",
-    "word": "Ballerino",
-    "hint": "Discoteca"
-  },
-  {
-    "id": "sbandati_word_0035",
-    "categoryId": "sbandati",
-    "word": "Trenino",
-    "hint": "Capodanno"
-  },
-  {
-    "id": "sbandati_word_0036",
-    "categoryId": "sbandati",
-    "word": "Limbo",
-    "hint": "Asta"
-  },
-  {
-    "id": "sbandati_word_0037",
-    "categoryId": "sbandati",
-    "word": "Serata",
-    "hint": "Sabato"
-  },
-  {
-    "id": "sbandati_word_0038",
-    "categoryId": "sbandati",
-    "word": "Hangar",
-    "hint": "Discoteca"
-  },
-  {
-    "id": "sbandati_word_0039",
-    "categoryId": "sbandati",
-    "word": "Boccale",
-    "hint": "Birra"
-  },
-  {
-    "id": "sbandati_word_0040",
-    "categoryId": "sbandati",
-    "word": "Bottiglia",
-    "hint": "Tappo"
-  },
-  {
-    "id": "sbandati_word_0041",
-    "categoryId": "sbandati",
-    "word": "Bicchiere",
-    "hint": "Brindisi"
-  },
-  {
-    "id": "sbandati_word_0042",
-    "categoryId": "sbandati",
-    "word": "Bicchierino",
-    "hint": "Shot"
-  },
-  {
-    "id": "sbandati_word_0043",
-    "categoryId": "sbandati",
-    "word": "Shaker",
-    "hint": "Cocktail"
-  },
-  {
-    "id": "sbandati_word_0044",
-    "categoryId": "sbandati",
-    "word": "Canotta",
-    "hint": "Festa"
-  },
-  {
-    "id": "sbandati_word_0045",
-    "categoryId": "sbandati",
-    "word": "Sottobicchiere",
-    "hint": "Bar"
-  },
-  {
-    "id": "sbandati_word_0046",
-    "categoryId": "sbandati",
-    "word": "Festa",
-    "hint": "Musica"
-  },
-  {
-    "id": "sbandati_word_0047",
-    "categoryId": "sbandati",
-    "word": "Coriandoli",
-    "hint": "Carnevale"
-  },
-  {
-    "id": "sbandati_word_0048",
-    "categoryId": "sbandati",
-    "word": "Paillettes",
-    "hint": "Discoteca"
-  },
-  {
-    "id": "sbandati_word_0049",
-    "categoryId": "sbandati",
-    "word": "Vomitare",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0050",
-    "categoryId": "sbandati",
-    "word": "Vomito",
-    "hint": "Sbornia"
-  },
-  {
-    "id": "sbandati_word_0051",
-    "categoryId": "sbandati",
-    "word": "Barcollare",
-    "hint": "Ubriaco"
-  },
-  {
-    "id": "sbandati_word_0052",
-    "categoryId": "sbandati",
-    "word": "Svenimento",
-    "hint": "Malore"
-  },
-  {
-    "id": "sbandati_word_0053",
-    "categoryId": "sbandati",
-    "word": "Sbornietta",
-    "hint": "Cocktail"
-  },
-  {
-    "id": "sbandati_word_0054",
-    "categoryId": "sbandati",
-    "word": "Superalcolico",
-    "hint": "Shot"
-  },
-  {
-    "id": "sbandati_word_0055",
-    "categoryId": "sbandati",
-    "word": "Abbiocco",
-    "hint": "Divano"
-  },
-  {
-    "id": "sbandati_word_0056",
-    "categoryId": "sbandati",
-    "word": "Collasso",
-    "hint": "Stanchezza"
-  },
-  {
-    "id": "sbandati_word_0057",
-    "categoryId": "sbandati",
-    "word": "Alcoltest",
-    "hint": "Palloncino"
-  },
-  {
-    "id": "sbandati_word_0058",
+    "id": "sbandati-0012",
     "categoryId": "sbandati",
     "word": "Etilometro",
-    "hint": "Controllo"
+    "hint": "Trombetta"
   },
   {
-    "id": "sbandati_word_0059",
+    "id": "sbandati-0013",
     "categoryId": "sbandati",
-    "word": "Sangria",
-    "hint": "Frutta"
+    "word": "Kebab",
+    "hint": "Cornetto"
   },
   {
-    "id": "sbandati_word_0060",
+    "id": "sbandati-0014",
     "categoryId": "sbandati",
-    "word": "Mojito",
-    "hint": "Menta"
+    "word": "Gin",
+    "hint": "Vodka"
   },
   {
-    "id": "sbandati_word_0061",
-    "categoryId": "sbandati",
-    "word": "Margarita",
-    "hint": "Tequila"
-  },
-  {
-    "id": "sbandati_word_0062",
-    "categoryId": "sbandati",
-    "word": "Martini",
-    "hint": "Oliva"
-  },
-  {
-    "id": "sbandati_word_0063",
+    "id": "sbandati-0015",
     "categoryId": "sbandati",
     "word": "Negroni",
-    "hint": "Gin"
+    "hint": "Americano"
   },
   {
-    "id": "sbandati_word_0064",
+    "id": "sbandati-0016",
     "categoryId": "sbandati",
-    "word": "Campari",
-    "hint": "Rosso"
+    "word": "Spritz",
+    "hint": "Campari"
   },
   {
-    "id": "sbandati_word_0065",
+    "id": "sbandati-0017",
     "categoryId": "sbandati",
-    "word": "Aperol",
-    "hint": "Arancione"
-  },
-  {
-    "id": "sbandati_word_0066",
-    "categoryId": "sbandati",
-    "word": "Cedrata",
-    "hint": "Bar"
-  },
-  {
-    "id": "sbandati_word_0067",
-    "categoryId": "sbandati",
-    "word": "Birretta",
-    "hint": "Amici"
-  },
-  {
-    "id": "sbandati_word_0068",
-    "categoryId": "sbandati",
-    "word": "Chupito",
-    "hint": "Shot"
-  },
-  {
-    "id": "sbandati_word_0069",
-    "categoryId": "sbandati",
-    "word": "Sigaretta",
-    "hint": "Accendino"
-  },
-  {
-    "id": "sbandati_word_0070",
-    "categoryId": "sbandati",
-    "word": "Tabacco",
-    "hint": "Cartina"
-  },
-  {
-    "id": "sbandati_word_0071",
-    "categoryId": "sbandati",
-    "word": "Cartina",
-    "hint": "Rollare"
-  },
-  {
-    "id": "sbandati_word_0072",
-    "categoryId": "sbandati",
-    "word": "Filtro",
-    "hint": "Sigaretta"
-  },
-  {
-    "id": "sbandati_word_0073",
-    "categoryId": "sbandati",
-    "word": "Accendino",
-    "hint": "Fiamma"
-  },
-  {
-    "id": "sbandati_word_0074",
-    "categoryId": "sbandati",
-    "word": "Posacenere",
-    "hint": "Cenere"
-  },
-  {
-    "id": "sbandati_word_0075",
-    "categoryId": "sbandati",
-    "word": "Cenere",
-    "hint": "Sigaretta"
-  },
-  {
-    "id": "sbandati_word_0076",
-    "categoryId": "sbandati",
-    "word": "Mozzicone",
-    "hint": "Posacenere"
-  },
-  {
-    "id": "sbandati_word_0077",
-    "categoryId": "sbandati",
-    "word": "Tiro",
-    "hint": "Fumo"
-  },
-  {
-    "id": "sbandati_word_0078",
-    "categoryId": "sbandati",
-    "word": "Boccata",
-    "hint": "Sigaretta"
-  },
-  {
-    "id": "sbandati_word_0079",
-    "categoryId": "sbandati",
-    "word": "Svapo",
-    "hint": "Vapore"
-  },
-  {
-    "id": "sbandati_word_0080",
-    "categoryId": "sbandati",
-    "word": "Vape",
-    "hint": "Liquido"
-  },
-  {
-    "id": "sbandati_word_0081",
-    "categoryId": "sbandati",
-    "word": "Nicotina",
-    "hint": "Dipendenza"
-  },
-  {
-    "id": "sbandati_word_0082",
-    "categoryId": "sbandati",
-    "word": "Puff",
-    "hint": "Svapo"
-  },
-  {
-    "id": "sbandati_word_0083",
-    "categoryId": "sbandati",
-    "word": "Pod",
-    "hint": "Sigaretta"
-  },
-  {
-    "id": "sbandati_word_0084",
-    "categoryId": "sbandati",
-    "word": "Coil",
-    "hint": "Resistenza"
-  },
-  {
-    "id": "sbandati_word_0085",
-    "categoryId": "sbandati",
-    "word": "Aroma",
-    "hint": "Liquido"
-  },
-  {
-    "id": "sbandati_word_0086",
-    "categoryId": "sbandati",
-    "word": "Vapore",
-    "hint": "Nuvola"
-  },
-  {
-    "id": "sbandati_word_0087",
-    "categoryId": "sbandati",
-    "word": "Nebbia",
-    "hint": "Vapore"
-  },
-  {
-    "id": "sbandati_word_0088",
-    "categoryId": "sbandati",
-    "word": "Fumatore",
-    "hint": "Accendino"
-  },
-  {
-    "id": "sbandati_word_0089",
-    "categoryId": "sbandati",
-    "word": "Drum",
-    "hint": "Cartina"
-  },
-  {
-    "id": "sbandati_word_0090",
-    "categoryId": "sbandati",
-    "word": "Rollare",
-    "hint": "Tabacco"
-  },
-  {
-    "id": "sbandati_word_0091",
-    "categoryId": "sbandati",
-    "word": "Pacchetto",
-    "hint": "Sigarette"
-  },
-  {
-    "id": "sbandati_word_0092",
-    "categoryId": "sbandati",
-    "word": "Stecca",
-    "hint": "Pacchetti"
-  },
-  {
-    "id": "sbandati_word_0093",
-    "categoryId": "sbandati",
-    "word": "Trinciato",
-    "hint": "Tabacco"
-  },
-  {
-    "id": "sbandati_word_0094",
-    "categoryId": "sbandati",
-    "word": "Narghilè",
-    "hint": "Carbone"
-  },
-  {
-    "id": "sbandati_word_0095",
-    "categoryId": "sbandati",
-    "word": "Bong",
-    "hint": "Fumo"
-  },
-  {
-    "id": "sbandati_word_0096",
-    "categoryId": "sbandati",
-    "word": "Spinello",
-    "hint": "Cartina"
-  },
-  {
-    "id": "sbandati_word_0097",
-    "categoryId": "sbandati",
-    "word": "Joint",
-    "hint": "Fumo"
-  },
-  {
-    "id": "sbandati_word_0098",
-    "categoryId": "sbandati",
-    "word": "Cannabis",
-    "hint": "Erba"
-  },
-  {
-    "id": "sbandati_word_0099",
-    "categoryId": "sbandati",
-    "word": "Hashish",
-    "hint": "Fumo"
-  },
-  {
-    "id": "sbandati_word_0100",
-    "categoryId": "sbandati",
-    "word": "Erba",
-    "hint": "Fumo"
-  },
-  {
-    "id": "sbandati_word_0101",
-    "categoryId": "sbandati",
-    "word": "Accensione",
-    "hint": "Accendino"
-  },
-  {
-    "id": "sbandati_word_0102",
-    "categoryId": "sbandati",
-    "word": "Brace",
-    "hint": "Cenere"
-  },
-  {
-    "id": "sbandati_word_0103",
-    "categoryId": "sbandati",
-    "word": "Tossire",
-    "hint": "Fumo"
-  },
-  {
-    "id": "sbandati_word_0104",
-    "categoryId": "sbandati",
-    "word": "Tosse",
-    "hint": "Fumatore"
-  },
-  {
-    "id": "sbandati_word_0105",
-    "categoryId": "sbandati",
-    "word": "Lattina",
-    "hint": "Bevanda"
-  },
-  {
-    "id": "sbandati_word_0106",
-    "categoryId": "sbandati",
-    "word": "Energy",
-    "hint": "Monster"
-  },
-  {
-    "id": "sbandati_word_0107",
-    "categoryId": "sbandati",
-    "word": "Monster",
-    "hint": "Artiglio"
-  },
-  {
-    "id": "sbandati_word_0108",
-    "categoryId": "sbandati",
-    "word": "Redbull",
-    "hint": "Ali"
-  },
-  {
-    "id": "sbandati_word_0109",
-    "categoryId": "sbandati",
-    "word": "Caffeina",
+    "word": "Shot",
     "hint": "Espresso"
   },
   {
-    "id": "sbandati_word_0110",
+    "id": "sbandati-0018",
     "categoryId": "sbandati",
-    "word": "Espresso",
-    "hint": "Bar"
+    "word": "Tequila",
+    "hint": "Mezcal"
   },
   {
-    "id": "sbandati_word_0111",
+    "id": "sbandati-0019",
     "categoryId": "sbandati",
-    "word": "Caffè",
-    "hint": "Sveglia"
+    "word": "Jägermeister",
+    "hint": "Amaro"
   },
   {
-    "id": "sbandati_word_0112",
+    "id": "sbandati-0020",
     "categoryId": "sbandati",
-    "word": "Decaffeinato",
-    "hint": "Caffè"
+    "word": "Prosecco",
+    "hint": "Champagne"
   },
   {
-    "id": "sbandati_word_0113",
+    "id": "sbandati-0021",
     "categoryId": "sbandati",
-    "word": "Moka",
-    "hint": "Fornello"
+    "word": "Sambuca",
+    "hint": "Grappa"
   },
   {
-    "id": "sbandati_word_0114",
+    "id": "sbandati-0022",
     "categoryId": "sbandati",
-    "word": "Capsula",
-    "hint": "Macchinetta"
+    "word": "Birra",
+    "hint": "Sidro"
   },
   {
-    "id": "sbandati_word_0115",
+    "id": "sbandati-0023",
     "categoryId": "sbandati",
-    "word": "Zucchero",
-    "hint": "Caffè"
+    "word": "Boccale",
+    "hint": "Calice"
   },
   {
-    "id": "sbandati_word_0116",
+    "id": "sbandati-0024",
     "categoryId": "sbandati",
-    "word": "Bustina",
-    "hint": "Tè"
+    "word": "Shaker",
+    "hint": "Borraccia"
   },
   {
-    "id": "sbandati_word_0117",
+    "id": "sbandati-0025",
     "categoryId": "sbandati",
-    "word": "Batteria",
-    "hint": "Carica"
+    "word": "Cocktail",
+    "hint": "Frullato"
   },
   {
-    "id": "sbandati_word_0118",
+    "id": "sbandati-0026",
     "categoryId": "sbandati",
-    "word": "Ricarica",
-    "hint": "Batteria"
+    "word": "Ghiaccio",
+    "hint": "Granita"
   },
   {
-    "id": "sbandati_word_0119",
+    "id": "sbandati-0027",
     "categoryId": "sbandati",
-    "word": "Usb",
-    "hint": "Caricatore"
+    "word": "Hangover",
+    "hint": "Influenza"
   },
   {
-    "id": "sbandati_word_0120",
+    "id": "sbandati-0028",
     "categoryId": "sbandati",
-    "word": "Preservativo",
-    "hint": "Protezione"
+    "word": "Sbronza",
+    "hint": "Sonnolenza"
   },
   {
-    "id": "sbandati_word_0121",
+    "id": "sbandati-0029",
     "categoryId": "sbandati",
-    "word": "Profilattico",
-    "hint": "Farmacia"
+    "word": "Blackout",
+    "hint": "Amnesia"
   },
   {
-    "id": "sbandati_word_0122",
+    "id": "sbandati-0030",
     "categoryId": "sbandati",
-    "word": "Viagra",
-    "hint": "Pillola"
+    "word": "Postumi",
+    "hint": "Emicrania"
   },
   {
-    "id": "sbandati_word_0123",
+    "id": "sbandati-0031",
     "categoryId": "sbandati",
-    "word": "Tanga",
+    "word": "Vomito",
+    "hint": "Coriandoli"
+  },
+  {
+    "id": "sbandati-0032",
+    "categoryId": "sbandati",
+    "word": "Alito",
+    "hint": "Fiato"
+  },
+  {
+    "id": "sbandati-0033",
+    "categoryId": "sbandati",
+    "word": "Bicchiere",
+    "hint": "Posacenere"
+  },
+  {
+    "id": "sbandati-0034",
+    "categoryId": "sbandati",
+    "word": "Bottiglia",
+    "hint": "Thermos"
+  },
+  {
+    "id": "sbandati-0035",
+    "categoryId": "sbandati",
+    "word": "Fiaschetta",
+    "hint": "Borraccia"
+  },
+  {
+    "id": "sbandati-0036",
+    "categoryId": "sbandati",
+    "word": "Brindisi",
+    "hint": "Applauso"
+  },
+  {
+    "id": "sbandati-0037",
+    "categoryId": "sbandati",
+    "word": "Dopocena",
+    "hint": "Prepartita"
+  },
+  {
+    "id": "sbandati-0038",
+    "categoryId": "sbandati",
+    "word": "Aperitivo",
+    "hint": "Merenda"
+  },
+  {
+    "id": "sbandati-0039",
+    "categoryId": "sbandati",
+    "word": "Locale",
+    "hint": "Circolo"
+  },
+  {
+    "id": "sbandati-0040",
+    "categoryId": "sbandati",
+    "word": "Discoteca",
+    "hint": "Palestra"
+  },
+  {
+    "id": "sbandati-0041",
+    "categoryId": "sbandati",
+    "word": "Privé",
+    "hint": "Salottino"
+  },
+  {
+    "id": "sbandati-0042",
+    "categoryId": "sbandati",
+    "word": "Guardaroba",
+    "hint": "Deposito"
+  },
+  {
+    "id": "sbandati-0043",
+    "categoryId": "sbandati",
+    "word": "Buttafuori",
+    "hint": "Vigilante"
+  },
+  {
+    "id": "sbandati-0044",
+    "categoryId": "sbandati",
+    "word": "Braccialetto",
+    "hint": "Manetta"
+  },
+  {
+    "id": "sbandati-0045",
+    "categoryId": "sbandati",
+    "word": "Ingresso",
+    "hint": "Pedaggio"
+  },
+  {
+    "id": "sbandati-0046",
+    "categoryId": "sbandati",
+    "word": "DJ",
+    "hint": "Autista"
+  },
+  {
+    "id": "sbandati-0047",
+    "categoryId": "sbandati",
+    "word": "Console",
+    "hint": "Cruscotto"
+  },
+  {
+    "id": "sbandati-0048",
+    "categoryId": "sbandati",
+    "word": "Strobo",
+    "hint": "Lampo"
+  },
+  {
+    "id": "sbandati-0049",
+    "categoryId": "sbandati",
+    "word": "Laser",
+    "hint": "Puntatore"
+  },
+  {
+    "id": "sbandati-0050",
+    "categoryId": "sbandati",
+    "word": "Taxi",
+    "hint": "Ambulanza"
+  },
+  {
+    "id": "sbandati-0051",
+    "categoryId": "sbandati",
+    "word": "Uber",
+    "hint": "Taxi"
+  },
+  {
+    "id": "sbandati-0052",
+    "categoryId": "sbandati",
+    "word": "Parcheggio",
+    "hint": "Camping"
+  },
+  {
+    "id": "sbandati-0053",
+    "categoryId": "sbandati",
+    "word": "Patente",
+    "hint": "Diploma"
+  },
+  {
+    "id": "sbandati-0054",
+    "categoryId": "sbandati",
+    "word": "Multa",
+    "hint": "Scontrino"
+  },
+  {
+    "id": "sbandati-0055",
+    "categoryId": "sbandati",
+    "word": "Autovelox",
+    "hint": "Fotografo"
+  },
+  {
+    "id": "sbandati-0056",
+    "categoryId": "sbandati",
+    "word": "Carabinieri",
+    "hint": "Vigili"
+  },
+  {
+    "id": "sbandati-0057",
+    "categoryId": "sbandati",
+    "word": "Questura",
+    "hint": "Segreteria"
+  },
+  {
+    "id": "sbandati-0058",
+    "categoryId": "sbandati",
+    "word": "Arresto",
+    "hint": "Sequestro"
+  },
+  {
+    "id": "sbandati-0059",
+    "categoryId": "sbandati",
+    "word": "Cella",
+    "hint": "Spogliatoio"
+  },
+  {
+    "id": "sbandati-0060",
+    "categoryId": "sbandati",
+    "word": "Manette",
+    "hint": "Bracciali"
+  },
+  {
+    "id": "sbandati-0061",
+    "categoryId": "sbandati",
+    "word": "Interrogatorio",
+    "hint": "Colloquio"
+  },
+  {
+    "id": "sbandati-0062",
+    "categoryId": "sbandati",
+    "word": "Denuncia",
+    "hint": "Recensione"
+  },
+  {
+    "id": "sbandati-0063",
+    "categoryId": "sbandati",
+    "word": "Perquisizione",
+    "hint": "Trasloco"
+  },
+  {
+    "id": "sbandati-0064",
+    "categoryId": "sbandati",
+    "word": "Verbale",
+    "hint": "Pagella"
+  },
+  {
+    "id": "sbandati-0065",
+    "categoryId": "sbandati",
+    "word": "Avvocato",
+    "hint": "Commercialista"
+  },
+  {
+    "id": "sbandati-0066",
+    "categoryId": "sbandati",
+    "word": "Giudice",
+    "hint": "Arbitro"
+  },
+  {
+    "id": "sbandati-0067",
+    "categoryId": "sbandati",
+    "word": "Tribunale",
+    "hint": "Teatro"
+  },
+  {
+    "id": "sbandati-0068",
+    "categoryId": "sbandati",
+    "word": "Cauzione",
+    "hint": "Caparra"
+  },
+  {
+    "id": "sbandati-0069",
+    "categoryId": "sbandati",
+    "word": "Fuga",
+    "hint": "Maratona"
+  },
+  {
+    "id": "sbandati-0070",
+    "categoryId": "sbandati",
+    "word": "Latitante",
+    "hint": "Turista"
+  },
+  {
+    "id": "sbandati-0071",
+    "categoryId": "sbandati",
+    "word": "Ricercato",
+    "hint": "Influencer"
+  },
+  {
+    "id": "sbandati-0072",
+    "categoryId": "sbandati",
+    "word": "Alibi",
+    "hint": "Scusa"
+  },
+  {
+    "id": "sbandati-0073",
+    "categoryId": "sbandati",
+    "word": "Telecamera",
+    "hint": "Citofono"
+  },
+  {
+    "id": "sbandati-0074",
+    "categoryId": "sbandati",
+    "word": "Gossip",
+    "hint": "Telegiornale"
+  },
+  {
+    "id": "sbandati-0075",
+    "categoryId": "sbandati",
+    "word": "Spia",
+    "hint": "Talpa"
+  },
+  {
+    "id": "sbandati-0076",
+    "categoryId": "sbandati",
+    "word": "Talpa",
+    "hint": "Infiltrato"
+  },
+  {
+    "id": "sbandati-0077",
+    "categoryId": "sbandati",
+    "word": "Tradimento",
+    "hint": "Colpo"
+  },
+  {
+    "id": "sbandati-0078",
+    "categoryId": "sbandati",
+    "word": "Scappatella",
+    "hint": "Vacanza"
+  },
+  {
+    "id": "sbandati-0079",
+    "categoryId": "sbandati",
+    "word": "Geloso",
+    "hint": "Detective"
+  },
+  {
+    "id": "sbandati-0080",
+    "categoryId": "sbandati",
+    "word": "Gelosia",
+    "hint": "Paranoia"
+  },
+  {
+    "id": "sbandati-0081",
+    "categoryId": "sbandati",
+    "word": "Ex",
+    "hint": "Collega"
+  },
+  {
+    "id": "sbandati-0082",
+    "categoryId": "sbandati",
+    "word": "Fidanzamento",
+    "hint": "Contratto"
+  },
+  {
+    "id": "sbandati-0083",
+    "categoryId": "sbandati",
+    "word": "Matrimonio",
+    "hint": "Funerale"
+  },
+  {
+    "id": "sbandati-0084",
+    "categoryId": "sbandati",
+    "word": "Divorzio",
+    "hint": "Licenziamento"
+  },
+  {
+    "id": "sbandati-0085",
+    "categoryId": "sbandati",
+    "word": "Suocera",
+    "hint": "Professoressa"
+  },
+  {
+    "id": "sbandati-0086",
+    "categoryId": "sbandati",
+    "word": "Suocero",
+    "hint": "Preside"
+  },
+  {
+    "id": "sbandati-0087",
+    "categoryId": "sbandati",
+    "word": "Cognato",
+    "hint": "Coinquilino"
+  },
+  {
+    "id": "sbandati-0088",
+    "categoryId": "sbandati",
+    "word": "Bomboniera",
+    "hint": "Souvenir"
+  },
+  {
+    "id": "sbandati-0089",
+    "categoryId": "sbandati",
+    "word": "Confetti",
+    "hint": "Popcorn"
+  },
+  {
+    "id": "sbandati-0090",
+    "categoryId": "sbandati",
+    "word": "Bouquet",
+    "hint": "Mazzo"
+  },
+  {
+    "id": "sbandati-0091",
+    "categoryId": "sbandati",
+    "word": "Anello",
+    "hint": "Manetta"
+  },
+  {
+    "id": "sbandati-0092",
+    "categoryId": "sbandati",
+    "word": "Proposta",
+    "hint": "Colloquio"
+  },
+  {
+    "id": "sbandati-0093",
+    "categoryId": "sbandati",
+    "word": "Nozze",
+    "hint": "Festa"
+  },
+  {
+    "id": "sbandati-0094",
+    "categoryId": "sbandati",
+    "word": "Addio",
+    "hint": "Celibato"
+  },
+  {
+    "id": "sbandati-0095",
+    "categoryId": "sbandati",
+    "word": "Nubilato",
+    "hint": "Pigiama"
+  },
+  {
+    "id": "sbandati-0096",
+    "categoryId": "sbandati",
+    "word": "Sposo",
+    "hint": "Testimone"
+  },
+  {
+    "id": "sbandati-0097",
+    "categoryId": "sbandati",
+    "word": "Sposa",
+    "hint": "Regina"
+  },
+  {
+    "id": "sbandati-0098",
+    "categoryId": "sbandati",
+    "word": "Prete",
+    "hint": "DJ"
+  },
+  {
+    "id": "sbandati-0099",
+    "categoryId": "sbandati",
+    "word": "Confessionale",
+    "hint": "Cabina"
+  },
+  {
+    "id": "sbandati-0100",
+    "categoryId": "sbandati",
+    "word": "Benedizione",
+    "hint": "Autografo"
+  },
+  {
+    "id": "sbandati-0101",
+    "categoryId": "sbandati",
+    "word": "Battesimo",
+    "hint": "Inaugurazione"
+  },
+  {
+    "id": "sbandati-0102",
+    "categoryId": "sbandati",
+    "word": "Catering",
+    "hint": "Mensa"
+  },
+  {
+    "id": "sbandati-0103",
+    "categoryId": "sbandati",
+    "word": "Buffet",
+    "hint": "Assalto"
+  },
+  {
+    "id": "sbandati-0104",
+    "categoryId": "sbandati",
+    "word": "Ristorante",
+    "hint": "Mensa"
+  },
+  {
+    "id": "sbandati-0105",
+    "categoryId": "sbandati",
+    "word": "Cameriere",
+    "hint": "Buttafuori"
+  },
+  {
+    "id": "sbandati-0106",
+    "categoryId": "sbandati",
+    "word": "Chef",
+    "hint": "Chimico"
+  },
+  {
+    "id": "sbandati-0107",
+    "categoryId": "sbandati",
+    "word": "Conto",
+    "hint": "Sentenza"
+  },
+  {
+    "id": "sbandati-0108",
+    "categoryId": "sbandati",
+    "word": "Mancia",
+    "hint": "Tangente"
+  },
+  {
+    "id": "sbandati-0109",
+    "categoryId": "sbandati",
+    "word": "Scontrino",
+    "hint": "Biglietto"
+  },
+  {
+    "id": "sbandati-0110",
+    "categoryId": "sbandati",
+    "word": "Menu",
+    "hint": "Listino"
+  },
+  {
+    "id": "sbandati-0111",
+    "categoryId": "sbandati",
+    "word": "Prenotazione",
+    "hint": "Convocazione"
+  },
+  {
+    "id": "sbandati-0112",
+    "categoryId": "sbandati",
+    "word": "Kebabbaro",
+    "hint": "Paninaro"
+  },
+  {
+    "id": "sbandati-0113",
+    "categoryId": "sbandati",
+    "word": "Paninaro",
+    "hint": "Macellaio"
+  },
+  {
+    "id": "sbandati-0114",
+    "categoryId": "sbandati",
+    "word": "Lasagna",
+    "hint": "Matrimonio"
+  },
+  {
+    "id": "sbandati-0115",
+    "categoryId": "sbandati",
+    "word": "Wasabi",
+    "hint": "Dentifricio"
+  },
+  {
+    "id": "sbandati-0116",
+    "categoryId": "sbandati",
+    "word": "Peperoncino",
+    "hint": "Dinamite"
+  },
+  {
+    "id": "sbandati-0117",
+    "categoryId": "sbandati",
+    "word": "Gastroenterite",
+    "hint": "Hangover"
+  },
+  {
+    "id": "sbandati-0118",
+    "categoryId": "sbandati",
+    "word": "Dissenteria",
+    "hint": "Maratona"
+  },
+  {
+    "id": "sbandati-0119",
+    "categoryId": "sbandati",
+    "word": "Bagno",
+    "hint": "Confessionale"
+  },
+  {
+    "id": "sbandati-0120",
+    "categoryId": "sbandati",
+    "word": "Water",
+    "hint": "Trono"
+  },
+  {
+    "id": "sbandati-0121",
+    "categoryId": "sbandati",
+    "word": "Bidet",
+    "hint": "Fontana"
+  },
+  {
+    "id": "sbandati-0122",
+    "categoryId": "sbandati",
+    "word": "Scopino",
+    "hint": "Spazzolino"
+  },
+  {
+    "id": "sbandati-0123",
+    "categoryId": "sbandati",
+    "word": "Scarico",
+    "hint": "Applauso"
+  },
+  {
+    "id": "sbandati-0124",
+    "categoryId": "sbandati",
+    "word": "Lavandino",
+    "hint": "Abbeveratoio"
+  },
+  {
+    "id": "sbandati-0125",
+    "categoryId": "sbandati",
+    "word": "Sauna",
+    "hint": "Forno"
+  },
+  {
+    "id": "sbandati-0126",
+    "categoryId": "sbandati",
+    "word": "Accappatoio",
+    "hint": "Mantello"
+  },
+  {
+    "id": "sbandati-0127",
+    "categoryId": "sbandati",
+    "word": "Asciugamano",
+    "hint": "Bandiera"
+  },
+  {
+    "id": "sbandati-0128",
+    "categoryId": "sbandati",
+    "word": "Sapone",
+    "hint": "Lubrificante"
+  },
+  {
+    "id": "sbandati-0129",
+    "categoryId": "sbandati",
+    "word": "Deodorante",
+    "hint": "Profumo"
+  },
+  {
+    "id": "sbandati-0130",
+    "categoryId": "sbandati",
+    "word": "Collutorio",
+    "hint": "Limoncello"
+  },
+  {
+    "id": "sbandati-0131",
+    "categoryId": "sbandati",
+    "word": "Rasoio",
+    "hint": "Tagliaerba"
+  },
+  {
+    "id": "sbandati-0132",
+    "categoryId": "sbandati",
+    "word": "Ceretta",
+    "hint": "Tortura"
+  },
+  {
+    "id": "sbandati-0133",
+    "categoryId": "sbandati",
+    "word": "Rossetto",
+    "hint": "Pennarello"
+  },
+  {
+    "id": "sbandati-0134",
+    "categoryId": "sbandati",
+    "word": "Mascara",
+    "hint": "Vernice"
+  },
+  {
+    "id": "sbandati-0135",
+    "categoryId": "sbandati",
+    "word": "Fondotinta",
+    "hint": "Stucco"
+  },
+  {
+    "id": "sbandati-0136",
+    "categoryId": "sbandati",
+    "word": "Cipria",
+    "hint": "Farina"
+  },
+  {
+    "id": "sbandati-0137",
+    "categoryId": "sbandati",
+    "word": "Profumo",
+    "hint": "Insetticida"
+  },
+  {
+    "id": "sbandati-0138",
+    "categoryId": "sbandati",
+    "word": "Tacchi",
+    "hint": "Trampoli"
+  },
+  {
+    "id": "sbandati-0139",
+    "categoryId": "sbandati",
+    "word": "Minigonna",
+    "hint": "Cintura"
+  },
+  {
+    "id": "sbandati-0140",
+    "categoryId": "sbandati",
+    "word": "Cravatta",
+    "hint": "Guinzaglio"
+  },
+  {
+    "id": "sbandati-0141",
+    "categoryId": "sbandati",
+    "word": "Camicia",
+    "hint": "Camice"
+  },
+  {
+    "id": "sbandati-0142",
+    "categoryId": "sbandati",
+    "word": "Smoking",
+    "hint": "Pigiama"
+  },
+  {
+    "id": "sbandati-0143",
+    "categoryId": "sbandati",
+    "word": "Mutande",
+    "hint": "Costume"
+  },
+  {
+    "id": "sbandati-0144",
+    "categoryId": "sbandati",
+    "word": "Reggiseno",
+    "hint": "Fionda"
+  },
+  {
+    "id": "sbandati-0145",
+    "categoryId": "sbandati",
+    "word": "Lingerie",
+    "hint": "Armatura"
+  },
+  {
+    "id": "sbandati-0146",
+    "categoryId": "sbandati",
+    "word": "Perizoma",
     "hint": "Filo"
   },
   {
-    "id": "sbandati_word_0124",
-    "categoryId": "sbandati",
-    "word": "Perizoma",
-    "hint": "Mutande"
-  },
-  {
-    "id": "sbandati_word_0125",
-    "categoryId": "sbandati",
-    "word": "Reggiseno",
-    "hint": "Spalline"
-  },
-  {
-    "id": "sbandati_word_0126",
-    "categoryId": "sbandati",
-    "word": "Slip",
-    "hint": "Intimo"
-  },
-  {
-    "id": "sbandati_word_0127",
+    "id": "sbandati-0147",
     "categoryId": "sbandati",
     "word": "Boxer",
-    "hint": "Mutande"
+    "hint": "Pugile"
   },
   {
-    "id": "sbandati_word_0128",
+    "id": "sbandati-0148",
     "categoryId": "sbandati",
-    "word": "Mutandine",
-    "hint": "Intimo"
+    "word": "Pigiama",
+    "hint": "Uniforme"
   },
   {
-    "id": "sbandati_word_0129",
+    "id": "sbandati-0149",
     "categoryId": "sbandati",
-    "word": "Lingerie",
-    "hint": "Intimo"
+    "word": "Bikini",
+    "hint": "Museruola"
   },
   {
-    "id": "sbandati_word_0130",
+    "id": "sbandati-0150",
     "categoryId": "sbandati",
-    "word": "Nudo",
-    "hint": "Vestiti"
+    "word": "Costume",
+    "hint": "Travestimento"
   },
   {
-    "id": "sbandati_word_0131",
+    "id": "sbandati-0151",
     "categoryId": "sbandati",
-    "word": "Topless",
-    "hint": "Spiaggia"
+    "word": "Maschera",
+    "hint": "Passamontagna"
   },
   {
-    "id": "sbandati_word_0132",
+    "id": "sbandati-0152",
+    "categoryId": "sbandati",
+    "word": "Parrucca",
+    "hint": "Casco"
+  },
+  {
+    "id": "sbandati-0153",
+    "categoryId": "sbandati",
+    "word": "Tanga",
+    "hint": "Francobollo"
+  },
+  {
+    "id": "sbandati-0154",
+    "categoryId": "sbandati",
+    "word": "Bacio",
+    "hint": "Timbro"
+  },
+  {
+    "id": "sbandati-0155",
+    "categoryId": "sbandati",
+    "word": "Limonare",
+    "hint": "Assaggiare"
+  },
+  {
+    "id": "sbandati-0156",
+    "categoryId": "sbandati",
+    "word": "Flirt",
+    "hint": "Trattativa"
+  },
+  {
+    "id": "sbandati-0157",
+    "categoryId": "sbandati",
+    "word": "Corteggiamento",
+    "hint": "Colloquio"
+  },
+  {
+    "id": "sbandati-0158",
+    "categoryId": "sbandati",
+    "word": "Appuntamento",
+    "hint": "Interrogatorio"
+  },
+  {
+    "id": "sbandati-0159",
+    "categoryId": "sbandati",
+    "word": "Match",
+    "hint": "Pareggio"
+  },
+  {
+    "id": "sbandati-0160",
+    "categoryId": "sbandati",
+    "word": "Swipe",
+    "hint": "Scorrimento"
+  },
+  {
+    "id": "sbandati-0161",
+    "categoryId": "sbandati",
+    "word": "Superlike",
+    "hint": "Applauso"
+  },
+  {
+    "id": "sbandati-0162",
+    "categoryId": "sbandati",
+    "word": "Bio",
+    "hint": "Curriculum"
+  },
+  {
+    "id": "sbandati-0163",
+    "categoryId": "sbandati",
+    "word": "Selfie",
+    "hint": "Fototessera"
+  },
+  {
+    "id": "sbandati-0164",
+    "categoryId": "sbandati",
+    "word": "Catfish",
+    "hint": "Travestimento"
+  },
+  {
+    "id": "sbandati-0165",
+    "categoryId": "sbandati",
+    "word": "Follower",
+    "hint": "Pedinatore"
+  },
+  {
+    "id": "sbandati-0166",
+    "categoryId": "sbandati",
+    "word": "Influencer",
+    "hint": "Venditore"
+  },
+  {
+    "id": "sbandati-0167",
+    "categoryId": "sbandati",
+    "word": "Creator",
+    "hint": "Regista"
+  },
+  {
+    "id": "sbandati-0168",
+    "categoryId": "sbandati",
+    "word": "DM",
+    "hint": "Pizzino"
+  },
+  {
+    "id": "sbandati-0169",
+    "categoryId": "sbandati",
+    "word": "Screenshot",
+    "hint": "Prova"
+  },
+  {
+    "id": "sbandati-0170",
+    "categoryId": "sbandati",
+    "word": "Visualizzato",
+    "hint": "Ignorato"
+  },
+  {
+    "id": "sbandati-0171",
+    "categoryId": "sbandati",
+    "word": "Bloccato",
+    "hint": "Bandito"
+  },
+  {
+    "id": "sbandati-0172",
+    "categoryId": "sbandati",
+    "word": "Notifica",
+    "hint": "Allarme"
+  },
+  {
+    "id": "sbandati-0173",
+    "categoryId": "sbandati",
+    "word": "Vocale",
+    "hint": "Sermone"
+  },
+  {
+    "id": "sbandati-0174",
+    "categoryId": "sbandati",
+    "word": "Ban",
+    "hint": "Espulsione"
+  },
+  {
+    "id": "sbandati-0175",
+    "categoryId": "sbandati",
+    "word": "Like",
+    "hint": "Applauso"
+  },
+  {
+    "id": "sbandati-0176",
+    "categoryId": "sbandati",
+    "word": "Dislike",
+    "hint": "Fischio"
+  },
+  {
+    "id": "sbandati-0177",
+    "categoryId": "sbandati",
+    "word": "Meme",
+    "hint": "Barzelletta"
+  },
+  {
+    "id": "sbandati-0178",
+    "categoryId": "sbandati",
+    "word": "Sticker",
+    "hint": "Tatuaggio"
+  },
+  {
+    "id": "sbandati-0179",
+    "categoryId": "sbandati",
+    "word": "TikTok",
+    "hint": "Karaoke"
+  },
+  {
+    "id": "sbandati-0180",
+    "categoryId": "sbandati",
+    "word": "Instagram",
+    "hint": "Vetrina"
+  },
+  {
+    "id": "sbandati-0181",
+    "categoryId": "sbandati",
+    "word": "Snapchat",
+    "hint": "Polaroid"
+  },
+  {
+    "id": "sbandati-0182",
+    "categoryId": "sbandati",
+    "word": "Satispay",
+    "hint": "Bancomat"
+  },
+  {
+    "id": "sbandati-0183",
+    "categoryId": "sbandati",
+    "word": "PayPal",
+    "hint": "Portafoglio"
+  },
+  {
+    "id": "sbandati-0184",
+    "categoryId": "sbandati",
+    "word": "Bonifico",
+    "hint": "Regalo"
+  },
+  {
+    "id": "sbandati-0185",
+    "categoryId": "sbandati",
+    "word": "Contanti",
+    "hint": "Gettoni"
+  },
+  {
+    "id": "sbandati-0186",
+    "categoryId": "sbandati",
+    "word": "Bancomat",
+    "hint": "Distributore"
+  },
+  {
+    "id": "sbandati-0187",
+    "categoryId": "sbandati",
+    "word": "POS",
+    "hint": "Telecomando"
+  },
+  {
+    "id": "sbandati-0188",
+    "categoryId": "sbandati",
+    "word": "IBAN",
+    "hint": "Targa"
+  },
+  {
+    "id": "sbandati-0189",
+    "categoryId": "sbandati",
+    "word": "Prestito",
+    "hint": "Favore"
+  },
+  {
+    "id": "sbandati-0190",
+    "categoryId": "sbandati",
+    "word": "Debito",
+    "hint": "Promessa"
+  },
+  {
+    "id": "sbandati-0191",
+    "categoryId": "sbandati",
+    "word": "Creditore",
+    "hint": "Esattore"
+  },
+  {
+    "id": "sbandati-0192",
+    "categoryId": "sbandati",
+    "word": "Mutuo",
+    "hint": "Condanna"
+  },
+  {
+    "id": "sbandati-0193",
+    "categoryId": "sbandati",
+    "word": "Asta",
+    "hint": "Mercatino"
+  },
+  {
+    "id": "sbandati-0194",
+    "categoryId": "sbandati",
+    "word": "Scommessa",
+    "hint": "Previsione"
+  },
+  {
+    "id": "sbandati-0195",
+    "categoryId": "sbandati",
+    "word": "Poker",
+    "hint": "Bugiardo"
+  },
+  {
+    "id": "sbandati-0196",
+    "categoryId": "sbandati",
+    "word": "Bluff",
+    "hint": "Recita"
+  },
+  {
+    "id": "sbandati-0197",
+    "categoryId": "sbandati",
+    "word": "Allin",
+    "hint": "Suicidio"
+  },
+  {
+    "id": "sbandati-0198",
+    "categoryId": "sbandati",
+    "word": "Jackpot",
+    "hint": "Eredità"
+  },
+  {
+    "id": "sbandati-0199",
+    "categoryId": "sbandati",
+    "word": "Slot",
+    "hint": "Lavatrice"
+  },
+  {
+    "id": "sbandati-0200",
+    "categoryId": "sbandati",
+    "word": "Roulette",
+    "hint": "Bussola"
+  },
+  {
+    "id": "sbandati-0201",
+    "categoryId": "sbandati",
+    "word": "Blackjack",
+    "hint": "Setteemezzo"
+  },
+  {
+    "id": "sbandati-0202",
+    "categoryId": "sbandati",
+    "word": "Fiches",
+    "hint": "Caramelle"
+  },
+  {
+    "id": "sbandati-0203",
+    "categoryId": "sbandati",
+    "word": "Mazzo",
+    "hint": "Fascicolo"
+  },
+  {
+    "id": "sbandati-0204",
+    "categoryId": "sbandati",
+    "word": "Jolly",
+    "hint": "Impostore"
+  },
+  {
+    "id": "sbandati-0205",
+    "categoryId": "sbandati",
+    "word": "Asso",
+    "hint": "Campione"
+  },
+  {
+    "id": "sbandati-0206",
+    "categoryId": "sbandati",
+    "word": "Barare",
+    "hint": "Copiare"
+  },
+  {
+    "id": "sbandati-0207",
+    "categoryId": "sbandati",
+    "word": "Truffa",
+    "hint": "Affare"
+  },
+  {
+    "id": "sbandati-0208",
+    "categoryId": "sbandati",
+    "word": "Fregatura",
+    "hint": "Regalo"
+  },
+  {
+    "id": "sbandati-0209",
+    "categoryId": "sbandati",
+    "word": "Falso",
+    "hint": "Contraffatto"
+  },
+  {
+    "id": "sbandati-0210",
+    "categoryId": "sbandati",
+    "word": "Tarocco",
+    "hint": "Originale"
+  },
+  {
+    "id": "sbandati-0211",
+    "categoryId": "sbandati",
+    "word": "Contrabbando",
+    "hint": "Souvenir"
+  },
+  {
+    "id": "sbandati-0212",
+    "categoryId": "sbandati",
+    "word": "Banconota",
+    "hint": "Fotocopia"
+  },
+  {
+    "id": "sbandati-0213",
+    "categoryId": "sbandati",
+    "word": "Portafoglio",
+    "hint": "Pochette"
+  },
+  {
+    "id": "sbandati-0214",
+    "categoryId": "sbandati",
+    "word": "Borsello",
+    "hint": "Marsupio"
+  },
+  {
+    "id": "sbandati-0215",
+    "categoryId": "sbandati",
+    "word": "Marsupio",
+    "hint": "Cintura"
+  },
+  {
+    "id": "sbandati-0216",
+    "categoryId": "sbandati",
+    "word": "Zaino",
+    "hint": "Valigia"
+  },
+  {
+    "id": "sbandati-0217",
+    "categoryId": "sbandati",
+    "word": "Aeroporto",
+    "hint": "Supermercato"
+  },
+  {
+    "id": "sbandati-0218",
+    "categoryId": "sbandati",
+    "word": "Dogana",
+    "hint": "Portineria"
+  },
+  {
+    "id": "sbandati-0219",
+    "categoryId": "sbandati",
+    "word": "Minibar",
+    "hint": "Farmacia"
+  },
+  {
+    "id": "sbandati-0220",
+    "categoryId": "sbandati",
+    "word": "Roomservice",
+    "hint": "Deliveroo"
+  },
+  {
+    "id": "sbandati-0221",
+    "categoryId": "sbandati",
+    "word": "Suite",
+    "hint": "Monolocale"
+  },
+  {
+    "id": "sbandati-0222",
+    "categoryId": "sbandati",
+    "word": "Receptionist",
+    "hint": "Portiere"
+  },
+  {
+    "id": "sbandati-0223",
+    "categoryId": "sbandati",
+    "word": "Campeggio",
+    "hint": "Festival"
+  },
+  {
+    "id": "sbandati-0224",
+    "categoryId": "sbandati",
+    "word": "Jacuzzi",
+    "hint": "Pentola"
+  },
+  {
+    "id": "sbandati-0225",
+    "categoryId": "sbandati",
+    "word": "Animatore",
+    "hint": "Clown"
+  },
+  {
+    "id": "sbandati-0226",
+    "categoryId": "sbandati",
+    "word": "Abbronzatura",
+    "hint": "Ruggine"
+  },
+  {
+    "id": "sbandati-0227",
+    "categoryId": "sbandati",
+    "word": "Scottatura",
+    "hint": "Arrosto"
+  },
+  {
+    "id": "sbandati-0228",
+    "categoryId": "sbandati",
+    "word": "Narghilè",
+    "hint": "Aspirapolvere"
+  },
+  {
+    "id": "sbandati-0229",
+    "categoryId": "sbandati",
+    "word": "Sigaretta",
+    "hint": "Cannuccia"
+  },
+  {
+    "id": "sbandati-0230",
+    "categoryId": "sbandati",
+    "word": "Drum",
+    "hint": "Sigaro"
+  },
+  {
+    "id": "sbandati-0231",
+    "categoryId": "sbandati",
+    "word": "Tabacco",
+    "hint": "Origano"
+  },
+  {
+    "id": "sbandati-0232",
+    "categoryId": "sbandati",
+    "word": "Accendino",
+    "hint": "Lanciafiamme"
+  },
+  {
+    "id": "sbandati-0233",
+    "categoryId": "sbandati",
+    "word": "Fiammifero",
+    "hint": "Stuzzicadenti"
+  },
+  {
+    "id": "sbandati-0234",
+    "categoryId": "sbandati",
+    "word": "Posacenere",
+    "hint": "Ciotola"
+  },
+  {
+    "id": "sbandati-0235",
+    "categoryId": "sbandati",
+    "word": "Svapo",
+    "hint": "Nebulizzatore"
+  },
+  {
+    "id": "sbandati-0236",
+    "categoryId": "sbandati",
+    "word": "Vape",
+    "hint": "Pennarello"
+  },
+  {
+    "id": "sbandati-0237",
+    "categoryId": "sbandati",
+    "word": "Fumatore",
+    "hint": "Camino"
+  },
+  {
+    "id": "sbandati-0238",
+    "categoryId": "sbandati",
+    "word": "Spinello",
+    "hint": "Sigaretta"
+  },
+  {
+    "id": "sbandati-0239",
+    "categoryId": "sbandati",
+    "word": "Bong",
+    "hint": "Borraccia"
+  },
+  {
+    "id": "sbandati-0240",
+    "categoryId": "sbandati",
+    "word": "Pipa",
+    "hint": "Flauto"
+  },
+  {
+    "id": "sbandati-0241",
+    "categoryId": "sbandati",
+    "word": "Spacciatore",
+    "hint": "Corriere"
+  },
+  {
+    "id": "sbandati-0242",
+    "categoryId": "sbandati",
+    "word": "Bustina",
+    "hint": "Caramella"
+  },
+  {
+    "id": "sbandati-0243",
+    "categoryId": "sbandati",
+    "word": "Bilancino",
+    "hint": "Bilancia"
+  },
+  {
+    "id": "sbandati-0244",
+    "categoryId": "sbandati",
+    "word": "Dose",
+    "hint": "Porzione"
+  },
+  {
+    "id": "sbandati-0245",
+    "categoryId": "sbandati",
+    "word": "Sballo",
+    "hint": "Vertigine"
+  },
+  {
+    "id": "sbandati-0246",
+    "categoryId": "sbandati",
+    "word": "Paranoia",
+    "hint": "Suspense"
+  },
+  {
+    "id": "sbandati-0247",
+    "categoryId": "sbandati",
+    "word": "Allucinazione",
+    "hint": "Sogno"
+  },
+  {
+    "id": "sbandati-0248",
+    "categoryId": "sbandati",
+    "word": "Trip",
+    "hint": "Vacanza"
+  },
+  {
+    "id": "sbandati-0249",
+    "categoryId": "sbandati",
+    "word": "Rave",
+    "hint": "Sagra"
+  },
+  {
+    "id": "sbandati-0250",
+    "categoryId": "sbandati",
+    "word": "Festival",
+    "hint": "Fiera"
+  },
+  {
+    "id": "sbandati-0251",
+    "categoryId": "sbandati",
+    "word": "Concerto",
+    "hint": "Comizio"
+  },
+  {
+    "id": "sbandati-0252",
+    "categoryId": "sbandati",
+    "word": "Pogo",
+    "hint": "Autoscontro"
+  },
+  {
+    "id": "sbandati-0253",
+    "categoryId": "sbandati",
+    "word": "Moshpit",
+    "hint": "Mischia"
+  },
+  {
+    "id": "sbandati-0254",
+    "categoryId": "sbandati",
+    "word": "Backstage",
+    "hint": "Retrobottega"
+  },
+  {
+    "id": "sbandati-0255",
+    "categoryId": "sbandati",
+    "word": "Vip",
+    "hint": "Autorità"
+  },
+  {
+    "id": "sbandati-0256",
+    "categoryId": "sbandati",
+    "word": "Bodyguard",
+    "hint": "Babysitter"
+  },
+  {
+    "id": "sbandati-0257",
+    "categoryId": "sbandati",
+    "word": "Security",
+    "hint": "Portineria"
+  },
+  {
+    "id": "sbandati-0258",
+    "categoryId": "sbandati",
+    "word": "Tornello",
+    "hint": "Girello"
+  },
+  {
+    "id": "sbandati-0259",
+    "categoryId": "sbandati",
+    "word": "Transenna",
+    "hint": "Recinto"
+  },
+  {
+    "id": "sbandati-0260",
+    "categoryId": "sbandati",
+    "word": "Coriandoli",
+    "hint": "Forfora"
+  },
+  {
+    "id": "sbandati-0261",
+    "categoryId": "sbandati",
+    "word": "Schiuma",
+    "hint": "Panna"
+  },
+  {
+    "id": "sbandati-0262",
+    "categoryId": "sbandati",
+    "word": "Gavettoni",
+    "hint": "Battesimo"
+  },
+  {
+    "id": "sbandati-0263",
+    "categoryId": "sbandati",
+    "word": "Schiaffo",
+    "hint": "Applauso"
+  },
+  {
+    "id": "sbandati-0264",
+    "categoryId": "sbandati",
+    "word": "Pacca",
+    "hint": "Schiaffo"
+  },
+  {
+    "id": "sbandati-0265",
+    "categoryId": "sbandati",
+    "word": "Vaffa",
+    "hint": "Saluto"
+  },
+  {
+    "id": "sbandati-0266",
+    "categoryId": "sbandati",
+    "word": "Insulto",
+    "hint": "Complimento"
+  },
+  {
+    "id": "sbandati-0267",
+    "categoryId": "sbandati",
+    "word": "Bestemmia",
+    "hint": "Slogan"
+  },
+  {
+    "id": "sbandati-0268",
+    "categoryId": "sbandati",
+    "word": "Urlo",
+    "hint": "Sirena"
+  },
+  {
+    "id": "sbandati-0269",
+    "categoryId": "sbandati",
+    "word": "Gaffe",
+    "hint": "Confessione"
+  },
+  {
+    "id": "sbandati-0270",
+    "categoryId": "sbandati",
+    "word": "Figuraccia",
+    "hint": "Spettacolo"
+  },
+  {
+    "id": "sbandati-0271",
+    "categoryId": "sbandati",
+    "word": "Scivolone",
+    "hint": "Caduta"
+  },
+  {
+    "id": "sbandati-0272",
+    "categoryId": "sbandati",
+    "word": "Svenimento",
+    "hint": "Pisolino"
+  },
+  {
+    "id": "sbandati-0273",
+    "categoryId": "sbandati",
+    "word": "Malore",
+    "hint": "Recita"
+  },
+  {
+    "id": "sbandati-0274",
+    "categoryId": "sbandati",
+    "word": "Finta",
+    "hint": "Sceneggiata"
+  },
+  {
+    "id": "sbandati-0275",
+    "categoryId": "sbandati",
+    "word": "Scenata",
+    "hint": "Teatro"
+  },
+  {
+    "id": "sbandati-0276",
+    "categoryId": "sbandati",
+    "word": "Dramma",
+    "hint": "Telenovela"
+  },
+  {
+    "id": "sbandati-0277",
+    "categoryId": "sbandati",
+    "word": "Litigio",
+    "hint": "Dibattito"
+  },
+  {
+    "id": "sbandati-0278",
+    "categoryId": "sbandati",
+    "word": "Discussione",
+    "hint": "Rissa"
+  },
+  {
+    "id": "sbandati-0279",
+    "categoryId": "sbandati",
+    "word": "Rissa",
+    "hint": "Ballo"
+  },
+  {
+    "id": "sbandati-0280",
+    "categoryId": "sbandati",
+    "word": "Schiaffone",
+    "hint": "Cinque"
+  },
+  {
+    "id": "sbandati-0281",
+    "categoryId": "sbandati",
+    "word": "Pugno",
+    "hint": "Fistbump"
+  },
+  {
+    "id": "sbandati-0282",
+    "categoryId": "sbandati",
+    "word": "Sgambetto",
+    "hint": "Danza"
+  },
+  {
+    "id": "sbandati-0283",
+    "categoryId": "sbandati",
+    "word": "Scazzottata",
+    "hint": "Allenamento"
+  },
+  {
+    "id": "sbandati-0284",
+    "categoryId": "sbandati",
+    "word": "Sputo",
+    "hint": "Bacio"
+  },
+  {
+    "id": "sbandati-0285",
+    "categoryId": "sbandati",
+    "word": "Rutto",
+    "hint": "Tromba"
+  },
+  {
+    "id": "sbandati-0286",
+    "categoryId": "sbandati",
+    "word": "Peto",
+    "hint": "Trombetta"
+  },
+  {
+    "id": "sbandati-0287",
+    "categoryId": "sbandati",
+    "word": "Flatulenza",
+    "hint": "Fuochi"
+  },
+  {
+    "id": "sbandati-0288",
+    "categoryId": "sbandati",
+    "word": "Ascella",
+    "hint": "Speziato"
+  },
+  {
+    "id": "sbandati-0289",
+    "categoryId": "sbandati",
+    "word": "Sudore",
+    "hint": "Profumo"
+  },
+  {
+    "id": "sbandati-0290",
+    "categoryId": "sbandati",
+    "word": "Puzza",
+    "hint": "Incenso"
+  },
+  {
+    "id": "sbandati-0291",
+    "categoryId": "sbandati",
+    "word": "Alitosi",
+    "hint": "Aglio"
+  },
+  {
+    "id": "sbandati-0292",
+    "categoryId": "sbandati",
+    "word": "Piedi",
+    "hint": "Formaggio"
+  },
+  {
+    "id": "sbandati-0293",
+    "categoryId": "sbandati",
+    "word": "Russare",
+    "hint": "Motosega"
+  },
+  {
+    "id": "sbandati-0294",
+    "categoryId": "sbandati",
+    "word": "Dormire",
+    "hint": "Svenire"
+  },
+  {
+    "id": "sbandati-0295",
+    "categoryId": "sbandati",
+    "word": "Pisolino",
+    "hint": "Blackout"
+  },
+  {
+    "id": "sbandati-0296",
+    "categoryId": "sbandati",
+    "word": "Risveglio",
+    "hint": "Resurrezione"
+  },
+  {
+    "id": "sbandati-0297",
+    "categoryId": "sbandati",
+    "word": "Sonnambulo",
+    "hint": "Zombi"
+  },
+  {
+    "id": "sbandati-0298",
+    "categoryId": "sbandati",
+    "word": "Incubo",
+    "hint": "Trailer"
+  },
+  {
+    "id": "sbandati-0299",
+    "categoryId": "sbandati",
+    "word": "Sogno",
+    "hint": "Film"
+  },
+  {
+    "id": "sbandati-0300",
+    "categoryId": "sbandati",
+    "word": "Estintore",
+    "hint": "Champagne"
+  },
+  {
+    "id": "sbandati-0301",
+    "categoryId": "sbandati",
+    "word": "Farmacia",
+    "hint": "Spaccio"
+  },
+  {
+    "id": "sbandati-0302",
+    "categoryId": "sbandati",
+    "word": "Pillola",
+    "hint": "Caramella"
+  },
+  {
+    "id": "sbandati-0303",
+    "categoryId": "sbandati",
+    "word": "Antidolorifico",
+    "hint": "Amaro"
+  },
+  {
+    "id": "sbandati-0304",
+    "categoryId": "sbandati",
+    "word": "Tachicardia",
+    "hint": "Innamoramento"
+  },
+  {
+    "id": "sbandati-0305",
+    "categoryId": "sbandati",
+    "word": "Batticuore",
+    "hint": "Allarme"
+  },
+  {
+    "id": "sbandati-0306",
+    "categoryId": "sbandati",
+    "word": "Psicologo",
+    "hint": "Confessore"
+  },
+  {
+    "id": "sbandati-0307",
+    "categoryId": "sbandati",
+    "word": "Prelievo",
+    "hint": "Rapina"
+  },
+  {
+    "id": "sbandati-0308",
+    "categoryId": "sbandati",
+    "word": "Flebo",
+    "hint": "Cocktail"
+  },
+  {
+    "id": "sbandati-0309",
+    "categoryId": "sbandati",
+    "word": "Lubrificante",
+    "hint": "Olio"
+  },
+  {
+    "id": "sbandati-0310",
+    "categoryId": "sbandati",
+    "word": "Dildo",
+    "hint": "Microfono"
+  },
+  {
+    "id": "sbandati-0311",
+    "categoryId": "sbandati",
+    "word": "Vibratore",
+    "hint": "Spazzolino"
+  },
+  {
+    "id": "sbandati-0312",
     "categoryId": "sbandati",
     "word": "Striptease",
     "hint": "Spogliarello"
   },
   {
-    "id": "sbandati_word_0133",
+    "id": "sbandati-0313",
     "categoryId": "sbandati",
     "word": "Spogliarello",
-    "hint": "Locale"
-  },
-  {
-    "id": "sbandati_word_0134",
-    "categoryId": "sbandati",
-    "word": "Lapdance",
-    "hint": "Palo"
-  },
-  {
-    "id": "sbandati_word_0135",
-    "categoryId": "sbandati",
-    "word": "Motel",
-    "hint": "Camera"
-  },
-  {
-    "id": "sbandati_word_0136",
-    "categoryId": "sbandati",
-    "word": "Hotel",
-    "hint": "Reception"
-  },
-  {
-    "id": "sbandati_word_0137",
-    "categoryId": "sbandati",
-    "word": "Suite",
-    "hint": "Albergo"
-  },
-  {
-    "id": "sbandati_word_0138",
-    "categoryId": "sbandati",
-    "word": "Idromassaggio",
-    "hint": "Bolle"
-  },
-  {
-    "id": "sbandati_word_0139",
-    "categoryId": "sbandati",
-    "word": "Massaggio",
-    "hint": "Olio"
-  },
-  {
-    "id": "sbandati_word_0140",
-    "categoryId": "sbandati",
-    "word": "Lubrificante",
-    "hint": "Scivolare"
-  },
-  {
-    "id": "sbandati_word_0141",
-    "categoryId": "sbandati",
-    "word": "Kamasutra",
-    "hint": "Posizioni"
-  },
-  {
-    "id": "sbandati_word_0142",
-    "categoryId": "sbandati",
-    "word": "Sexting",
-    "hint": "Messaggi"
-  },
-  {
-    "id": "sbandati_word_0143",
-    "categoryId": "sbandati",
-    "word": "Nudes",
-    "hint": "Foto"
-  },
-  {
-    "id": "sbandati_word_0144",
-    "categoryId": "sbandati",
-    "word": "OnlyFans",
-    "hint": "Abbonamento"
-  },
-  {
-    "id": "sbandati_word_0145",
-    "categoryId": "sbandati",
-    "word": "Pornhub",
-    "hint": "Video"
-  },
-  {
-    "id": "sbandati_word_0146",
-    "categoryId": "sbandati",
-    "word": "Playboy",
-    "hint": "Coniglietto"
-  },
-  {
-    "id": "sbandati_word_0147",
-    "categoryId": "sbandati",
-    "word": "Bacio",
-    "hint": "Labbra"
-  },
-  {
-    "id": "sbandati_word_0148",
-    "categoryId": "sbandati",
-    "word": "Limonare",
-    "hint": "Lingua"
-  },
-  {
-    "id": "sbandati_word_0149",
-    "categoryId": "sbandati",
-    "word": "Limonata",
-    "hint": "Bacio"
-  },
-  {
-    "id": "sbandati_word_0150",
-    "categoryId": "sbandati",
-    "word": "Succhiotto",
-    "hint": "Collo"
-  },
-  {
-    "id": "sbandati_word_0151",
-    "categoryId": "sbandati",
-    "word": "Carezza",
-    "hint": "Mano"
-  },
-  {
-    "id": "sbandati_word_0152",
-    "categoryId": "sbandati",
-    "word": "Palpeggiamento",
-    "hint": "Mani"
-  },
-  {
-    "id": "sbandati_word_0153",
-    "categoryId": "sbandati",
-    "word": "Sculacciata",
-    "hint": "Seduta"
-  },
-  {
-    "id": "sbandati_word_0154",
-    "categoryId": "sbandati",
-    "word": "Seduzione",
-    "hint": "Fascino"
-  },
-  {
-    "id": "sbandati_word_0155",
-    "categoryId": "sbandati",
-    "word": "Tentazione",
-    "hint": "Resistere"
-  },
-  {
-    "id": "sbandati_word_0156",
-    "categoryId": "sbandati",
-    "word": "Passione",
-    "hint": "Amore"
-  },
-  {
-    "id": "sbandati_word_0157",
-    "categoryId": "sbandati",
-    "word": "Desiderio",
-    "hint": "Voglia"
-  },
-  {
-    "id": "sbandati_word_0158",
-    "categoryId": "sbandati",
-    "word": "Orgasmo",
-    "hint": "Piacere"
-  },
-  {
-    "id": "sbandati_word_0159",
-    "categoryId": "sbandati",
-    "word": "Preliminari",
-    "hint": "Prima"
-  },
-  {
-    "id": "sbandati_word_0160",
-    "categoryId": "sbandati",
-    "word": "Sesso",
-    "hint": "Letto"
-  },
-  {
-    "id": "sbandati_word_0161",
-    "categoryId": "sbandati",
-    "word": "Letto",
-    "hint": "Cuscino"
-  },
-  {
-    "id": "sbandati_word_0162",
-    "categoryId": "sbandati",
-    "word": "Materasso",
-    "hint": "Sonno"
-  },
-  {
-    "id": "sbandati_word_0163",
-    "categoryId": "sbandati",
-    "word": "Doccia",
-    "hint": "Acqua"
-  },
-  {
-    "id": "sbandati_word_0164",
-    "categoryId": "sbandati",
-    "word": "Sauna",
-    "hint": "Calore"
-  },
-  {
-    "id": "sbandati_word_0165",
-    "categoryId": "sbandati",
-    "word": "Fetish",
-    "hint": "Fissazione"
-  },
-  {
-    "id": "sbandati_word_0166",
-    "categoryId": "sbandati",
-    "word": "Feticcio",
-    "hint": "Ossessione"
-  },
-  {
-    "id": "sbandati_word_0167",
-    "categoryId": "sbandati",
-    "word": "Twerk",
-    "hint": "Ballo"
-  },
-  {
-    "id": "sbandati_word_0168",
-    "categoryId": "sbandati",
-    "word": "Bikini",
-    "hint": "Spiaggia"
-  },
-  {
-    "id": "sbandati_word_0169",
-    "categoryId": "sbandati",
-    "word": "Escort",
-    "hint": "Accompagnatore"
-  },
-  {
-    "id": "sbandati_word_0170",
-    "categoryId": "sbandati",
-    "word": "Spogliarellista",
-    "hint": "Striptease"
-  },
-  {
-    "id": "sbandati_word_0171",
-    "categoryId": "sbandati",
-    "word": "Autoreggenti",
-    "hint": "Calze"
-  },
-  {
-    "id": "sbandati_word_0172",
-    "categoryId": "sbandati",
-    "word": "Corsetto",
-    "hint": "Intimo"
-  },
-  {
-    "id": "sbandati_word_0173",
-    "categoryId": "sbandati",
-    "word": "Bustino",
-    "hint": "Vita"
-  },
-  {
-    "id": "sbandati_word_0174",
-    "categoryId": "sbandati",
-    "word": "Feromoni",
-    "hint": "Profumo"
-  },
-  {
-    "id": "sbandati_word_0175",
-    "categoryId": "sbandati",
-    "word": "Profumo",
-    "hint": "Collo"
-  },
-  {
-    "id": "sbandati_word_0176",
-    "categoryId": "sbandati",
-    "word": "Rossetto",
-    "hint": "Labbra"
-  },
-  {
-    "id": "sbandati_word_0177",
-    "categoryId": "sbandati",
-    "word": "Tacchi",
-    "hint": "Scarpe"
-  },
-  {
-    "id": "sbandati_word_0178",
-    "categoryId": "sbandati",
-    "word": "Pizzo",
-    "hint": "Tessuto"
-  },
-  {
-    "id": "sbandati_word_0179",
-    "categoryId": "sbandati",
-    "word": "Lattice",
-    "hint": "Guanti"
-  },
-  {
-    "id": "sbandati_word_0180",
-    "categoryId": "sbandati",
-    "word": "Manette",
-    "hint": "Polizia"
-  },
-  {
-    "id": "sbandati_word_0181",
-    "categoryId": "sbandati",
-    "word": "Frustino",
-    "hint": "Cavallo"
-  },
-  {
-    "id": "sbandati_word_0182",
-    "categoryId": "sbandati",
-    "word": "Mascherina",
-    "hint": "Viso"
-  },
-  {
-    "id": "sbandati_word_0183",
-    "categoryId": "sbandati",
-    "word": "Travestimento",
-    "hint": "Costume"
-  },
-  {
-    "id": "sbandati_word_0184",
-    "categoryId": "sbandati",
-    "word": "Rimorchiare",
-    "hint": "Discoteca"
-  },
-  {
-    "id": "sbandati_word_0185",
-    "categoryId": "sbandati",
-    "word": "Fidanzata",
-    "hint": "Amore"
-  },
-  {
-    "id": "sbandati_word_0186",
-    "categoryId": "sbandati",
-    "word": "Fidanzato",
-    "hint": "Amore"
-  },
-  {
-    "id": "sbandati_word_0187",
-    "categoryId": "sbandati",
-    "word": "Tradimento",
-    "hint": "Corna"
-  },
-  {
-    "id": "sbandati_word_0188",
-    "categoryId": "sbandati",
-    "word": "Corna",
-    "hint": "Tradimento"
-  },
-  {
-    "id": "sbandati_word_0189",
-    "categoryId": "sbandati",
-    "word": "Geloso",
-    "hint": "Partner"
-  },
-  {
-    "id": "sbandati_word_0190",
-    "categoryId": "sbandati",
-    "word": "Gelosia",
-    "hint": "Messaggi"
-  },
-  {
-    "id": "sbandati_word_0191",
-    "categoryId": "sbandati",
-    "word": "Single",
-    "hint": "Libero"
-  },
-  {
-    "id": "sbandati_word_0192",
-    "categoryId": "sbandati",
-    "word": "Ex",
-    "hint": "Passato"
-  },
-  {
-    "id": "sbandati_word_0193",
-    "categoryId": "sbandati",
-    "word": "Crush",
-    "hint": "Cotta"
-  },
-  {
-    "id": "sbandati_word_0194",
-    "categoryId": "sbandati",
-    "word": "Tinder",
-    "hint": "Swipe"
-  },
-  {
-    "id": "sbandati_word_0195",
-    "categoryId": "sbandati",
-    "word": "Bumble",
-    "hint": "Dating"
-  },
-  {
-    "id": "sbandati_word_0196",
-    "categoryId": "sbandati",
-    "word": "Match",
-    "hint": "App"
-  },
-  {
-    "id": "sbandati_word_0197",
-    "categoryId": "sbandati",
-    "word": "Ghosting",
-    "hint": "Sparire"
-  },
-  {
-    "id": "sbandati_word_0198",
-    "categoryId": "sbandati",
-    "word": "Friendzone",
-    "hint": "Amicizia"
-  },
-  {
-    "id": "sbandati_word_0199",
-    "categoryId": "sbandati",
-    "word": "Appuntamento",
-    "hint": "Incontro"
-  },
-  {
-    "id": "sbandati_word_0200",
-    "categoryId": "sbandati",
-    "word": "Flirt",
-    "hint": "Corteggiare"
-  },
-  {
-    "id": "sbandati_word_0201",
-    "categoryId": "sbandati",
-    "word": "Cotta",
-    "hint": "Innamorato"
-  },
-  {
-    "id": "sbandati_word_0202",
-    "categoryId": "sbandati",
-    "word": "Amante",
-    "hint": "Segreto"
-  },
-  {
-    "id": "sbandati_word_0203",
-    "categoryId": "sbandati",
-    "word": "Scappatella",
-    "hint": "Tradimento"
-  },
-  {
-    "id": "sbandati_word_0204",
-    "categoryId": "sbandati",
-    "word": "Rottura",
-    "hint": "Lasciarsi"
-  },
-  {
-    "id": "sbandati_word_0205",
-    "categoryId": "sbandati",
-    "word": "Divorzio",
-    "hint": "Matrimonio"
-  },
-  {
-    "id": "sbandati_word_0206",
-    "categoryId": "sbandati",
-    "word": "Suocera",
-    "hint": "Famiglia"
-  },
-  {
-    "id": "sbandati_word_0207",
-    "categoryId": "sbandati",
-    "word": "Matrimonio",
-    "hint": "Anello"
-  },
-  {
-    "id": "sbandati_word_0208",
-    "categoryId": "sbandati",
-    "word": "Anello",
-    "hint": "Dito"
-  },
-  {
-    "id": "sbandati_word_0209",
-    "categoryId": "sbandati",
-    "word": "Fidanzamento",
-    "hint": "Proposta"
-  },
-  {
-    "id": "sbandati_word_0210",
-    "categoryId": "sbandati",
-    "word": "Convivenza",
-    "hint": "Casa"
-  },
-  {
-    "id": "sbandati_word_0211",
-    "categoryId": "sbandati",
-    "word": "Anniversario",
-    "hint": "Data"
-  },
-  {
-    "id": "sbandati_word_0212",
-    "categoryId": "sbandati",
-    "word": "Serenata",
-    "hint": "Chitarra"
-  },
-  {
-    "id": "sbandati_word_0213",
-    "categoryId": "sbandati",
-    "word": "Bouquet",
-    "hint": "Fiori"
-  },
-  {
-    "id": "sbandati_word_0214",
-    "categoryId": "sbandati",
-    "word": "Rosa",
-    "hint": "Spine"
-  },
-  {
-    "id": "sbandati_word_0215",
-    "categoryId": "sbandati",
-    "word": "Cuore",
-    "hint": "Amore"
-  },
-  {
-    "id": "sbandati_word_0216",
-    "categoryId": "sbandati",
-    "word": "Abbraccio",
-    "hint": "Affetto"
-  },
-  {
-    "id": "sbandati_word_0217",
-    "categoryId": "sbandati",
-    "word": "Rutto",
-    "hint": "Birra"
-  },
-  {
-    "id": "sbandati_word_0218",
-    "categoryId": "sbandati",
-    "word": "Scoreggia",
-    "hint": "Puzza"
-  },
-  {
-    "id": "sbandati_word_0219",
-    "categoryId": "sbandati",
-    "word": "Peto",
-    "hint": "Aria"
-  },
-  {
-    "id": "sbandati_word_0220",
-    "categoryId": "sbandati",
-    "word": "Puzza",
-    "hint": "Odore"
-  },
-  {
-    "id": "sbandati_word_0221",
-    "categoryId": "sbandati",
-    "word": "Ascella",
-    "hint": "Deodorante"
-  },
-  {
-    "id": "sbandati_word_0222",
-    "categoryId": "sbandati",
-    "word": "Sudore",
-    "hint": "Palestra"
-  },
-  {
-    "id": "sbandati_word_0223",
-    "categoryId": "sbandati",
-    "word": "Deodorante",
-    "hint": "Ascella"
-  },
-  {
-    "id": "sbandati_word_0224",
-    "categoryId": "sbandati",
-    "word": "Bidet",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0225",
-    "categoryId": "sbandati",
-    "word": "Water",
-    "hint": "Scarico"
-  },
-  {
-    "id": "sbandati_word_0226",
-    "categoryId": "sbandati",
-    "word": "Cesso",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0227",
-    "categoryId": "sbandati",
-    "word": "Gabinetto",
-    "hint": "Water"
-  },
-  {
-    "id": "sbandati_word_0228",
-    "categoryId": "sbandati",
-    "word": "WC",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0229",
-    "categoryId": "sbandati",
-    "word": "Pannolone",
-    "hint": "Neonato"
-  },
-  {
-    "id": "sbandati_word_0230",
-    "categoryId": "sbandati",
-    "word": "Pannolino",
-    "hint": "Bebè"
-  },
-  {
-    "id": "sbandati_word_0231",
-    "categoryId": "sbandati",
-    "word": "Mocio",
-    "hint": "Pavimento"
-  },
-  {
-    "id": "sbandati_word_0232",
-    "categoryId": "sbandati",
-    "word": "Scopino",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0233",
-    "categoryId": "sbandati",
-    "word": "Sturalavandini",
-    "hint": "Water"
-  },
-  {
-    "id": "sbandati_word_0234",
-    "categoryId": "sbandati",
-    "word": "Ventosa",
-    "hint": "Vetro"
-  },
-  {
-    "id": "sbandati_word_0235",
-    "categoryId": "sbandati",
-    "word": "Mutandoni",
-    "hint": "Nonno"
-  },
-  {
-    "id": "sbandati_word_0236",
-    "categoryId": "sbandati",
-    "word": "Parrucchino",
-    "hint": "Calvo"
-  },
-  {
-    "id": "sbandati_word_0237",
-    "categoryId": "sbandati",
-    "word": "Parrucca",
-    "hint": "Capelli"
-  },
-  {
-    "id": "sbandati_word_0238",
-    "categoryId": "sbandati",
-    "word": "Calvizie",
-    "hint": "Testa"
-  },
-  {
-    "id": "sbandati_word_0239",
-    "categoryId": "sbandati",
-    "word": "Pelato",
-    "hint": "Capelli"
-  },
-  {
-    "id": "sbandati_word_0240",
-    "categoryId": "sbandati",
-    "word": "Baffi",
-    "hint": "Barba"
-  },
-  {
-    "id": "sbandati_word_0241",
-    "categoryId": "sbandati",
-    "word": "Barba",
-    "hint": "Rasoio"
-  },
-  {
-    "id": "sbandati_word_0242",
-    "categoryId": "sbandati",
-    "word": "Brufolo",
-    "hint": "Viso"
-  },
-  {
-    "id": "sbandati_word_0243",
-    "categoryId": "sbandati",
-    "word": "Ceretta",
-    "hint": "Dolore"
-  },
-  {
-    "id": "sbandati_word_0244",
-    "categoryId": "sbandati",
-    "word": "Rasoio",
-    "hint": "Barba"
-  },
-  {
-    "id": "sbandati_word_0245",
-    "categoryId": "sbandati",
-    "word": "Forfora",
-    "hint": "Capelli"
-  },
-  {
-    "id": "sbandati_word_0246",
-    "categoryId": "sbandati",
-    "word": "Prurito",
-    "hint": "Grattare"
-  },
-  {
-    "id": "sbandati_word_0247",
-    "categoryId": "sbandati",
-    "word": "Grattata",
-    "hint": "Schiena"
-  },
-  {
-    "id": "sbandati_word_0248",
-    "categoryId": "sbandati",
-    "word": "Sbadiglio",
-    "hint": "Sonno"
-  },
-  {
-    "id": "sbandati_word_0249",
-    "categoryId": "sbandati",
-    "word": "Russare",
-    "hint": "Notte"
-  },
-  {
-    "id": "sbandati_word_0250",
-    "categoryId": "sbandati",
-    "word": "Starnuto",
-    "hint": "Naso"
-  },
-  {
-    "id": "sbandati_word_0251",
-    "categoryId": "sbandati",
-    "word": "Singhiozzo",
-    "hint": "Acqua"
-  },
-  {
-    "id": "sbandati_word_0252",
-    "categoryId": "sbandati",
-    "word": "Puzzetta",
-    "hint": "Aria"
-  },
-  {
-    "id": "sbandati_word_0253",
-    "categoryId": "sbandati",
-    "word": "Diarrea",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0254",
-    "categoryId": "sbandati",
-    "word": "Stitichezza",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0255",
-    "categoryId": "sbandati",
-    "word": "Emorroidi",
-    "hint": "Sedersi"
-  },
-  {
-    "id": "sbandati_word_0256",
-    "categoryId": "sbandati",
-    "word": "Supposta",
-    "hint": "Farmacia"
-  },
-  {
-    "id": "sbandati_word_0257",
-    "categoryId": "sbandati",
-    "word": "Pasticca",
-    "hint": "Medicina"
-  },
-  {
-    "id": "sbandati_word_0258",
-    "categoryId": "sbandati",
-    "word": "Febbre",
-    "hint": "Termometro"
-  },
-  {
-    "id": "sbandati_word_0259",
-    "categoryId": "sbandati",
-    "word": "Tachipirina",
-    "hint": "Febbre"
-  },
-  {
-    "id": "sbandati_word_0260",
-    "categoryId": "sbandati",
-    "word": "Farmacia",
-    "hint": "Ricetta"
-  },
-  {
-    "id": "sbandati_word_0261",
-    "categoryId": "sbandati",
-    "word": "Dentista",
-    "hint": "Denti"
-  },
-  {
-    "id": "sbandati_word_0262",
-    "categoryId": "sbandati",
-    "word": "Carie",
-    "hint": "Dentista"
-  },
-  {
-    "id": "sbandati_word_0263",
-    "categoryId": "sbandati",
-    "word": "Dentiera",
-    "hint": "Nonno"
-  },
-  {
-    "id": "sbandati_word_0264",
-    "categoryId": "sbandati",
-    "word": "Alito",
-    "hint": "Bocca"
-  },
-  {
-    "id": "sbandati_word_0265",
-    "categoryId": "sbandati",
-    "word": "Cipolla",
-    "hint": "Alito"
-  },
-  {
-    "id": "sbandati_word_0266",
-    "categoryId": "sbandati",
-    "word": "Aglio",
-    "hint": "Alito"
-  },
-  {
-    "id": "sbandati_word_0267",
-    "categoryId": "sbandati",
-    "word": "Sudicio",
-    "hint": "Sporco"
-  },
-  {
-    "id": "sbandati_word_0268",
-    "categoryId": "sbandati",
-    "word": "Sporco",
-    "hint": "Doccia"
-  },
-  {
-    "id": "sbandati_word_0269",
-    "categoryId": "sbandati",
-    "word": "Bidone",
-    "hint": "Spazzatura"
-  },
-  {
-    "id": "sbandati_word_0270",
-    "categoryId": "sbandati",
-    "word": "Cassonetto",
-    "hint": "Immondizia"
-  },
-  {
-    "id": "sbandati_word_0271",
-    "categoryId": "sbandati",
-    "word": "Immondizia",
-    "hint": "Rifiuti"
-  },
-  {
-    "id": "sbandati_word_0272",
-    "categoryId": "sbandati",
-    "word": "Pattumiera",
-    "hint": "Sacchetto"
-  },
-  {
-    "id": "sbandati_word_0273",
-    "categoryId": "sbandati",
-    "word": "Sacchetto",
-    "hint": "Spesa"
-  },
-  {
-    "id": "sbandati_word_0274",
-    "categoryId": "sbandati",
-    "word": "Busta",
-    "hint": "Spesa"
-  },
-  {
-    "id": "sbandati_word_0275",
-    "categoryId": "sbandati",
-    "word": "Scopa",
-    "hint": "Pavimento"
-  },
-  {
-    "id": "sbandati_word_0276",
-    "categoryId": "sbandati",
-    "word": "Straccio",
-    "hint": "Pavimento"
-  },
-  {
-    "id": "sbandati_word_0277",
-    "categoryId": "sbandati",
-    "word": "Lavatrice",
-    "hint": "Vestiti"
-  },
-  {
-    "id": "sbandati_word_0278",
-    "categoryId": "sbandati",
-    "word": "Lavastoviglie",
-    "hint": "Piatti"
-  },
-  {
-    "id": "sbandati_word_0279",
-    "categoryId": "sbandati",
-    "word": "Detersivo",
-    "hint": "Pulizia"
-  },
-  {
-    "id": "sbandati_word_0280",
-    "categoryId": "sbandati",
-    "word": "Candeggina",
-    "hint": "Bianco"
-  },
-  {
-    "id": "sbandati_word_0281",
-    "categoryId": "sbandati",
-    "word": "Spugna",
-    "hint": "Piatti"
-  },
-  {
-    "id": "sbandati_word_0282",
-    "categoryId": "sbandati",
-    "word": "Sapone",
-    "hint": "Mani"
-  },
-  {
-    "id": "sbandati_word_0283",
-    "categoryId": "sbandati",
-    "word": "Shampoo",
-    "hint": "Capelli"
-  },
-  {
-    "id": "sbandati_word_0284",
-    "categoryId": "sbandati",
-    "word": "Bagnoschiuma",
-    "hint": "Doccia"
-  },
-  {
-    "id": "sbandati_word_0285",
-    "categoryId": "sbandati",
-    "word": "Asciugamano",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0286",
-    "categoryId": "sbandati",
-    "word": "Accappatoio",
-    "hint": "Doccia"
-  },
-  {
-    "id": "sbandati_word_0287",
-    "categoryId": "sbandati",
-    "word": "Spazzolino",
-    "hint": "Denti"
-  },
-  {
-    "id": "sbandati_word_0288",
-    "categoryId": "sbandati",
-    "word": "Dentifricio",
-    "hint": "Denti"
-  },
-  {
-    "id": "sbandati_word_0289",
-    "categoryId": "sbandati",
-    "word": "Cartaigienica",
-    "hint": "Bagno"
-  },
-  {
-    "id": "sbandati_word_0290",
-    "categoryId": "sbandati",
-    "word": "Scottex",
-    "hint": "Cucina"
-  },
-  {
-    "id": "sbandati_word_0291",
-    "categoryId": "sbandati",
-    "word": "Fazzoletti",
-    "hint": "Naso"
-  },
-  {
-    "id": "sbandati_word_0292",
-    "categoryId": "sbandati",
-    "word": "Pistola",
-    "hint": "Polizia"
-  },
-  {
-    "id": "sbandati_word_0293",
-    "categoryId": "sbandati",
-    "word": "Fucile",
-    "hint": "Caccia"
-  },
-  {
-    "id": "sbandati_word_0294",
-    "categoryId": "sbandati",
-    "word": "Mitragliatrice",
-    "hint": "Soldato"
-  },
-  {
-    "id": "sbandati_word_0295",
-    "categoryId": "sbandati",
-    "word": "Granata",
-    "hint": "Esplosione"
-  },
-  {
-    "id": "sbandati_word_0296",
-    "categoryId": "sbandati",
-    "word": "Coltello",
-    "hint": "Cucina"
-  },
-  {
-    "id": "sbandati_word_0297",
-    "categoryId": "sbandati",
-    "word": "Spada",
-    "hint": "Cavaliere"
-  },
-  {
-    "id": "sbandati_word_0298",
-    "categoryId": "sbandati",
-    "word": "Pugnale",
-    "hint": "Lama"
-  },
-  {
-    "id": "sbandati_word_0299",
-    "categoryId": "sbandati",
-    "word": "Arco",
-    "hint": "Frecce"
-  },
-  {
-    "id": "sbandati_word_0300",
-    "categoryId": "sbandati",
-    "word": "Freccia",
-    "hint": "Arco"
-  },
-  {
-    "id": "sbandati_word_0301",
-    "categoryId": "sbandati",
-    "word": "Balestra",
-    "hint": "Dardi"
-  },
-  {
-    "id": "sbandati_word_0302",
-    "categoryId": "sbandati",
-    "word": "Cannone",
-    "hint": "Pirata"
-  },
-  {
-    "id": "sbandati_word_0303",
-    "categoryId": "sbandati",
-    "word": "Bomba",
-    "hint": "Esplosione"
-  },
-  {
-    "id": "sbandati_word_0304",
-    "categoryId": "sbandati",
-    "word": "Dinamite",
-    "hint": "Esplosione"
-  },
-  {
-    "id": "sbandati_word_0305",
-    "categoryId": "sbandati",
-    "word": "Scudo",
-    "hint": "Protezione"
-  },
-  {
-    "id": "sbandati_word_0306",
-    "categoryId": "sbandati",
-    "word": "Armatura",
-    "hint": "Cavaliere"
-  },
-  {
-    "id": "sbandati_word_0307",
-    "categoryId": "sbandati",
-    "word": "Elmetto",
-    "hint": "Soldato"
-  },
-  {
-    "id": "sbandati_word_0308",
-    "categoryId": "sbandati",
-    "word": "Casco",
-    "hint": "Moto"
-  },
-  {
-    "id": "sbandati_word_0309",
-    "categoryId": "sbandati",
-    "word": "Polizia",
-    "hint": "Sirena"
-  },
-  {
-    "id": "sbandati_word_0310",
-    "categoryId": "sbandati",
-    "word": "Carabiniere",
-    "hint": "Divisa"
-  },
-  {
-    "id": "sbandati_word_0311",
-    "categoryId": "sbandati",
-    "word": "Militare",
-    "hint": "Casera"
-  },
-  {
-    "id": "sbandati_word_0312",
-    "categoryId": "sbandati",
-    "word": "Soldato",
-    "hint": "Esercito"
-  },
-  {
-    "id": "sbandati_word_0313",
-    "categoryId": "sbandati",
-    "word": "Esercito",
-    "hint": "Soldati"
-  },
-  {
-    "id": "sbandati_word_0314",
-    "categoryId": "sbandati",
-    "word": "Rapina",
-    "hint": "Banca"
-  },
-  {
-    "id": "sbandati_word_0315",
-    "categoryId": "sbandati",
-    "word": "Ladro",
-    "hint": "Furto"
-  },
-  {
-    "id": "sbandati_word_0316",
-    "categoryId": "sbandati",
-    "word": "Furto",
-    "hint": "Rubare"
-  },
-  {
-    "id": "sbandati_word_0317",
-    "categoryId": "sbandati",
-    "word": "Scasso",
-    "hint": "Serratura"
-  },
-  {
-    "id": "sbandati_word_0318",
-    "categoryId": "sbandati",
-    "word": "Prigione",
-    "hint": "Sbarre"
-  },
-  {
-    "id": "sbandati_word_0319",
-    "categoryId": "sbandati",
-    "word": "Carcere",
-    "hint": "Prigione"
-  },
-  {
-    "id": "sbandati_word_0320",
-    "categoryId": "sbandati",
-    "word": "Detenuto",
-    "hint": "Cella"
-  },
-  {
-    "id": "sbandati_word_0321",
-    "categoryId": "sbandati",
-    "word": "Cella",
-    "hint": "Carcere"
-  },
-  {
-    "id": "sbandati_word_0322",
-    "categoryId": "sbandati",
-    "word": "Giudice",
-    "hint": "Tribunale"
-  },
-  {
-    "id": "sbandati_word_0323",
-    "categoryId": "sbandati",
-    "word": "Avvocato",
-    "hint": "Processo"
-  },
-  {
-    "id": "sbandati_word_0324",
-    "categoryId": "sbandati",
-    "word": "Multa",
-    "hint": "Velocità"
-  },
-  {
-    "id": "sbandati_word_0325",
-    "categoryId": "sbandati",
-    "word": "Autovelox",
-    "hint": "Velocità"
-  },
-  {
-    "id": "sbandati_word_0326",
-    "categoryId": "sbandati",
-    "word": "Pattuglia",
-    "hint": "Polizia"
-  },
-  {
-    "id": "sbandati_word_0327",
-    "categoryId": "sbandati",
-    "word": "Sirena",
-    "hint": "Ambulanza"
-  },
-  {
-    "id": "sbandati_word_0328",
-    "categoryId": "sbandati",
-    "word": "Ambulanza",
-    "hint": "Ospedale"
-  },
-  {
-    "id": "sbandati_word_0329",
-    "categoryId": "sbandati",
-    "word": "Pompieri",
-    "hint": "Incendio"
-  },
-  {
-    "id": "sbandati_word_0330",
-    "categoryId": "sbandati",
-    "word": "Incendio",
-    "hint": "Fiamme"
-  },
-  {
-    "id": "sbandati_word_0331",
-    "categoryId": "sbandati",
-    "word": "Fuoco",
-    "hint": "Calore"
-  },
-  {
-    "id": "sbandati_word_0332",
-    "categoryId": "sbandati",
-    "word": "Fiamma",
-    "hint": "Accendino"
-  },
-  {
-    "id": "sbandati_word_0333",
-    "categoryId": "sbandati",
-    "word": "Esplosione",
-    "hint": "Botto"
-  },
-  {
-    "id": "sbandati_word_0334",
-    "categoryId": "sbandati",
-    "word": "Proiettile",
-    "hint": "Pistola"
-  },
-  {
-    "id": "sbandati_word_0335",
-    "categoryId": "sbandati",
-    "word": "Grilletto",
-    "hint": "Pistola"
-  },
-  {
-    "id": "sbandati_word_0336",
-    "categoryId": "sbandati",
-    "word": "Bersaglio",
-    "hint": "Tiro"
-  },
-  {
-    "id": "sbandati_word_0337",
-    "categoryId": "sbandati",
-    "word": "Paintball",
-    "hint": "Vernice"
-  },
-  {
-    "id": "sbandati_word_0338",
-    "categoryId": "sbandati",
-    "word": "Laser",
-    "hint": "Rosso"
-  },
-  {
-    "id": "sbandati_word_0339",
-    "categoryId": "sbandati",
-    "word": "Caccia",
-    "hint": "Fucile"
-  },
-  {
-    "id": "sbandati_word_0340",
-    "categoryId": "sbandati",
-    "word": "Sparatoria",
-    "hint": "Polizia"
-  },
-  {
-    "id": "sbandati_word_0341",
-    "categoryId": "sbandati",
-    "word": "Inseguimento",
-    "hint": "Macchina"
-  },
-  {
-    "id": "sbandati_word_0342",
-    "categoryId": "sbandati",
-    "word": "Fuga",
-    "hint": "Scappare"
-  },
-  {
-    "id": "sbandati_word_0343",
-    "categoryId": "sbandati",
-    "word": "Arresto",
-    "hint": "Polizia"
-  },
-  {
-    "id": "sbandati_word_0344",
-    "categoryId": "sbandati",
-    "word": "Processo",
-    "hint": "Giudice"
-  },
-  {
-    "id": "sbandati_word_0345",
-    "categoryId": "sbandati",
-    "word": "Condanna",
-    "hint": "Tribunale"
-  },
-  {
-    "id": "sbandati_word_0346",
-    "categoryId": "sbandati",
-    "word": "Colpevole",
-    "hint": "Giudice"
-  },
-  {
-    "id": "sbandati_word_0347",
-    "categoryId": "sbandati",
-    "word": "Innocente",
-    "hint": "Accusa"
-  },
-  {
-    "id": "sbandati_word_0348",
-    "categoryId": "sbandati",
-    "word": "Ritardo",
-    "hint": "Orologio"
-  },
-  {
-    "id": "sbandati_word_0349",
-    "categoryId": "sbandati",
-    "word": "Ritardatario",
-    "hint": "Aspettare"
-  },
-  {
-    "id": "sbandati_word_0350",
-    "categoryId": "sbandati",
-    "word": "Sveglia",
-    "hint": "Mattina"
-  },
-  {
-    "id": "sbandati_word_0351",
-    "categoryId": "sbandati",
-    "word": "Snooze",
-    "hint": "Sveglia"
-  },
-  {
-    "id": "sbandati_word_0352",
-    "categoryId": "sbandati",
-    "word": "Pisolino",
-    "hint": "Divano"
-  },
-  {
-    "id": "sbandati_word_0353",
-    "categoryId": "sbandati",
-    "word": "Pigrizia",
-    "hint": "Divano"
-  },
-  {
-    "id": "sbandati_word_0354",
-    "categoryId": "sbandati",
-    "word": "Divano",
-    "hint": "Telecomando"
-  },
-  {
-    "id": "sbandati_word_0355",
-    "categoryId": "sbandati",
-    "word": "Telecomando",
-    "hint": "TV"
-  },
-  {
-    "id": "sbandati_word_0356",
-    "categoryId": "sbandati",
-    "word": "Televisione",
-    "hint": "Divano"
-  },
-  {
-    "id": "sbandati_word_0357",
-    "categoryId": "sbandati",
-    "word": "Netflix",
-    "hint": "Serie"
-  },
-  {
-    "id": "sbandati_word_0358",
-    "categoryId": "sbandati",
-    "word": "Film",
-    "hint": "Cinema"
-  },
-  {
-    "id": "sbandati_word_0359",
-    "categoryId": "sbandati",
-    "word": "Cinema",
-    "hint": "Popcorn"
-  },
-  {
-    "id": "sbandati_word_0360",
-    "categoryId": "sbandati",
-    "word": "Popcorn",
-    "hint": "Cinema"
-  },
-  {
-    "id": "sbandati_word_0361",
-    "categoryId": "sbandati",
-    "word": "Palestra",
-    "hint": "Manubri"
-  },
-  {
-    "id": "sbandati_word_0362",
-    "categoryId": "sbandati",
-    "word": "Manubrio",
-    "hint": "Bici"
-  },
-  {
-    "id": "sbandati_word_0363",
-    "categoryId": "sbandati",
-    "word": "Bilanciere",
-    "hint": "Palestra"
-  },
-  {
-    "id": "sbandati_word_0364",
-    "categoryId": "sbandati",
-    "word": "Calcio",
-    "hint": "Pallone"
-  },
-  {
-    "id": "sbandati_word_0365",
-    "categoryId": "sbandati",
-    "word": "Pallone",
-    "hint": "Partita"
-  },
-  {
-    "id": "sbandati_word_0366",
-    "categoryId": "sbandati",
-    "word": "Videogioco",
-    "hint": "Console"
-  },
-  {
-    "id": "sbandati_word_0367",
-    "categoryId": "sbandati",
-    "word": "PlayStation",
-    "hint": "Joystick"
-  },
-  {
-    "id": "sbandati_word_0368",
-    "categoryId": "sbandati",
-    "word": "Xbox",
-    "hint": "Console"
-  },
-  {
-    "id": "sbandati_word_0369",
-    "categoryId": "sbandati",
-    "word": "Nintendo",
-    "hint": "Mario"
-  },
-  {
-    "id": "sbandati_word_0370",
-    "categoryId": "sbandati",
-    "word": "Joystick",
-    "hint": "Videogioco"
-  },
-  {
-    "id": "sbandati_word_0371",
-    "categoryId": "sbandati",
-    "word": "Controller",
-    "hint": "Console"
-  },
-  {
-    "id": "sbandati_word_0372",
-    "categoryId": "sbandati",
-    "word": "Computer",
-    "hint": "Tastiera"
-  },
-  {
-    "id": "sbandati_word_0373",
-    "categoryId": "sbandati",
-    "word": "Tastiera",
-    "hint": "Computer"
-  },
-  {
-    "id": "sbandati_word_0374",
-    "categoryId": "sbandati",
-    "word": "Mouse",
-    "hint": "Computer"
-  },
-  {
-    "id": "sbandati_word_0375",
-    "categoryId": "sbandati",
-    "word": "Monitor",
-    "hint": "Schermo"
-  },
-  {
-    "id": "sbandati_word_0376",
-    "categoryId": "sbandati",
-    "word": "Smartphone",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0377",
-    "categoryId": "sbandati",
-    "word": "Telefono",
-    "hint": "Chiamata"
-  },
-  {
-    "id": "sbandati_word_0378",
-    "categoryId": "sbandati",
-    "word": "WhatsApp",
-    "hint": "Messaggi"
-  },
-  {
-    "id": "sbandati_word_0379",
-    "categoryId": "sbandati",
-    "word": "Telegram",
-    "hint": "Chat"
-  },
-  {
-    "id": "sbandati_word_0380",
-    "categoryId": "sbandati",
-    "word": "Instagram",
-    "hint": "Foto"
-  },
-  {
-    "id": "sbandati_word_0381",
-    "categoryId": "sbandati",
-    "word": "TikTok",
-    "hint": "Video"
-  },
-  {
-    "id": "sbandati_word_0382",
-    "categoryId": "sbandati",
-    "word": "YouTube",
-    "hint": "Video"
-  },
-  {
-    "id": "sbandati_word_0383",
-    "categoryId": "sbandati",
-    "word": "Spotify",
-    "hint": "Musica"
-  },
-  {
-    "id": "sbandati_word_0384",
-    "categoryId": "sbandati",
-    "word": "Twitch",
-    "hint": "Streaming"
-  },
-  {
-    "id": "sbandati_word_0385",
-    "categoryId": "sbandati",
-    "word": "ChatGPT",
-    "hint": "Domande"
-  },
-  {
-    "id": "sbandati_word_0386",
-    "categoryId": "sbandati",
-    "word": "Google",
-    "hint": "Ricerca"
-  },
-  {
-    "id": "sbandati_word_0387",
-    "categoryId": "sbandati",
-    "word": "Safari",
-    "hint": "Browser"
-  },
-  {
-    "id": "sbandati_word_0388",
-    "categoryId": "sbandati",
-    "word": "Chrome",
-    "hint": "Browser"
-  },
-  {
-    "id": "sbandati_word_0389",
-    "categoryId": "sbandati",
-    "word": "Emoji",
-    "hint": "Faccine"
-  },
-  {
-    "id": "sbandati_word_0390",
-    "categoryId": "sbandati",
-    "word": "Meme",
-    "hint": "Internet"
-  },
-  {
-    "id": "sbandati_word_0391",
-    "categoryId": "sbandati",
-    "word": "Sticker",
-    "hint": "WhatsApp"
-  },
-  {
-    "id": "sbandati_word_0392",
-    "categoryId": "sbandati",
-    "word": "Selfie",
-    "hint": "Fotocamera"
-  },
-  {
-    "id": "sbandati_word_0393",
-    "categoryId": "sbandati",
-    "word": "Fotocamera",
-    "hint": "Foto"
-  },
-  {
-    "id": "sbandati_word_0394",
-    "categoryId": "sbandati",
-    "word": "Fotografia",
-    "hint": "Scatto"
-  },
-  {
-    "id": "sbandati_word_0395",
-    "categoryId": "sbandati",
-    "word": "Flash",
-    "hint": "Fotocamera"
-  },
-  {
-    "id": "sbandati_word_0396",
-    "categoryId": "sbandati",
-    "word": "Storia",
-    "hint": "Instagram"
-  },
-  {
-    "id": "sbandati_word_0397",
-    "categoryId": "sbandati",
-    "word": "Reel",
-    "hint": "Instagram"
-  },
-  {
-    "id": "sbandati_word_0398",
-    "categoryId": "sbandati",
-    "word": "Hashtag",
-    "hint": "Social"
-  },
-  {
-    "id": "sbandati_word_0399",
-    "categoryId": "sbandati",
-    "word": "Follower",
-    "hint": "Instagram"
-  },
-  {
-    "id": "sbandati_word_0400",
-    "categoryId": "sbandati",
-    "word": "Like",
-    "hint": "Cuore"
-  },
-  {
-    "id": "sbandati_word_0401",
-    "categoryId": "sbandati",
-    "word": "Commento",
-    "hint": "Post"
-  },
-  {
-    "id": "sbandati_word_0402",
-    "categoryId": "sbandati",
-    "word": "Notifica",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0403",
-    "categoryId": "sbandati",
-    "word": "Vibrazione",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0404",
-    "categoryId": "sbandati",
-    "word": "Suoneria",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0405",
-    "categoryId": "sbandati",
-    "word": "Chiamata",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0406",
-    "categoryId": "sbandati",
-    "word": "Messaggio",
-    "hint": "WhatsApp"
-  },
-  {
-    "id": "sbandati_word_0407",
-    "categoryId": "sbandati",
-    "word": "Visualizzato",
-    "hint": "Chat"
-  },
-  {
-    "id": "sbandati_word_0408",
-    "categoryId": "sbandati",
-    "word": "Spunte",
-    "hint": "WhatsApp"
-  },
-  {
-    "id": "sbandati_word_0409",
-    "categoryId": "sbandati",
-    "word": "Blocco",
-    "hint": "Contatto"
-  },
-  {
-    "id": "sbandati_word_0410",
-    "categoryId": "sbandati",
-    "word": "Password",
-    "hint": "Accesso"
-  },
-  {
-    "id": "sbandati_word_0411",
-    "categoryId": "sbandati",
-    "word": "WiFi",
-    "hint": "Internet"
-  },
-  {
-    "id": "sbandati_word_0412",
-    "categoryId": "sbandati",
-    "word": "Router",
-    "hint": "Internet"
-  },
-  {
-    "id": "sbandati_word_0413",
-    "categoryId": "sbandati",
-    "word": "Caricatore",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0414",
-    "categoryId": "sbandati",
-    "word": "Cavo",
-    "hint": "Caricatore"
-  },
-  {
-    "id": "sbandati_word_0415",
-    "categoryId": "sbandati",
-    "word": "Auricolari",
-    "hint": "Musica"
-  },
-  {
-    "id": "sbandati_word_0416",
-    "categoryId": "sbandati",
-    "word": "Cuffie",
-    "hint": "Musica"
-  },
-  {
-    "id": "sbandati_word_0417",
-    "categoryId": "sbandati",
-    "word": "Microfono",
-    "hint": "Voce"
-  },
-  {
-    "id": "sbandati_word_0418",
-    "categoryId": "sbandati",
-    "word": "Altoparlante",
-    "hint": "Musica"
-  },
-  {
-    "id": "sbandati_word_0419",
-    "categoryId": "sbandati",
-    "word": "Bluetooth",
-    "hint": "Cuffie"
-  },
-  {
-    "id": "sbandati_word_0420",
-    "categoryId": "sbandati",
-    "word": "Screenshot",
-    "hint": "Schermo"
-  },
-  {
-    "id": "sbandati_word_0421",
-    "categoryId": "sbandati",
-    "word": "Schermo",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0422",
-    "categoryId": "sbandati",
-    "word": "Display",
-    "hint": "Schermo"
-  },
-  {
-    "id": "sbandati_word_0423",
-    "categoryId": "sbandati",
-    "word": "App",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0424",
-    "categoryId": "sbandati",
-    "word": "Giochino",
-    "hint": "Telefono"
-  },
-  {
-    "id": "sbandati_word_0425",
-    "categoryId": "sbandati",
-    "word": "GTA",
-    "hint": "Macchine"
-  },
-  {
-    "id": "sbandati_word_0426",
-    "categoryId": "sbandati",
-    "word": "FIFA",
-    "hint": "Calcio"
-  },
-  {
-    "id": "sbandati_word_0427",
-    "categoryId": "sbandati",
-    "word": "Minecraft",
-    "hint": "Blocchi"
-  },
-  {
-    "id": "sbandati_word_0428",
-    "categoryId": "sbandati",
-    "word": "Fortnite",
-    "hint": "Battaglia"
-  },
-  {
-    "id": "sbandati_word_0429",
-    "categoryId": "sbandati",
-    "word": "Roblox",
-    "hint": "Giochi"
-  },
-  {
-    "id": "sbandati_word_0430",
-    "categoryId": "sbandati",
-    "word": "Mario",
-    "hint": "Idraulico"
-  },
-  {
-    "id": "sbandati_word_0431",
-    "categoryId": "sbandati",
-    "word": "Luigi",
-    "hint": "Mario"
-  },
-  {
-    "id": "sbandati_word_0432",
-    "categoryId": "sbandati",
-    "word": "Bowser",
-    "hint": "Mario"
-  },
-  {
-    "id": "sbandati_word_0433",
-    "categoryId": "sbandati",
-    "word": "Pikachu",
-    "hint": "Pokemon"
-  },
-  {
-    "id": "sbandati_word_0434",
-    "categoryId": "sbandati",
-    "word": "Pokémon",
-    "hint": "Pokeball"
-  },
-  {
-    "id": "sbandati_word_0435",
-    "categoryId": "sbandati",
-    "word": "Shrek",
-    "hint": "Orco"
-  },
-  {
-    "id": "sbandati_word_0436",
-    "categoryId": "sbandati",
-    "word": "Simpson",
-    "hint": "Gialli"
-  },
-  {
-    "id": "sbandati_word_0437",
-    "categoryId": "sbandati",
-    "word": "SpongeBob",
-    "hint": "Spugna"
-  },
-  {
-    "id": "sbandati_word_0438",
-    "categoryId": "sbandati",
-    "word": "Batman",
-    "hint": "Pipistrello"
-  },
-  {
-    "id": "sbandati_word_0439",
-    "categoryId": "sbandati",
-    "word": "Joker",
-    "hint": "Clown"
-  },
-  {
-    "id": "sbandati_word_0440",
-    "categoryId": "sbandati",
-    "word": "Superman",
-    "hint": "Volo"
-  },
-  {
-    "id": "sbandati_word_0441",
-    "categoryId": "sbandati",
-    "word": "Spiderman",
-    "hint": "Ragnatela"
-  },
-  {
-    "id": "sbandati_word_0442",
-    "categoryId": "sbandati",
-    "word": "Deadpool",
-    "hint": "Marvel"
-  },
-  {
-    "id": "sbandati_word_0443",
-    "categoryId": "sbandati",
-    "word": "Hulk",
-    "hint": "Verde"
-  },
-  {
-    "id": "sbandati_word_0444",
-    "categoryId": "sbandati",
-    "word": "Thor",
-    "hint": "Martello"
-  },
-  {
-    "id": "sbandati_word_0445",
-    "categoryId": "sbandati",
-    "word": "Thanos",
-    "hint": "Guanto"
-  },
-  {
-    "id": "sbandati_word_0446",
-    "categoryId": "sbandati",
-    "word": "Groot",
-    "hint": "Albero"
-  },
-  {
-    "id": "sbandati_word_0447",
-    "categoryId": "sbandati",
-    "word": "Ironman",
-    "hint": "Armatura"
-  },
-  {
-    "id": "sbandati_word_0448",
-    "categoryId": "sbandati",
-    "word": "Naruto",
-    "hint": "Ninja"
-  },
-  {
-    "id": "sbandati_word_0449",
-    "categoryId": "sbandati",
-    "word": "Goku",
-    "hint": "Saiyan"
-  },
-  {
-    "id": "sbandati_word_0450",
-    "categoryId": "sbandati",
-    "word": "Vegeta",
-    "hint": "Goku"
-  },
-  {
-    "id": "sbandati_word_0451",
-    "categoryId": "sbandati",
-    "word": "Barbie",
-    "hint": "Rosa"
-  },
-  {
-    "id": "sbandati_word_0452",
-    "categoryId": "sbandati",
-    "word": "Ken",
-    "hint": "Barbie"
-  },
-  {
-    "id": "sbandati_word_0453",
-    "categoryId": "sbandati",
-    "word": "Minions",
-    "hint": "Gialli"
-  },
-  {
-    "id": "sbandati_word_0454",
-    "categoryId": "sbandati",
-    "word": "Pizza",
-    "hint": "Mozzarella"
-  },
-  {
-    "id": "sbandati_word_0455",
-    "categoryId": "sbandati",
-    "word": "Pasta",
-    "hint": "Spaghetti"
-  },
-  {
-    "id": "sbandati_word_0456",
-    "categoryId": "sbandati",
-    "word": "Lasagne",
-    "hint": "Forno"
-  },
-  {
-    "id": "sbandati_word_0457",
-    "categoryId": "sbandati",
-    "word": "Carbonara",
-    "hint": "Uovo"
-  },
-  {
-    "id": "sbandati_word_0458",
-    "categoryId": "sbandati",
-    "word": "Amatriciana",
-    "hint": "Guanciale"
-  },
-  {
-    "id": "sbandati_word_0459",
-    "categoryId": "sbandati",
-    "word": "Pesto",
-    "hint": "Basilico"
-  },
-  {
-    "id": "sbandati_word_0460",
-    "categoryId": "sbandati",
-    "word": "Ravioli",
-    "hint": "Ripieno"
-  },
-  {
-    "id": "sbandati_word_0461",
-    "categoryId": "sbandati",
-    "word": "Gnocchi",
-    "hint": "Patate"
-  },
-  {
-    "id": "sbandati_word_0462",
-    "categoryId": "sbandati",
-    "word": "Spaghetti",
-    "hint": "Pasta"
-  },
-  {
-    "id": "sbandati_word_0463",
-    "categoryId": "sbandati",
-    "word": "Penne",
-    "hint": "Pasta"
-  },
-  {
-    "id": "sbandati_word_0464",
-    "categoryId": "sbandati",
-    "word": "Tortellini",
-    "hint": "Ripieno"
-  },
-  {
-    "id": "sbandati_word_0465",
-    "categoryId": "sbandati",
-    "word": "Piadina",
-    "hint": "Romagna"
-  },
-  {
-    "id": "sbandati_word_0466",
-    "categoryId": "sbandati",
-    "word": "Focaccia",
-    "hint": "Pane"
-  },
-  {
-    "id": "sbandati_word_0467",
-    "categoryId": "sbandati",
-    "word": "Bruschetta",
-    "hint": "Pomodoro"
-  },
-  {
-    "id": "sbandati_word_0468",
-    "categoryId": "sbandati",
-    "word": "Kebab",
-    "hint": "Notte"
-  },
-  {
-    "id": "sbandati_word_0469",
-    "categoryId": "sbandati",
-    "word": "Hamburger",
-    "hint": "Panino"
-  },
-  {
-    "id": "sbandati_word_0470",
-    "categoryId": "sbandati",
-    "word": "Hotdog",
-    "hint": "Wurstel"
-  },
-  {
-    "id": "sbandati_word_0471",
-    "categoryId": "sbandati",
-    "word": "Wurstel",
-    "hint": "Senape"
-  },
-  {
-    "id": "sbandati_word_0472",
-    "categoryId": "sbandati",
-    "word": "Patatine",
-    "hint": "Fritte"
-  },
-  {
-    "id": "sbandati_word_0473",
-    "categoryId": "sbandati",
-    "word": "Nuggets",
-    "hint": "Pollo"
-  },
-  {
-    "id": "sbandati_word_0474",
-    "categoryId": "sbandati",
-    "word": "Cotoletta",
-    "hint": "Carne"
-  },
-  {
-    "id": "sbandati_word_0475",
-    "categoryId": "sbandati",
-    "word": "Bistecca",
-    "hint": "Carne"
-  },
-  {
-    "id": "sbandati_word_0476",
-    "categoryId": "sbandati",
-    "word": "Pollo",
-    "hint": "Coscia"
-  },
-  {
-    "id": "sbandati_word_0477",
-    "categoryId": "sbandati",
-    "word": "Salsiccia",
-    "hint": "Griglia"
-  },
-  {
-    "id": "sbandati_word_0478",
-    "categoryId": "sbandati",
-    "word": "Salame",
-    "hint": "Panino"
-  },
-  {
-    "id": "sbandati_word_0479",
-    "categoryId": "sbandati",
-    "word": "Prosciutto",
-    "hint": "Panino"
-  },
-  {
-    "id": "sbandati_word_0480",
-    "categoryId": "sbandati",
-    "word": "Mortadella",
-    "hint": "Pistacchio"
-  },
-  {
-    "id": "sbandati_word_0481",
-    "categoryId": "sbandati",
-    "word": "Bresaola",
-    "hint": "Carne"
-  },
-  {
-    "id": "sbandati_word_0482",
-    "categoryId": "sbandati",
-    "word": "Speck",
-    "hint": "Affumicato"
-  },
-  {
-    "id": "sbandati_word_0483",
-    "categoryId": "sbandati",
-    "word": "Bacon",
-    "hint": "Colazione"
-  },
-  {
-    "id": "sbandati_word_0484",
-    "categoryId": "sbandati",
-    "word": "Uova",
-    "hint": "Frittata"
-  },
-  {
-    "id": "sbandati_word_0485",
-    "categoryId": "sbandati",
-    "word": "Frittata",
-    "hint": "Uova"
-  },
-  {
-    "id": "sbandati_word_0486",
-    "categoryId": "sbandati",
-    "word": "Omelette",
-    "hint": "Uova"
-  },
-  {
-    "id": "sbandati_word_0487",
-    "categoryId": "sbandati",
-    "word": "Pancake",
-    "hint": "Sciroppo"
-  },
-  {
-    "id": "sbandati_word_0488",
-    "categoryId": "sbandati",
-    "word": "Crepes",
-    "hint": "Cioccolato"
-  },
-  {
-    "id": "sbandati_word_0489",
-    "categoryId": "sbandati",
-    "word": "Nutella",
-    "hint": "Cioccolato"
-  },
-  {
-    "id": "sbandati_word_0490",
-    "categoryId": "sbandati",
-    "word": "Marmellata",
-    "hint": "Colazione"
-  },
-  {
-    "id": "sbandati_word_0491",
-    "categoryId": "sbandati",
-    "word": "Miele",
-    "hint": "Api"
-  },
-  {
-    "id": "sbandati_word_0492",
-    "categoryId": "sbandati",
-    "word": "Burro",
-    "hint": "Pane"
-  },
-  {
-    "id": "sbandati_word_0493",
-    "categoryId": "sbandati",
-    "word": "Pane",
-    "hint": "Forno"
-  },
-  {
-    "id": "sbandati_word_0494",
-    "categoryId": "sbandati",
-    "word": "Toast",
-    "hint": "Pane"
-  },
-  {
-    "id": "sbandati_word_0495",
-    "categoryId": "sbandati",
-    "word": "Panino",
-    "hint": "Pranzo"
-  },
-  {
-    "id": "sbandati_word_0496",
-    "categoryId": "sbandati",
-    "word": "Tramezzino",
-    "hint": "Bar"
-  },
-  {
-    "id": "sbandati_word_0497",
-    "categoryId": "sbandati",
-    "word": "Croissant",
-    "hint": "Colazione"
-  },
-  {
-    "id": "sbandati_word_0498",
-    "categoryId": "sbandati",
-    "word": "Brioche",
-    "hint": "Colazione"
-  },
-  {
-    "id": "sbandati_word_0499",
-    "categoryId": "sbandati",
-    "word": "Bombolone",
-    "hint": "Crema"
-  },
-  {
-    "id": "sbandati_word_0500",
-    "categoryId": "sbandati",
-    "word": "Ciambella",
-    "hint": "Buco"
-  },
-  {
-    "id": "sbandati_word_0501",
-    "categoryId": "sbandati",
-    "word": "Muffin",
-    "hint": "Dolce"
-  },
-  {
-    "id": "sbandati_word_0502",
-    "categoryId": "sbandati",
-    "word": "Biscotto",
-    "hint": "Colazione"
-  },
-  {
-    "id": "sbandati_word_0503",
-    "categoryId": "sbandati",
-    "word": "Gelato",
-    "hint": "Cono"
-  },
-  {
-    "id": "sbandati_word_0504",
-    "categoryId": "sbandati",
-    "word": "Ghiacciolo",
-    "hint": "Estate"
-  },
-  {
-    "id": "sbandati_word_0505",
-    "categoryId": "sbandati",
-    "word": "Granita",
-    "hint": "Sicilia"
-  },
-  {
-    "id": "sbandati_word_0506",
-    "categoryId": "sbandati",
-    "word": "Tiramisù",
-    "hint": "Mascarpone"
-  },
-  {
-    "id": "sbandati_word_0507",
-    "categoryId": "sbandati",
-    "word": "Cheesecake",
-    "hint": "Formaggio"
-  },
-  {
-    "id": "sbandati_word_0508",
-    "categoryId": "sbandati",
-    "word": "Budino",
-    "hint": "Cucchiaio"
-  },
-  {
-    "id": "sbandati_word_0509",
-    "categoryId": "sbandati",
-    "word": "Caramella",
-    "hint": "Zucchero"
-  },
-  {
-    "id": "sbandati_word_0510",
-    "categoryId": "sbandati",
-    "word": "Lecca-lecca",
-    "hint": "Bastoncino"
-  },
-  {
-    "id": "sbandati_word_0511",
-    "categoryId": "sbandati",
-    "word": "Marshmallow",
-    "hint": "Fuoco"
-  },
-  {
-    "id": "sbandati_word_0512",
-    "categoryId": "sbandati",
-    "word": "Cioccolato",
-    "hint": "Cacao"
-  },
-  {
-    "id": "sbandati_word_0513",
-    "categoryId": "sbandati",
-    "word": "Cacao",
-    "hint": "Cioccolato"
-  },
-  {
-    "id": "sbandati_word_0514",
-    "categoryId": "sbandati",
-    "word": "Torta",
-    "hint": "Candeline"
-  },
-  {
-    "id": "sbandati_word_0515",
-    "categoryId": "sbandati",
-    "word": "Candeline",
-    "hint": "Compleanno"
-  },
-  {
-    "id": "sbandati_word_0516",
-    "categoryId": "sbandati",
-    "word": "Compleanno",
-    "hint": "Torta"
-  },
-  {
-    "id": "sbandati_word_0517",
-    "categoryId": "sbandati",
-    "word": "Cappuccino",
-    "hint": "Colazione"
-  },
-  {
-    "id": "sbandati_word_0518",
-    "categoryId": "sbandati",
-    "word": "Latte",
-    "hint": "Mucca"
-  },
-  {
-    "id": "sbandati_word_0519",
-    "categoryId": "sbandati",
-    "word": "Yogurt",
-    "hint": "Cucchiaio"
-  },
-  {
-    "id": "sbandati_word_0520",
-    "categoryId": "sbandati",
-    "word": "Formaggio",
-    "hint": "Latte"
-  },
-  {
-    "id": "sbandati_word_0521",
-    "categoryId": "sbandati",
-    "word": "Mozzarella",
-    "hint": "Pizza"
-  },
-  {
-    "id": "sbandati_word_0522",
-    "categoryId": "sbandati",
-    "word": "Gorgonzola",
-    "hint": "Formaggio"
-  },
-  {
-    "id": "sbandati_word_0523",
-    "categoryId": "sbandati",
-    "word": "Parmigiano",
-    "hint": "Pasta"
-  },
-  {
-    "id": "sbandati_word_0524",
-    "categoryId": "sbandati",
-    "word": "Ricotta",
-    "hint": "Dolce"
-  },
-  {
-    "id": "sbandati_word_0525",
-    "categoryId": "sbandati",
-    "word": "Burrata",
-    "hint": "Puglia"
-  },
-  {
-    "id": "sbandati_word_0526",
-    "categoryId": "sbandati",
-    "word": "Feta",
-    "hint": "Grecia"
-  },
-  {
-    "id": "sbandati_word_0527",
-    "categoryId": "sbandati",
-    "word": "Sushi",
-    "hint": "Riso"
-  },
-  {
-    "id": "sbandati_word_0528",
-    "categoryId": "sbandati",
-    "word": "Ramen",
-    "hint": "Brodo"
-  },
-  {
-    "id": "sbandati_word_0529",
-    "categoryId": "sbandati",
-    "word": "Tacos",
-    "hint": "Messico"
-  },
-  {
-    "id": "sbandati_word_0530",
-    "categoryId": "sbandati",
-    "word": "Burrito",
-    "hint": "Messico"
-  },
-  {
-    "id": "sbandati_word_0531",
-    "categoryId": "sbandati",
-    "word": "Nachos",
-    "hint": "Formaggio"
-  },
-  {
-    "id": "sbandati_word_0532",
-    "categoryId": "sbandati",
-    "word": "Maionese",
-    "hint": "Uova"
-  },
-  {
-    "id": "sbandati_word_0533",
-    "categoryId": "sbandati",
-    "word": "Ketchup",
-    "hint": "Pomodoro"
-  },
-  {
-    "id": "sbandati_word_0534",
-    "categoryId": "sbandati",
-    "word": "Senape",
-    "hint": "Hotdog"
-  },
-  {
-    "id": "sbandati_word_0535",
-    "categoryId": "sbandati",
-    "word": "Peperoncino",
-    "hint": "Piccante"
-  },
-  {
-    "id": "sbandati_word_0536",
-    "categoryId": "sbandati",
-    "word": "Sale",
-    "hint": "Salato"
-  },
-  {
-    "id": "sbandati_word_0537",
-    "categoryId": "sbandati",
-    "word": "Pepe",
-    "hint": "Spezie"
-  },
-  {
-    "id": "sbandati_word_0538",
-    "categoryId": "sbandati",
-    "word": "Limone",
-    "hint": "Aspro"
-  },
-  {
-    "id": "sbandati_word_0539",
-    "categoryId": "sbandati",
-    "word": "Banana",
-    "hint": "Giallo"
-  },
-  {
-    "id": "sbandati_word_0540",
-    "categoryId": "sbandati",
-    "word": "Fragola",
-    "hint": "Rosso"
-  },
-  {
-    "id": "sbandati_word_0541",
-    "categoryId": "sbandati",
-    "word": "Mela",
-    "hint": "Frutto"
-  },
-  {
-    "id": "sbandati_word_0542",
-    "categoryId": "sbandati",
-    "word": "Pera",
-    "hint": "Frutto"
-  },
-  {
-    "id": "sbandati_word_0543",
-    "categoryId": "sbandati",
-    "word": "Pesca",
-    "hint": "Frutto"
-  },
-  {
-    "id": "sbandati_word_0544",
-    "categoryId": "sbandati",
-    "word": "Kiwi",
-    "hint": "Verde"
-  },
-  {
-    "id": "sbandati_word_0545",
-    "categoryId": "sbandati",
-    "word": "Mango",
-    "hint": "Tropicale"
-  },
-  {
-    "id": "sbandati_word_0546",
-    "categoryId": "sbandati",
-    "word": "Avocado",
-    "hint": "Toast"
-  },
-  {
-    "id": "sbandati_word_0547",
-    "categoryId": "sbandati",
-    "word": "Ananas",
-    "hint": "Tropicale"
-  },
-  {
-    "id": "sbandati_word_0548",
-    "categoryId": "sbandati",
-    "word": "Cocco",
-    "hint": "Palma"
-  },
-  {
-    "id": "sbandati_word_0549",
-    "categoryId": "sbandati",
-    "word": "Anguria",
-    "hint": "Estate"
-  },
-  {
-    "id": "sbandati_word_0550",
-    "categoryId": "sbandati",
-    "word": "Melone",
-    "hint": "Estate"
-  },
-  {
-    "id": "sbandati_word_0551",
-    "categoryId": "sbandati",
-    "word": "Uva",
-    "hint": "Vino"
-  },
-  {
-    "id": "sbandati_word_0552",
-    "categoryId": "sbandati",
-    "word": "Arancia",
-    "hint": "Spremuta"
-  },
-  {
-    "id": "sbandati_word_0553",
-    "categoryId": "sbandati",
-    "word": "Mandarino",
-    "hint": "Inverno"
-  },
-  {
-    "id": "sbandati_word_0554",
-    "categoryId": "sbandati",
-    "word": "Mandorla",
-    "hint": "Frutta"
-  },
-  {
-    "id": "sbandati_word_0555",
-    "categoryId": "sbandati",
-    "word": "Pistacchio",
-    "hint": "Verde"
-  },
-  {
-    "id": "sbandati_word_0556",
-    "categoryId": "sbandati",
-    "word": "Arachidi",
-    "hint": "Bar"
-  },
-  {
-    "id": "sbandati_word_0557",
-    "categoryId": "sbandati",
-    "word": "Olive",
-    "hint": "Aperitivo"
-  },
-  {
-    "id": "sbandati_word_0558",
-    "categoryId": "sbandati",
-    "word": "Carote",
-    "hint": "Coniglio"
-  },
-  {
-    "id": "sbandati_word_0559",
-    "categoryId": "sbandati",
-    "word": "Patata",
-    "hint": "Fritta"
-  },
-  {
-    "id": "sbandati_word_0560",
-    "categoryId": "sbandati",
-    "word": "Pomodoro",
-    "hint": "Rosso"
-  },
-  {
-    "id": "sbandati_word_0561",
-    "categoryId": "sbandati",
-    "word": "Insalata",
-    "hint": "Verde"
-  },
-  {
-    "id": "sbandati_word_0562",
-    "categoryId": "sbandati",
-    "word": "Cetriolo",
-    "hint": "Verde"
-  },
-  {
-    "id": "sbandati_word_0563",
-    "categoryId": "sbandati",
-    "word": "Zucchina",
-    "hint": "Verdura"
-  },
-  {
-    "id": "sbandati_word_0564",
-    "categoryId": "sbandati",
-    "word": "Melanzana",
-    "hint": "Viola"
-  },
-  {
-    "id": "sbandati_word_0565",
-    "categoryId": "sbandati",
-    "word": "Funghi",
-    "hint": "Bosco"
-  },
-  {
-    "id": "sbandati_word_0566",
-    "categoryId": "sbandati",
-    "word": "Tartufo",
-    "hint": "Costoso"
-  },
-  {
-    "id": "sbandati_word_0567",
-    "categoryId": "sbandati",
-    "word": "Macchina",
-    "hint": "Volante"
-  },
-  {
-    "id": "sbandati_word_0568",
-    "categoryId": "sbandati",
-    "word": "Automobile",
-    "hint": "Volante"
-  },
-  {
-    "id": "sbandati_word_0569",
-    "categoryId": "sbandati",
-    "word": "Motorino",
-    "hint": "Casco"
-  },
-  {
-    "id": "sbandati_word_0570",
-    "categoryId": "sbandati",
-    "word": "Scooter",
-    "hint": "Casco"
-  },
-  {
-    "id": "sbandati_word_0571",
-    "categoryId": "sbandati",
-    "word": "Moto",
-    "hint": "Casco"
-  },
-  {
-    "id": "sbandati_word_0572",
-    "categoryId": "sbandati",
-    "word": "Bicicletta",
-    "hint": "Pedali"
-  },
-  {
-    "id": "sbandati_word_0573",
-    "categoryId": "sbandati",
-    "word": "Monopattino",
-    "hint": "Ruote"
-  },
-  {
-    "id": "sbandati_word_0574",
-    "categoryId": "sbandati",
-    "word": "Autobus",
-    "hint": "Fermata"
-  },
-  {
-    "id": "sbandati_word_0575",
-    "categoryId": "sbandati",
-    "word": "Tram",
-    "hint": "Binari"
-  },
-  {
-    "id": "sbandati_word_0576",
-    "categoryId": "sbandati",
-    "word": "Metro",
-    "hint": "Stazione"
-  },
-  {
-    "id": "sbandati_word_0577",
-    "categoryId": "sbandati",
-    "word": "Taxi",
-    "hint": "Corse"
-  },
-  {
-    "id": "sbandati_word_0578",
-    "categoryId": "sbandati",
-    "word": "Treno",
-    "hint": "Binari"
-  },
-  {
-    "id": "sbandati_word_0579",
-    "categoryId": "sbandati",
-    "word": "Aereo",
-    "hint": "Volo"
-  },
-  {
-    "id": "sbandati_word_0580",
-    "categoryId": "sbandati",
-    "word": "Elicottero",
-    "hint": "Eliche"
-  },
-  {
-    "id": "sbandati_word_0581",
-    "categoryId": "sbandati",
-    "word": "Nave",
-    "hint": "Mare"
-  },
-  {
-    "id": "sbandati_word_0582",
-    "categoryId": "sbandati",
-    "word": "Barca",
-    "hint": "Mare"
-  },
-  {
-    "id": "sbandati_word_0583",
-    "categoryId": "sbandati",
-    "word": "Gommone",
-    "hint": "Mare"
-  },
-  {
-    "id": "sbandati_word_0584",
-    "categoryId": "sbandati",
-    "word": "Yacht",
-    "hint": "Lusso"
-  },
-  {
-    "id": "sbandati_word_0585",
-    "categoryId": "sbandati",
-    "word": "Patente",
-    "hint": "Guidare"
-  },
-  {
-    "id": "sbandati_word_0586",
-    "categoryId": "sbandati",
-    "word": "Volante",
-    "hint": "Macchina"
-  },
-  {
-    "id": "sbandati_word_0587",
-    "categoryId": "sbandati",
-    "word": "Freno",
-    "hint": "Pedale"
-  },
-  {
-    "id": "sbandati_word_0588",
-    "categoryId": "sbandati",
-    "word": "Acceleratore",
-    "hint": "Pedale"
-  },
-  {
-    "id": "sbandati_word_0589",
-    "categoryId": "sbandati",
-    "word": "Frizione",
     "hint": "Cambio"
   },
   {
-    "id": "sbandati_word_0590",
+    "id": "sbandati-0314",
     "categoryId": "sbandati",
-    "word": "Cambio",
-    "hint": "Marce"
+    "word": "Stripper",
+    "hint": "Ballerino"
   },
   {
-    "id": "sbandati_word_0591",
+    "id": "sbandati-0315",
     "categoryId": "sbandati",
-    "word": "Parcheggio",
-    "hint": "Macchina"
+    "word": "Palo",
+    "hint": "Lampione"
   },
   {
-    "id": "sbandati_word_0592",
+    "id": "sbandati-0316",
     "categoryId": "sbandati",
-    "word": "Garage",
-    "hint": "Auto"
+    "word": "Twerk",
+    "hint": "Squat"
   },
   {
-    "id": "sbandati_word_0593",
+    "id": "sbandati-0317",
     "categoryId": "sbandati",
-    "word": "Benzina",
-    "hint": "Pompa"
+    "word": "Succhiotto",
+    "hint": "Livido"
   },
   {
-    "id": "sbandati_word_0594",
+    "id": "sbandati-0318",
     "categoryId": "sbandati",
-    "word": "Diesel",
-    "hint": "Carburante"
+    "word": "Palpeggiamento",
+    "hint": "Massaggio"
   },
   {
-    "id": "sbandati_word_0595",
+    "id": "sbandati-0319",
     "categoryId": "sbandati",
-    "word": "Carburante",
-    "hint": "Auto"
+    "word": "Rimorchiare",
+    "hint": "Pescare"
   },
   {
-    "id": "sbandati_word_0596",
+    "id": "sbandati-0320",
     "categoryId": "sbandati",
-    "word": "Benzinaio",
-    "hint": "Pompa"
+    "word": "Seduzione",
+    "hint": "Pubblicità"
   },
   {
-    "id": "sbandati_word_0597",
+    "id": "sbandati-0321",
     "categoryId": "sbandati",
-    "word": "Autostrada",
-    "hint": "Pedaggio"
+    "word": "Tentazione",
+    "hint": "Offerta"
   },
   {
-    "id": "sbandati_word_0598",
+    "id": "sbandati-0322",
     "categoryId": "sbandati",
-    "word": "Casello",
-    "hint": "Autostrada"
+    "word": "Attrazione",
+    "hint": "Calamita"
   },
   {
-    "id": "sbandati_word_0599",
+    "id": "sbandati-0323",
     "categoryId": "sbandati",
-    "word": "Pedaggio",
-    "hint": "Casello"
+    "word": "Feticcio",
+    "hint": "Collezione"
   },
   {
-    "id": "sbandati_word_0600",
+    "id": "sbandati-0324",
     "categoryId": "sbandati",
-    "word": "Semaforo",
-    "hint": "Rosso"
+    "word": "Sexting",
+    "hint": "Dettato"
   },
   {
-    "id": "sbandati_word_0601",
+    "id": "sbandati-0325",
     "categoryId": "sbandati",
-    "word": "Rotonda",
-    "hint": "Strada"
+    "word": "Nudo",
+    "hint": "Manichino"
   },
   {
-    "id": "sbandati_word_0602",
+    "id": "sbandati-0326",
     "categoryId": "sbandati",
-    "word": "Strisce",
-    "hint": "Pedoni"
+    "word": "Nudista",
+    "hint": "Statua"
   },
   {
-    "id": "sbandati_word_0603",
+    "id": "sbandati-0327",
     "categoryId": "sbandati",
-    "word": "Marciapiede",
-    "hint": "Pedoni"
+    "word": "Intimo",
+    "hint": "Segreto"
   },
   {
-    "id": "sbandati_word_0604",
+    "id": "sbandati-0328",
     "categoryId": "sbandati",
-    "word": "Zebra",
-    "hint": "Strisce"
+    "word": "Verginità",
+    "hint": "Patentato"
   },
   {
-    "id": "sbandati_word_0605",
+    "id": "sbandati-0329",
     "categoryId": "sbandati",
-    "word": "Attraversamento",
-    "hint": "Pedoni"
+    "word": "Orgasmo",
+    "hint": "Fuochi"
   },
   {
-    "id": "sbandati_word_0606",
+    "id": "sbandati-0330",
     "categoryId": "sbandati",
-    "word": "Incrocio",
-    "hint": "Strade"
+    "word": "Scopata",
+    "hint": "Allenamento"
   },
   {
-    "id": "sbandati_word_0607",
+    "id": "sbandati-0331",
     "categoryId": "sbandati",
-    "word": "Rotatoria",
-    "hint": "Macchine"
+    "word": "Triangolo",
+    "hint": "Tris"
   },
   {
-    "id": "sbandati_word_0608",
+    "id": "sbandati-0332",
     "categoryId": "sbandati",
-    "word": "Orologio",
-    "hint": "Polso"
+    "word": "Orgia",
+    "hint": "Riunione"
   },
   {
-    "id": "sbandati_word_0609",
+    "id": "sbandati-0333",
     "categoryId": "sbandati",
-    "word": "Cronometro",
-    "hint": "Tempo"
+    "word": "Bordello",
+    "hint": "Mercato"
   },
   {
-    "id": "sbandati_word_0610",
+    "id": "sbandati-0334",
     "categoryId": "sbandati",
-    "word": "Calendario",
-    "hint": "Date"
+    "word": "Escort",
+    "hint": "Autista"
   },
   {
-    "id": "sbandati_word_0611",
+    "id": "sbandati-0335",
     "categoryId": "sbandati",
-    "word": "Orario",
-    "hint": "Orologio"
+    "word": "Prostituta",
+    "hint": "Attrice"
   },
   {
-    "id": "sbandati_word_0612",
+    "id": "sbandati-0336",
     "categoryId": "sbandati",
-    "word": "Zaino",
-    "hint": "Scuola"
+    "word": "Gigolò",
+    "hint": "Cameriere"
   },
   {
-    "id": "sbandati_word_0613",
+    "id": "sbandati-0337",
     "categoryId": "sbandati",
-    "word": "Valigia",
-    "hint": "Viaggio"
+    "word": "Crush",
+    "hint": "Cottta"
   },
   {
-    "id": "sbandati_word_0614",
+    "id": "sbandati-0338",
     "categoryId": "sbandati",
-    "word": "Trolley",
-    "hint": "Aeroporto"
+    "word": "Infatuazione",
+    "hint": "Febbre"
   },
   {
-    "id": "sbandati_word_0615",
+    "id": "sbandati-0339",
     "categoryId": "sbandati",
-    "word": "Portafoglio",
-    "hint": "Soldi"
+    "word": "Dichiarazione",
+    "hint": "Confessione"
   },
   {
-    "id": "sbandati_word_0616",
+    "id": "sbandati-0340",
     "categoryId": "sbandati",
-    "word": "Bancomat",
-    "hint": "Carta"
+    "word": "Serenata",
+    "hint": "Karaoke"
   },
   {
-    "id": "sbandati_word_0617",
-    "categoryId": "sbandati",
-    "word": "Contanti",
-    "hint": "Banconote"
-  },
-  {
-    "id": "sbandati_word_0618",
-    "categoryId": "sbandati",
-    "word": "Monete",
-    "hint": "Spiccioli"
-  },
-  {
-    "id": "sbandati_word_0619",
-    "categoryId": "sbandati",
-    "word": "Banconota",
-    "hint": "Soldi"
-  },
-  {
-    "id": "sbandati_word_0620",
-    "categoryId": "sbandati",
-    "word": "Scontrino",
-    "hint": "Spesa"
-  },
-  {
-    "id": "sbandati_word_0621",
-    "categoryId": "sbandati",
-    "word": "Supermercato",
-    "hint": "Carrello"
-  },
-  {
-    "id": "sbandati_word_0622",
-    "categoryId": "sbandati",
-    "word": "Carrello",
-    "hint": "Spesa"
-  },
-  {
-    "id": "sbandati_word_0623",
-    "categoryId": "sbandati",
-    "word": "Cassa",
-    "hint": "Supermercato"
-  },
-  {
-    "id": "sbandati_word_0624",
-    "categoryId": "sbandati",
-    "word": "Commesso",
-    "hint": "Negozio"
-  },
-  {
-    "id": "sbandati_word_0625",
-    "categoryId": "sbandati",
-    "word": "Negozio",
-    "hint": "Acquisti"
-  },
-  {
-    "id": "sbandati_word_0626",
-    "categoryId": "sbandati",
-    "word": "Shopping",
-    "hint": "Soldi"
-  },
-  {
-    "id": "sbandati_word_0627",
-    "categoryId": "sbandati",
-    "word": "Sconto",
-    "hint": "Prezzo"
-  },
-  {
-    "id": "sbandati_word_0628",
-    "categoryId": "sbandati",
-    "word": "Saldi",
-    "hint": "Negozi"
-  },
-  {
-    "id": "sbandati_word_0629",
+    "id": "sbandati-0341",
     "categoryId": "sbandati",
     "word": "Regalo",
-    "hint": "Compleanno"
+    "hint": "Tangente"
   },
   {
-    "id": "sbandati_word_0630",
+    "id": "sbandati-0342",
+    "categoryId": "sbandati",
+    "word": "Anniversario",
+    "hint": "Scadenza"
+  },
+  {
+    "id": "sbandati-0343",
+    "categoryId": "sbandati",
+    "word": "Cupido",
+    "hint": "Cecchino"
+  },
+  {
+    "id": "sbandati-0344",
+    "categoryId": "sbandati",
+    "word": "Frequentazione",
+    "hint": "Tirocinio"
+  },
+  {
+    "id": "sbandati-0345",
+    "categoryId": "sbandati",
+    "word": "Friendzone",
+    "hint": "Panchina"
+  },
+  {
+    "id": "sbandati-0346",
+    "categoryId": "sbandati",
+    "word": "Tossico",
+    "hint": "Radioattivo"
+  },
+  {
+    "id": "sbandati-0347",
+    "categoryId": "sbandati",
+    "word": "Manipolatore",
+    "hint": "Prestigiatore"
+  },
+  {
+    "id": "sbandati-0348",
+    "categoryId": "sbandati",
+    "word": "Narcisista",
+    "hint": "Specchio"
+  },
+  {
+    "id": "sbandati-0349",
+    "categoryId": "sbandati",
+    "word": "Stalker",
+    "hint": "Detective"
+  },
+  {
+    "id": "sbandati-0350",
+    "categoryId": "sbandati",
+    "word": "Pedinamento",
+    "hint": "Passeggiata"
+  },
+  {
+    "id": "sbandati-0351",
+    "categoryId": "sbandati",
+    "word": "Appostamento",
+    "hint": "Picnic"
+  },
+  {
+    "id": "sbandati-0352",
+    "categoryId": "sbandati",
+    "word": "Scoperto",
+    "hint": "Sgamato"
+  },
+  {
+    "id": "sbandati-0353",
+    "categoryId": "sbandati",
+    "word": "Scoperta",
+    "hint": "Tradimento"
+  },
+  {
+    "id": "sbandati-0354",
+    "categoryId": "sbandati",
+    "word": "Imbarazzo",
+    "hint": "Silenzio"
+  },
+  {
+    "id": "sbandati-0355",
+    "categoryId": "sbandati",
+    "word": "Vergogna",
+    "hint": "Rossore"
+  },
+  {
+    "id": "sbandati-0356",
+    "categoryId": "sbandati",
+    "word": "Intruso",
+    "hint": "Coinquilino"
+  },
+  {
+    "id": "sbandati-0357",
+    "categoryId": "sbandati",
+    "word": "Scroccone",
+    "hint": "Parente"
+  },
+  {
+    "id": "sbandati-0358",
+    "categoryId": "sbandati",
+    "word": "Scrocco",
+    "hint": "Invito"
+  },
+  {
+    "id": "sbandati-0359",
+    "categoryId": "sbandati",
+    "word": "Festa",
+    "hint": "Riunione"
+  },
+  {
+    "id": "sbandati-0360",
+    "categoryId": "sbandati",
+    "word": "Compleanno",
+    "hint": "Funerale"
+  },
+  {
+    "id": "sbandati-0361",
     "categoryId": "sbandati",
     "word": "Pacco",
-    "hint": "Consegna"
+    "hint": "Fregatura"
   },
   {
-    "id": "sbandati_word_0631",
+    "id": "sbandati-0362",
     "categoryId": "sbandati",
-    "word": "Corriere",
+    "word": "After",
+    "hint": "Alba"
+  },
+  {
+    "id": "sbandati-0363",
+    "categoryId": "sbandati",
+    "word": "Preparty",
+    "hint": "Riscaldamento"
+  },
+  {
+    "id": "sbandati-0364",
+    "categoryId": "sbandati",
+    "word": "Sbandato",
+    "hint": "Navigatore"
+  },
+  {
+    "id": "sbandati-0365",
+    "categoryId": "sbandati",
+    "word": "Disastro",
+    "hint": "Capolavoro"
+  },
+  {
+    "id": "sbandati-0366",
+    "categoryId": "sbandati",
+    "word": "Cazzata",
+    "hint": "Genialata"
+  },
+  {
+    "id": "sbandati-0367",
+    "categoryId": "sbandati",
+    "word": "Idiozia",
+    "hint": "Strategia"
+  },
+  {
+    "id": "sbandati-0368",
+    "categoryId": "sbandati",
+    "word": "Genio",
+    "hint": "Pirla"
+  },
+  {
+    "id": "sbandati-0369",
+    "categoryId": "sbandati",
+    "word": "Scemo",
+    "hint": "Fenomeno"
+  },
+  {
+    "id": "sbandati-0370",
+    "categoryId": "sbandati",
+    "word": "Cretino",
+    "hint": "Campione"
+  },
+  {
+    "id": "sbandati-0371",
+    "categoryId": "sbandati",
+    "word": "Pagliaccio",
+    "hint": "Presentatore"
+  },
+  {
+    "id": "sbandati-0372",
+    "categoryId": "sbandati",
+    "word": "Clown",
+    "hint": "Politico"
+  },
+  {
+    "id": "sbandati-0373",
+    "categoryId": "sbandati",
+    "word": "Buffone",
+    "hint": "Comico"
+  },
+  {
+    "id": "sbandati-0374",
+    "categoryId": "sbandati",
+    "word": "Polemica",
+    "hint": "Processo"
+  },
+  {
+    "id": "sbandati-0375",
+    "categoryId": "sbandati",
+    "word": "Ritardo",
+    "hint": "FusoOrario"
+  },
+  {
+    "id": "sbandati-0376",
+    "categoryId": "sbandati",
+    "word": "Bidone",
     "hint": "Pacco"
   },
   {
-    "id": "sbandati_word_0632",
+    "id": "sbandati-0377",
     "categoryId": "sbandati",
-    "word": "Amazon",
-    "hint": "Consegna"
+    "word": "Paccaro",
+    "hint": "Corriere"
   },
   {
-    "id": "sbandati_word_0633",
+    "id": "sbandati-0378",
     "categoryId": "sbandati",
-    "word": "Reso",
-    "hint": "Negozio"
+    "word": "Bugiardo",
+    "hint": "Attore"
   },
   {
-    "id": "sbandati_word_0634",
+    "id": "sbandati-0379",
     "categoryId": "sbandati",
-    "word": "Armadio",
-    "hint": "Vestiti"
+    "word": "Mentire",
+    "hint": "Recitare"
   },
   {
-    "id": "sbandati_word_0635",
+    "id": "sbandati-0380",
     "categoryId": "sbandati",
-    "word": "Cassetto",
-    "hint": "Armadio"
+    "word": "Furbo",
+    "hint": "Truffatore"
   },
   {
-    "id": "sbandati_word_0636",
+    "id": "sbandati-0381",
     "categoryId": "sbandati",
-    "word": "Specchio",
-    "hint": "Bagno"
+    "word": "Fregare",
+    "hint": "Rubare"
   },
   {
-    "id": "sbandati_word_0637",
+    "id": "sbandati-0382",
     "categoryId": "sbandati",
-    "word": "Finestra",
-    "hint": "Vetro"
+    "word": "Scippatore",
+    "hint": "Borseggiatore"
   },
   {
-    "id": "sbandati_word_0638",
+    "id": "sbandati-0383",
     "categoryId": "sbandati",
-    "word": "Balcone",
-    "hint": "Casa"
+    "word": "Borseggiatore",
+    "hint": "Prestigiatore"
   },
   {
-    "id": "sbandati_word_0639",
+    "id": "sbandati-0384",
     "categoryId": "sbandati",
-    "word": "Porta",
-    "hint": "Chiave"
+    "word": "Ladro",
+    "hint": "Magazziniere"
   },
   {
-    "id": "sbandati_word_0640",
+    "id": "sbandati-0385",
     "categoryId": "sbandati",
-    "word": "Chiave",
-    "hint": "Porta"
+    "word": "Inseguimento",
+    "hint": "Gara"
   },
   {
-    "id": "sbandati_word_0641",
+    "id": "sbandati-0386",
     "categoryId": "sbandati",
-    "word": "Serratura",
-    "hint": "Chiave"
+    "word": "Scappare",
+    "hint": "Correre"
   },
   {
-    "id": "sbandati_word_0642",
+    "id": "sbandati-0387",
     "categoryId": "sbandati",
-    "word": "Lucchetto",
-    "hint": "Chiave"
+    "word": "Sgombero",
+    "hint": "Trasloco"
   },
   {
-    "id": "sbandati_word_0643",
+    "id": "sbandati-0388",
     "categoryId": "sbandati",
-    "word": "Citofono",
-    "hint": "Portone"
+    "word": "Vigile",
+    "hint": "Bidello"
   },
   {
-    "id": "sbandati_word_0644",
+    "id": "sbandati-0389",
     "categoryId": "sbandati",
-    "word": "Campanello",
-    "hint": "Porta"
+    "word": "Controllore",
+    "hint": "Professore"
   },
   {
-    "id": "sbandati_word_0645",
+    "id": "sbandati-0390",
     "categoryId": "sbandati",
-    "word": "Cuscino",
-    "hint": "Letto"
+    "word": "Biglietto",
+    "hint": "Multa"
   },
   {
-    "id": "sbandati_word_0646",
+    "id": "sbandati-0391",
     "categoryId": "sbandati",
-    "word": "Coperta",
-    "hint": "Letto"
+    "word": "Convalida",
+    "hint": "Timbratura"
   },
   {
-    "id": "sbandati_word_0647",
+    "id": "sbandati-0392",
     "categoryId": "sbandati",
-    "word": "Cucina",
-    "hint": "Fornelli"
+    "word": "Abbonamento",
+    "hint": "Fidanzamento"
   },
   {
-    "id": "sbandati_word_0648",
+    "id": "sbandati-0393",
     "categoryId": "sbandati",
-    "word": "Bagno",
-    "hint": "Doccia"
+    "word": "Ultimatum",
+    "hint": "Scadenza"
   },
   {
-    "id": "sbandati_word_0649",
+    "id": "sbandati-0394",
     "categoryId": "sbandati",
-    "word": "Salotto",
-    "hint": "Divano"
+    "word": "Interrogazione",
+    "hint": "Processo"
   },
   {
-    "id": "sbandati_word_0650",
+    "id": "sbandati-0395",
     "categoryId": "sbandati",
-    "word": "Camera",
-    "hint": "Letto"
+    "word": "Dimissioni",
+    "hint": "Fuga"
   },
   {
-    "id": "sbandati_word_0651",
+    "id": "sbandati-0396",
     "categoryId": "sbandati",
-    "word": "Frigorifero",
-    "hint": "Freddo"
+    "word": "Timbratura",
+    "hint": "Timbro"
   },
   {
-    "id": "sbandati_word_0652",
+    "id": "sbandati-0397",
     "categoryId": "sbandati",
-    "word": "Freezer",
-    "hint": "Ghiaccio"
+    "word": "Straordinario",
+    "hint": "Afterparty"
   },
   {
-    "id": "sbandati_word_0653",
+    "id": "sbandati-0398",
     "categoryId": "sbandati",
-    "word": "Forno",
-    "hint": "Pizza"
+    "word": "Smartworking",
+    "hint": "Vacanza"
   },
   {
-    "id": "sbandati_word_0654",
+    "id": "sbandati-0399",
     "categoryId": "sbandati",
-    "word": "Microonde",
-    "hint": "Riscaldare"
+    "word": "Bonus",
+    "hint": "Mancia"
   },
   {
-    "id": "sbandati_word_0655",
+    "id": "sbandati-0400",
     "categoryId": "sbandati",
-    "word": "Fornello",
-    "hint": "Pentola"
+    "word": "Fattura",
+    "hint": "Multa"
   },
   {
-    "id": "sbandati_word_0656",
+    "id": "sbandati-0401",
     "categoryId": "sbandati",
-    "word": "Pentola",
-    "hint": "Pasta"
+    "word": "LinkedIn",
+    "hint": "Tinder"
   },
   {
-    "id": "sbandati_word_0657",
+    "id": "sbandati-0402",
     "categoryId": "sbandati",
-    "word": "Padella",
-    "hint": "Frittata"
+    "word": "Recruiter",
+    "hint": "Rimorchiatore"
   },
   {
-    "id": "sbandati_word_0658",
+    "id": "sbandati-0403",
     "categoryId": "sbandati",
-    "word": "Forchetta",
-    "hint": "Pasta"
+    "word": "Networking",
+    "hint": "Rimorchio"
   },
   {
-    "id": "sbandati_word_0659",
+    "id": "sbandati-0404",
     "categoryId": "sbandati",
-    "word": "Cucchiaio",
-    "hint": "Minestra"
+    "word": "Startup",
+    "hint": "Setta"
   },
   {
-    "id": "sbandati_word_0660",
+    "id": "sbandati-0405",
     "categoryId": "sbandati",
-    "word": "Piatto",
-    "hint": "Cena"
+    "word": "Founder",
+    "hint": "Guru"
   },
   {
-    "id": "sbandati_word_0661",
+    "id": "sbandati-0406",
     "categoryId": "sbandati",
-    "word": "Tovaglia",
-    "hint": "Tavolo"
+    "word": "Motivatore",
+    "hint": "Predicatore"
   },
   {
-    "id": "sbandati_word_0662",
+    "id": "sbandati-0407",
     "categoryId": "sbandati",
-    "word": "Tavolo",
-    "hint": "Cena"
+    "word": "Guru",
+    "hint": "Influencer"
   },
   {
-    "id": "sbandati_word_0663",
+    "id": "sbandati-0408",
     "categoryId": "sbandati",
-    "word": "Sedia",
-    "hint": "Sedersi"
+    "word": "Patreon",
+    "hint": "OnlyFans"
   },
   {
-    "id": "sbandati_word_0664",
+    "id": "sbandati-0409",
     "categoryId": "sbandati",
-    "word": "Sgabello",
-    "hint": "Bar"
+    "word": "Pornhub",
+    "hint": "YouTube"
   },
   {
-    "id": "sbandati_word_0665",
+    "id": "sbandati-0410",
     "categoryId": "sbandati",
-    "word": "Lampada",
-    "hint": "Luce"
+    "word": "Badoo",
+    "hint": "Facebook"
   },
   {
-    "id": "sbandati_word_0666",
+    "id": "sbandati-0411",
     "categoryId": "sbandati",
-    "word": "Interruttore",
-    "hint": "Luce"
+    "word": "Grindr",
+    "hint": "Tinder"
   },
   {
-    "id": "sbandati_word_0667",
+    "id": "sbandati-0412",
     "categoryId": "sbandati",
-    "word": "Presa",
-    "hint": "Elettricità"
+    "word": "Chatbot",
+    "hint": "Confessore"
   },
   {
-    "id": "sbandati_word_0668",
+    "id": "sbandati-0413",
     "categoryId": "sbandati",
-    "word": "Prolunga",
-    "hint": "Spina"
+    "word": "AI",
+    "hint": "Indovino"
   },
   {
-    "id": "sbandati_word_0669",
+    "id": "sbandati-0414",
     "categoryId": "sbandati",
-    "word": "Candela",
-    "hint": "Fuoco"
+    "word": "Deepfake",
+    "hint": "Fotomontaggio"
   },
   {
-    "id": "sbandati_word_0670",
+    "id": "sbandati-0415",
     "categoryId": "sbandati",
-    "word": "Fiammifero",
-    "hint": "Fuoco"
+    "word": "Videochiamata",
+    "hint": "Interrogatorio"
   },
   {
-    "id": "sbandati_word_0671",
+    "id": "sbandati-0416",
     "categoryId": "sbandati",
-    "word": "Scotch",
-    "hint": "Adesivo"
-  },
-  {
-    "id": "sbandati_word_0672",
-    "categoryId": "sbandati",
-    "word": "Colla",
-    "hint": "Attaccare"
-  },
-  {
-    "id": "sbandati_word_0673",
-    "categoryId": "sbandati",
-    "word": "Forbici",
-    "hint": "Tagliare"
-  },
-  {
-    "id": "sbandati_word_0674",
-    "categoryId": "sbandati",
-    "word": "Martello",
-    "hint": "Chiodo"
-  },
-  {
-    "id": "sbandati_word_0675",
-    "categoryId": "sbandati",
-    "word": "Cacciavite",
-    "hint": "Vite"
-  },
-  {
-    "id": "sbandati_word_0676",
-    "categoryId": "sbandati",
-    "word": "Vite",
-    "hint": "Cacciavite"
-  },
-  {
-    "id": "sbandati_word_0677",
-    "categoryId": "sbandati",
-    "word": "Trapano",
-    "hint": "Buco"
-  },
-  {
-    "id": "sbandati_word_0678",
-    "categoryId": "sbandati",
-    "word": "Sega",
-    "hint": "Legno"
-  },
-  {
-    "id": "sbandati_word_0679",
-    "categoryId": "sbandati",
-    "word": "Seghetto",
-    "hint": "Legno"
-  },
-  {
-    "id": "sbandati_word_0680",
-    "categoryId": "sbandati",
-    "word": "Falegname",
-    "hint": "Legno"
-  },
-  {
-    "id": "sbandati_word_0681",
-    "categoryId": "sbandati",
-    "word": "Muratore",
-    "hint": "Mattoni"
-  },
-  {
-    "id": "sbandati_word_0682",
-    "categoryId": "sbandati",
-    "word": "Idraulico",
-    "hint": "Tubi"
-  },
-  {
-    "id": "sbandati_word_0683",
-    "categoryId": "sbandati",
-    "word": "Elettricista",
-    "hint": "Fili"
-  },
-  {
-    "id": "sbandati_word_0684",
-    "categoryId": "sbandati",
-    "word": "Pittore",
-    "hint": "Pennello"
-  },
-  {
-    "id": "sbandati_word_0685",
-    "categoryId": "sbandati",
-    "word": "Pennello",
-    "hint": "Vernice"
-  },
-  {
-    "id": "sbandati_word_0686",
-    "categoryId": "sbandati",
-    "word": "Secchio",
-    "hint": "Acqua"
-  },
-  {
-    "id": "sbandati_word_0687",
-    "categoryId": "sbandati",
-    "word": "Scala",
-    "hint": "Gradini"
-  },
-  {
-    "id": "sbandati_word_0688",
-    "categoryId": "sbandati",
-    "word": "Guanti",
-    "hint": "Mani"
-  },
-  {
-    "id": "sbandati_word_0689",
-    "categoryId": "sbandati",
-    "word": "Scarpe",
-    "hint": "Piedi"
-  },
-  {
-    "id": "sbandati_word_0690",
-    "categoryId": "sbandati",
-    "word": "Ciabatte",
-    "hint": "Piedi"
-  },
-  {
-    "id": "sbandati_word_0691",
-    "categoryId": "sbandati",
-    "word": "Calzini",
-    "hint": "Scarpe"
-  },
-  {
-    "id": "sbandati_word_0692",
-    "categoryId": "sbandati",
-    "word": "Mutande",
-    "hint": "Intimo"
-  },
-  {
-    "id": "sbandati_word_0693",
-    "categoryId": "sbandati",
-    "word": "Maglietta",
-    "hint": "Vestiti"
-  },
-  {
-    "id": "sbandati_word_0694",
-    "categoryId": "sbandati",
-    "word": "Felpa",
-    "hint": "Freddo"
-  },
-  {
-    "id": "sbandati_word_0695",
-    "categoryId": "sbandati",
-    "word": "Giacca",
-    "hint": "Freddo"
-  },
-  {
-    "id": "sbandati_word_0696",
-    "categoryId": "sbandati",
-    "word": "Cappotto",
-    "hint": "Inverno"
-  },
-  {
-    "id": "sbandati_word_0697",
-    "categoryId": "sbandati",
-    "word": "Cappello",
-    "hint": "Testa"
-  },
-  {
-    "id": "sbandati_word_0698",
-    "categoryId": "sbandati",
-    "word": "Berretto",
-    "hint": "Testa"
-  },
-  {
-    "id": "sbandati_word_0699",
-    "categoryId": "sbandati",
-    "word": "Sciarpa",
-    "hint": "Collo"
-  },
-  {
-    "id": "sbandati_word_0700",
-    "categoryId": "sbandati",
-    "word": "Ombrello",
-    "hint": "Pioggia"
-  },
-  {
-    "id": "sbandati_word_0701",
-    "categoryId": "sbandati",
-    "word": "Stivali",
-    "hint": "Pioggia"
-  },
-  {
-    "id": "sbandati_word_0702",
-    "categoryId": "sbandati",
-    "word": "Occhiali",
-    "hint": "Vista"
-  },
-  {
-    "id": "sbandati_word_0703",
-    "categoryId": "sbandati",
-    "word": "Lenti",
-    "hint": "Occhiali"
-  },
-  {
-    "id": "sbandati_word_0704",
-    "categoryId": "sbandati",
-    "word": "Bracciale",
-    "hint": "Polso"
-  },
-  {
-    "id": "sbandati_word_0705",
-    "categoryId": "sbandati",
-    "word": "Collana",
-    "hint": "Collo"
-  },
-  {
-    "id": "sbandati_word_0706",
-    "categoryId": "sbandati",
-    "word": "Orecchino",
-    "hint": "Orecchio"
-  },
-  {
-    "id": "sbandati_word_0707",
-    "categoryId": "sbandati",
-    "word": "Crema",
-    "hint": "Pelle"
-  },
-  {
-    "id": "sbandati_word_0708",
-    "categoryId": "sbandati",
-    "word": "Spazzola",
-    "hint": "Capelli"
-  },
-  {
-    "id": "sbandati_word_0709",
-    "categoryId": "sbandati",
-    "word": "Pettine",
-    "hint": "Capelli"
-  },
-  {
-    "id": "sbandati_word_0710",
-    "categoryId": "sbandati",
-    "word": "Phon",
-    "hint": "Capelli"
-  },
-  {
-    "id": "sbandati_word_0711",
-    "categoryId": "sbandati",
-    "word": "Piastra",
-    "hint": "Capelli"
-  },
-  {
-    "id": "sbandati_word_0712",
-    "categoryId": "sbandati",
-    "word": "Schiuma",
-    "hint": "Barba"
-  },
-  {
-    "id": "sbandati_word_0713",
-    "categoryId": "sbandati",
-    "word": "Pinzetta",
-    "hint": "Sopracciglia"
-  },
-  {
-    "id": "sbandati_word_0714",
-    "categoryId": "sbandati",
-    "word": "Daiquiri",
-    "hint": "Rum"
-  },
-  {
-    "id": "sbandati_word_0715",
-    "categoryId": "sbandati",
-    "word": "Vino",
-    "hint": "Brindisi"
-  },
-  {
-    "id": "sbandati_word_0716",
-    "categoryId": "sbandati",
-    "word": "Champagne",
-    "hint": "Celebrazione"
-  },
-  {
-    "id": "sbandati_word_0717",
-    "categoryId": "sbandati",
-    "word": "Spumante",
-    "hint": "Tappo"
-  },
-  {
-    "id": "sbandati_word_0718",
-    "categoryId": "sbandati",
-    "word": "Sidro",
-    "hint": "Mela"
-  },
-  {
-    "id": "sbandati_word_0719",
-    "categoryId": "sbandati",
-    "word": "Liquore",
-    "hint": "Credenza"
-  },
-  {
-    "id": "sbandati_word_0720",
-    "categoryId": "sbandati",
-    "word": "Barman",
-    "hint": "Confessioni"
-  },
-  {
-    "id": "sbandati_word_0721",
-    "categoryId": "sbandati",
-    "word": "Bartender",
+    "word": "Stream",
     "hint": "Spettacolo"
   },
   {
-    "id": "sbandati_word_0722",
+    "id": "sbandati-0417",
     "categoryId": "sbandati",
-    "word": "PR",
-    "hint": "Lista"
+    "word": "Challenge",
+    "hint": "Scommessa"
   },
   {
-    "id": "sbandati_word_0723",
+    "id": "sbandati-0418",
     "categoryId": "sbandati",
-    "word": "Mixer",
-    "hint": "Manopole"
+    "word": "Prank",
+    "hint": "Scherzo"
   },
   {
-    "id": "sbandati_word_0724",
+    "id": "sbandati-0419",
     "categoryId": "sbandati",
-    "word": "Cuffiette",
-    "hint": "Isolamento"
+    "word": "Scherzo",
+    "hint": "Agguato"
   },
   {
-    "id": "sbandati_word_0725",
+    "id": "sbandati-0420",
     "categoryId": "sbandati",
-    "word": "Subwoofer",
-    "hint": "Pancia"
+    "word": "Candidcamera",
+    "hint": "Telecamera"
   },
   {
-    "id": "sbandati_word_0726",
+    "id": "sbandati-0421",
     "categoryId": "sbandati",
-    "word": "Strobo",
-    "hint": "Intermittenza"
+    "word": "Viralità",
+    "hint": "Contagio"
   },
   {
-    "id": "sbandati_word_0727",
+    "id": "sbandati-0422",
     "categoryId": "sbandati",
-    "word": "Luci",
-    "hint": "Atmosfera"
+    "word": "Hater",
+    "hint": "Critico"
   },
   {
-    "id": "sbandati_word_0728",
+    "id": "sbandati-0423",
     "categoryId": "sbandati",
-    "word": "Palco",
-    "hint": "Esibizione"
+    "word": "Troll",
+    "hint": "Pagliaccio"
   },
   {
-    "id": "sbandati_word_0729",
+    "id": "sbandati-0424",
     "categoryId": "sbandati",
-    "word": "Ballo",
-    "hint": "Imbarazzo"
+    "word": "Bot",
+    "hint": "Fantasma"
   },
   {
-    "id": "sbandati_word_0730",
+    "id": "sbandati-0425",
     "categoryId": "sbandati",
-    "word": "Bachata",
-    "hint": "Vicino"
+    "word": "Fake",
+    "hint": "Tarocco"
   },
   {
-    "id": "sbandati_word_0731",
+    "id": "sbandati-0426",
     "categoryId": "sbandati",
-    "word": "Salsa",
-    "hint": "Rotazione"
+    "word": "Unfollow",
+    "hint": "Divorzio"
   },
   {
-    "id": "sbandati_word_0732",
+    "id": "sbandati-0427",
     "categoryId": "sbandati",
-    "word": "Tango",
-    "hint": "Sguardi"
+    "word": "Mute",
+    "hint": "Silenzio"
   },
   {
-    "id": "sbandati_word_0733",
+    "id": "sbandati-0428",
     "categoryId": "sbandati",
-    "word": "Merengue",
-    "hint": "Ritmo"
+    "word": "Block",
+    "hint": "Manetta"
   },
   {
-    "id": "sbandati_word_0734",
+    "id": "sbandati-0429",
     "categoryId": "sbandati",
-    "word": "Reggaeton",
-    "hint": "Bacino"
+    "word": "Ricatto",
+    "hint": "Ultimatum"
   },
   {
-    "id": "sbandati_word_0735",
+    "id": "sbandati-0430",
     "categoryId": "sbandati",
-    "word": "Techno",
-    "hint": "Martello"
+    "word": "Incosciente",
+    "hint": "Ubriaco"
   },
   {
-    "id": "sbandati_word_0736",
+    "id": "sbandati-0431",
     "categoryId": "sbandati",
-    "word": "House",
-    "hint": "Quattro"
+    "word": "Sfacciato",
+    "hint": "Venditore"
   },
   {
-    "id": "sbandati_word_0737",
+    "id": "sbandati-0432",
     "categoryId": "sbandati",
-    "word": "K-pop",
-    "hint": "Coreografia"
+    "word": "Spavaldo",
+    "hint": "Pagliaccio"
   },
   {
-    "id": "sbandati_word_0738",
+    "id": "sbandati-0433",
     "categoryId": "sbandati",
-    "word": "Trap",
-    "hint": "Autotune"
+    "word": "Sfrontato",
+    "hint": "Imprudente"
   },
   {
-    "id": "sbandati_word_0739",
+    "id": "sbandati-0434",
     "categoryId": "sbandati",
-    "word": "Rap",
-    "hint": "Rime"
+    "word": "Rimorso",
+    "hint": "Hangover"
   },
   {
-    "id": "sbandati_word_0740",
+    "id": "sbandati-0435",
     "categoryId": "sbandati",
-    "word": "Freestyle",
-    "hint": "Improvvisazione"
+    "word": "Confessione",
+    "hint": "Interrogatorio"
   },
   {
-    "id": "sbandati_word_0741",
+    "id": "sbandati-0436",
     "categoryId": "sbandati",
-    "word": "Autotune",
-    "hint": "Intonazione"
+    "word": "Assoluzione",
+    "hint": "Promozione"
   },
   {
-    "id": "sbandati_word_0742",
+    "id": "sbandati-0437",
     "categoryId": "sbandati",
-    "word": "Playlist",
-    "hint": "Controllo"
+    "word": "Peccato",
+    "hint": "Multa"
   },
   {
-    "id": "sbandati_word_0743",
+    "id": "sbandati-0438",
     "categoryId": "sbandati",
-    "word": "Vinile",
-    "hint": "Fruscio"
+    "word": "Lussuria",
+    "hint": "Tinder"
   },
   {
-    "id": "sbandati_word_0744",
+    "id": "sbandati-0439",
     "categoryId": "sbandati",
-    "word": "Giradischi",
-    "hint": "Puntina"
+    "word": "Penitenza",
+    "hint": "Punizione"
   },
   {
-    "id": "sbandati_word_0745",
+    "id": "sbandati-0440",
     "categoryId": "sbandati",
-    "word": "Concerto",
-    "hint": "Voce"
+    "word": "Infiltrato",
+    "hint": "Intruso"
   },
   {
-    "id": "sbandati_word_0746",
+    "id": "sbandati-0441",
     "categoryId": "sbandati",
-    "word": "Diciottesimo",
-    "hint": "Discorso"
+    "word": "Sospettato",
+    "hint": "Accusato"
   },
   {
-    "id": "sbandati_word_0747",
+    "id": "sbandati-0442",
     "categoryId": "sbandati",
-    "word": "Laurea",
-    "hint": "Corona"
+    "word": "Accusato",
+    "hint": "Condannato"
   },
   {
-    "id": "sbandati_word_0748",
+    "id": "sbandati-0443",
     "categoryId": "sbandati",
-    "word": "Ferragosto",
-    "hint": "Falò"
+    "word": "Eliminato",
+    "hint": "Bloccato"
   },
   {
-    "id": "sbandati_word_0749",
+    "id": "sbandati-0444",
+    "categoryId": "sbandati",
+    "word": "Complice",
+    "hint": "Compare"
+  },
+  {
+    "id": "sbandati-0445",
+    "categoryId": "sbandati",
+    "word": "Traditore",
+    "hint": "Talpa"
+  },
+  {
+    "id": "sbandati-0446",
+    "categoryId": "sbandati",
+    "word": "Spione",
+    "hint": "Pettegolo"
+  },
+  {
+    "id": "sbandati-0447",
+    "categoryId": "sbandati",
+    "word": "Pettegolo",
+    "hint": "Influencer"
+  },
+  {
+    "id": "sbandati-0448",
+    "categoryId": "sbandati",
+    "word": "Cospirazione",
+    "hint": "Organizzazione"
+  },
+  {
+    "id": "sbandati-0449",
+    "categoryId": "sbandati",
+    "word": "Complotto",
+    "hint": "Piano"
+  },
+  {
+    "id": "sbandati-0450",
+    "categoryId": "sbandati",
+    "word": "Imbroglio",
+    "hint": "Magia"
+  },
+  {
+    "id": "sbandati-0451",
+    "categoryId": "sbandati",
+    "word": "Bar",
+    "hint": "Oratorio"
+  },
+  {
+    "id": "sbandati-0452",
+    "categoryId": "sbandati",
+    "word": "Oratorio",
+    "hint": "Discoteca"
+  },
+  {
+    "id": "sbandati-0453",
+    "categoryId": "sbandati",
+    "word": "Sacrestia",
+    "hint": "Backstage"
+  },
+  {
+    "id": "sbandati-0454",
+    "categoryId": "sbandati",
+    "word": "Ostia",
+    "hint": "Patatina"
+  },
+  {
+    "id": "sbandati-0455",
+    "categoryId": "sbandati",
+    "word": "Predica",
+    "hint": "Pippone"
+  },
+  {
+    "id": "sbandati-0456",
+    "categoryId": "sbandati",
+    "word": "Pippone",
+    "hint": "Vocale"
+  },
+  {
+    "id": "sbandati-0457",
+    "categoryId": "sbandati",
+    "word": "Santino",
+    "hint": "Fototessera"
+  },
+  {
+    "id": "sbandati-0458",
+    "categoryId": "sbandati",
+    "word": "Diavolo",
+    "hint": "Tentatore"
+  },
+  {
+    "id": "sbandati-0459",
+    "categoryId": "sbandati",
+    "word": "Inferno",
+    "hint": "Sauna"
+  },
+  {
+    "id": "sbandati-0460",
+    "categoryId": "sbandati",
+    "word": "Paradiso",
+    "hint": "Resort"
+  },
+  {
+    "id": "sbandati-0461",
+    "categoryId": "sbandati",
+    "word": "Purgatorio",
+    "hint": "SalaAttesa"
+  },
+  {
+    "id": "sbandati-0462",
+    "categoryId": "sbandati",
+    "word": "Esorcista",
+    "hint": "Psicologo"
+  },
+  {
+    "id": "sbandati-0463",
+    "categoryId": "sbandati",
+    "word": "Posseduto",
+    "hint": "Ubriaco"
+  },
+  {
+    "id": "sbandati-0464",
+    "categoryId": "sbandati",
+    "word": "Maledizione",
+    "hint": "Notifica"
+  },
+  {
+    "id": "sbandati-0465",
     "categoryId": "sbandati",
     "word": "Carnevale",
-    "hint": "Maschera"
+    "hint": "Halloween"
   },
   {
-    "id": "sbandati_word_0750",
+    "id": "sbandati-0466",
     "categoryId": "sbandati",
-    "word": "Oktoberfest",
-    "hint": "Boccali"
+    "word": "Vampiro",
+    "hint": "Succhietto"
+  },
+  {
+    "id": "sbandati-0467",
+    "categoryId": "sbandati",
+    "word": "Strega",
+    "hint": "Suocera"
+  },
+  {
+    "id": "sbandati-0468",
+    "categoryId": "sbandati",
+    "word": "Fantasma",
+    "hint": "Ghosting"
+  },
+  {
+    "id": "sbandati-0469",
+    "categoryId": "sbandati",
+    "word": "Funerale",
+    "hint": "Festa"
+  },
+  {
+    "id": "sbandati-0470",
+    "categoryId": "sbandati",
+    "word": "Veglia",
+    "hint": "Afterparty"
+  },
+  {
+    "id": "sbandati-0471",
+    "categoryId": "sbandati",
+    "word": "Scream",
+    "hint": "Urlo"
+  },
+  {
+    "id": "sbandati-0472",
+    "categoryId": "sbandati",
+    "word": "Dolcetto",
+    "hint": "Tangente"
+  },
+  {
+    "id": "sbandati-0473",
+    "categoryId": "sbandati",
+    "word": "Scherzetto",
+    "hint": "Prank"
+  },
+  {
+    "id": "sbandati-0474",
+    "categoryId": "sbandati",
+    "word": "Fiamma",
+    "hint": "Shot"
   }
 ]

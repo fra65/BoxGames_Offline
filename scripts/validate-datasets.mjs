@@ -224,9 +224,9 @@ try {
     }
   }
 
-  if (words.length < 2250 || invalidWords > 0) {
-    totalGlobalErrors += invalidWords + (words.length < 2250 ? 1 : 0);
-    console.log(`  ${ANSI.red}✗ Errori parole: ${invalidWords} non valide o totale ${words.length} < 2250${ANSI.reset}`);
+  if (words.length < 1974 || invalidWords > 0) {
+    totalGlobalErrors += invalidWords + (words.length < 1974 ? 1 : 0);
+    console.log(`  ${ANSI.red}✗ Errori parole: ${invalidWords} non valide o totale ${words.length} < 1974${ANSI.reset}`);
   } else {
     console.log(`  ${ANSI.gray}• Parole Impostore:${ANSI.reset} ${ANSI.bold}${words.length}${ANSI.reset} ${ANSI.green}✓${ANSI.reset}`);
   }

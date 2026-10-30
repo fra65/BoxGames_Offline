@@ -3,7 +3,7 @@ import { CustomCategory, GameHistory, GameSettings, WordItem } from '../types';
 import { DEFAULT_CATEGORIES } from '../data/categories';
 import { normalizeWord } from '../engine/gameEngine';
 
-export const CURRENT_DATASET_VERSION = 'v3_sbandati';
+export const CURRENT_DATASET_VERSION = 'v5_user_sbandati';
 
 // Namespace BoxGames per prevenire collisioni e mantenere compatibilità legacy
 const STORAGE_KEYS = {
