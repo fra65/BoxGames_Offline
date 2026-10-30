@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "qsf-0001",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a dormire in macchina dopo una serata, da fermo e in un posto sicuro?"
+  },
+  {
+    "id": "qsf-0002",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti se un amico facesse vedere a tutti il tuo vecchio profilo Facebook?"
+  },
+  {
+    "id": "qsf-0003",
+    "category": "figuracce",
+    "text": "Quanto ti darebbe fastidio se qualcuno ripetesse una tua gaffe davanti a ogni nuovo arrivato?"
+  },
+  {
+    "id": "qsf-0004",
+    "category": "tra-amici",
+    "text": "Quanto ti incazzeresti se gli altri organizzassero una serata e si dimenticassero di avvisarti?"
+  },
+  {
+    "id": "qsf-0005",
+    "category": "assurde",
+    "text": "Quanto ti darebbe fastidio se il tuo cane ascoltasse solo l'amico che odi di più?"
+  },
+  {
+    "id": "qsf-0006",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se partisse un vocale imbarazzante mentre il telefono è collegato alla macchina?"
+  },
+  {
+    "id": "qsf-0007",
+    "category": "assurde",
+    "text": "Quanto ti incazzeresti se perdessi una gara di corsa contro uno vestito da banana?"
+  },
+  {
+    "id": "qsf-0008",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto a far scegliere agli amici un tuo acquisto da 30 euro?"
+  },
+  {
+    "id": "qsf-0009",
+    "category": "serate-disastri",
+    "text": "Quanto ti divertiresti se un tuo amico fosse costretto a servire a tavola per una sera?"
+  },
+  {
+    "id": "qsf-0010",
+    "category": "gli-sbandati",
+    "text": "Quanto ti darebbe fastidio se un amico ti presentasse come «quello disperato» davanti a una ragazza?"
+  },
+  {
+    "id": "qsf-0011",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a mangiare un panino preparato dall'amico più disordinato del gruppo?"
+  },
+  {
+    "id": "qsf-0012",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti di uno che dice «Ci penso io» e non ha mai pensato a niente?"
+  },
+  {
+    "id": "qsf-0013",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti a confessare quanti tentativi hai fatto prima di scattare una foto da pubblicare?"
+  },
+  {
+    "id": "qsf-0014",
+    "category": "figuracce",
+    "text": "Quanto ti darebbe fastidio essere corretto davanti a tutti mentre racconti una storia in cui fai il fenomeno?"
+  },
+  {
+    "id": "qsf-0015",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a prendere lezioni di ballo da un amico che si muove come un frigorifero?"
+  },
+  {
+    "id": "qsf-0016",
+    "category": "assurde",
+    "text": "Quanto ti vergogneresti a mostrare ai presenti un video dove imiti un cantante in camera?"
+  },
+  {
+    "id": "qsf-0017",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti di uno dei presenti per scrivere al posto tuo a una ragazza?"
+  },
+  {
+    "id": "qsf-0018",
+    "category": "gli-sbandati",
+    "text": "Quanto ti darebbe fastidio se un amico raccontasse la tua vita sentimentale come fosse una serie comica?"
+  },
+  {
+    "id": "qsf-0019",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se un cameriere sentisse quello che hai detto sul piatto?"
+  },
+  {
+    "id": "qsf-0020",
+    "category": "serate-disastri",
+    "text": "Quanto ti fideresti a lasciare all'amico più distratto le chiavi del box?"
+  },
+  {
+    "id": "qsf-0021",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a chiamare «mamma» il tuo responsabile davanti ai colleghi?"
+  },
+  {
+    "id": "qsf-0022",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti di un amico che tiene il conto dei soldi durante un viaggio?"
+  },
+  {
+    "id": "qsf-0023",
+    "category": "serate-disastri",
+    "text": "Quanto ti brucerebbe perdere a poker contro quello che chiede ogni volta le regole?"
+  },
+  {
+    "id": "qsf-0024",
+    "category": "assurde",
+    "text": "Quanto ti divertiresti a vedere uno dei presenti fare una presentazione PowerPoint per spiegare perché è single?"
+  },
+  {
+    "id": "qsf-0025",
+    "category": "gli-sbandati",
+    "text": "Quanto ti darebbe fastidio uno che dopo due birre inizia a chiamare tutti «fratello»?"
+  },
+  {
+    "id": "qsf-0026",
+    "category": "serate-disastri",
+    "text": "Quanto ti incazzeresti se uno finisse la Coca-Cola e rimettesse la bottiglia vuota nel frigo?"
+  },
+  {
+    "id": "qsf-0027",
+    "category": "assurde",
+    "text": "Quanto ti vergogneresti se un pappagallo ripetesse le tue bestemmie davanti ai parenti?"
+  },
+  {
+    "id": "qsf-0028",
+    "category": "tra-amici",
+    "text": "Quanto ti incazzeresti se ti facessero uno scherzo usando il tuo telefono?"
+  },
+  {
+    "id": "qsf-0029",
+    "category": "gli-sbandati",
+    "text": "Quanto ti brucerebbe scoprire che la ragazza a cui scrivi da una settimana ha salvato il tuo numero come «Boh»?"
+  },
+  {
+    "id": "qsf-0030",
+    "category": "figuracce",
+    "text": "Quanto ti darebbe fastidio scoprire di avere la maglietta al contrario da tre ore?"
+  },
+  {
+    "id": "qsf-0031",
+    "category": "serate-disastri",
+    "text": "Quanto ti fideresti dell'amico che dice di aver già controllato gli orari del treno?"
+  },
+  {
+    "id": "qsf-0032",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto ad andare a un appuntamento con dieci euro in tasca?"
+  },
+  {
+    "id": "qsf-0033",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se salutassi un manichino convinto fosse un commesso?"
+  },
+  {
+    "id": "qsf-0034",
+    "category": "tra-amici",
+    "text": "Quanto ti brucerebbe se una ragazza chiedesse il numero del tuo amico invece del tuo?"
+  },
+  {
+    "id": "qsf-0035",
+    "category": "assurde",
+    "text": "Quanto ti sentiresti ridicolo se a una cena ti presentassero come «l'esperto di scoregge»?"
+  },
+  {
+    "id": "qsf-0036",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a incontrare una vecchia conoscenza e non ricordarti assolutamente chi sia?"
+  },
+  {
+    "id": "qsf-0037",
+    "category": "serate-disastri",
+    "text": "Quanto ti fideresti dell'amico che deve scegliere dove prenotare per sei persone?"
+  },
+  {
+    "id": "qsf-0038",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a raccontare al gruppo la peggiore scusa usata per non vedere una ragazza?"
+  },
+  {
+    "id": "qsf-0039",
+    "category": "tra-amici",
+    "text": "Quanto ti incazzeresti se gli amici continuassero a cambiare l'orario di ritrovo mentre sei già in macchina?"
+  },
+  {
+    "id": "qsf-0040",
+    "category": "assurde",
+    "text": "Quanto ti incazzeresti se venissi sconfitto a scacchi da qualcuno che chiama i pezzi «cavalli e torri e robe»?"
+  },
+  {
+    "id": "qsf-0041",
+    "category": "gli-sbandati",
+    "text": "Quanto ti sentiresti un coglione se una ragazza ti dicesse «Sei simpatico, mi presenti il tuo amico»?"
+  },
+  {
+    "id": "qsf-0042",
+    "category": "assurde",
+    "text": "Quanto saresti disposto ad affrontare una cena elegante con un grembiule «Baciami, sono lo chef»?"
+  },
+  {
+    "id": "qsf-0043",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti un idiota se inciampassi sul gradino dopo aver detto «Guardate come si fa»?"
+  },
+  {
+    "id": "qsf-0044",
+    "category": "tra-amici",
+    "text": "Quanto ti dà fastidio chi prende il caricatore e non lo rimette mai al suo posto?"
+  },
+  {
+    "id": "qsf-0045",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a guidare un'ora per andare a mangiare un kebab che dicono sia buonissimo?"
+  },
+  {
+    "id": "qsf-0046",
+    "category": "tra-amici",
+    "text": "Quanto ti darebbe fastidio se il gruppo usasse una tua foto orribile come immagine della chat?"
+  },
+  {
+    "id": "qsf-0047",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a cantare una serenata stonata sotto la finestra di un amico per una scommessa?"
+  },
+  {
+    "id": "qsf-0048",
+    "category": "assurde",
+    "text": "Quanto ti farebbe ridere scoprire che un tuo amico ha un account segreto dove recensisce i bagni pubblici?"
+  },
+  {
+    "id": "qsf-0049",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a sbagliare il nome della persona con cui sei uscito tre volte?"
+  },
+  {
+    "id": "qsf-0050",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio se un amico russasse mentre guardate un film?"
+  },
+  {
+    "id": "qsf-0051",
+    "category": "tra-amici",
+    "text": "Quanto ti brucerebbe essere l'ultimo scelto per una squadra da cinque?"
+  },
+  {
+    "id": "qsf-0052",
+    "category": "assurde",
+    "text": "Quanto ti fideresti di un amico che mette la maionese nella carbonara?"
+  },
+  {
+    "id": "qsf-0053",
+    "category": "serate-disastri",
+    "text": "Quanto ti fideresti dell'amico che dice «Il navigatore non serve»?"
+  },
+  {
+    "id": "qsf-0054",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se il navigatore annunciasse «Hai sbagliato strada» mentre stai vantandoti di conoscere Milano?"
+  },
+  {
+    "id": "qsf-0055",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a rivedere una persona solo perché abita vicino al tuo kebab preferito?"
+  },
+  {
+    "id": "qsf-0056",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti se il barista ti riconoscesse per una figura di merda della settimana prima?"
+  },
+  {
+    "id": "qsf-0057",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo se una ragazza ti chiedesse una foto e poi ti passasse il telefono per fotografarla col suo ragazzo?"
+  },
+  {
+    "id": "qsf-0058",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio se un amico sparisse per due ore e tornasse senza spiegare niente?"
+  },
+  {
+    "id": "qsf-0059",
+    "category": "assurde",
+    "text": "Quanto ti sentiresti offeso se un piccione ti rubasse il panino e i tuoi amici applaudissero?"
+  },
+  {
+    "id": "qsf-0060",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto ad ammettere in pubblico che il tuo amico ha più successo di te?"
+  },
+  {
+    "id": "qsf-0061",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se scoprissi di aver mandato un messaggio vocale senza audio dopo due minuti di discorso?"
+  },
+  {
+    "id": "qsf-0062",
+    "category": "gli-sbandati",
+    "text": "Quanto ti sentiresti preso in giro se una ragazza ti definisse «un ottimo amico di famiglia»?"
+  },
+  {
+    "id": "qsf-0063",
+    "category": "tra-amici",
+    "text": "Quanto ti brucerebbe se tutti preferissero la playlist dell'amico che critichi sempre?"
+  },
+  {
+    "id": "qsf-0064",
+    "category": "serate-disastri",
+    "text": "Quanto ti incazzeresti se qualcuno spostasse la partita di poker perché ha dimenticato le carte?"
+  },
+  {
+    "id": "qsf-0065",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a farti insegnare a rimorchiare da tuo nonno?"
+  },
+  {
+    "id": "qsf-0066",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a bere una bibita senza ghiaccio pur di non alzarti dal divano?"
+  },
+  {
+    "id": "qsf-0067",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a passare una giornata con un taglio di capelli fatto a ciotola per 100 euro?"
+  },
+  {
+    "id": "qsf-0068",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto a scambiare il telefono con un amico per una serata?"
+  },
+  {
+    "id": "qsf-0069",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a mettere un like a una foto vecchissima della persona che ti piace?"
+  },
+  {
+    "id": "qsf-0070",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo a dire «Anche a te» al cameriere che ti augura buon appetito?"
+  },
+  {
+    "id": "qsf-0071",
+    "category": "gli-sbandati",
+    "text": "Quanto ti brucerebbe scoprire che un'amica ti ha descritto come «innocuo»?"
+  },
+  {
+    "id": "qsf-0072",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a chiedere un autografo alla persona sbagliata?"
+  },
+  {
+    "id": "qsf-0073",
+    "category": "tra-amici",
+    "text": "Quanto ti darebbe fastidio scoprire di essere salvato in rubrica con un insulto?"
+  },
+  {
+    "id": "qsf-0074",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a chiamare il tuo prossimo animale domestico «Bolletta» per una scommessa?"
+  },
+  {
+    "id": "qsf-0075",
+    "category": "serate-disastri",
+    "text": "Quanto ti incazzeresti se qualcuno rovesciasse la birra sulle carte da poker?"
+  },
+  {
+    "id": "qsf-0076",
+    "category": "tra-amici",
+    "text": "Quanto ti farebbe ridere vedere l'amico più serio provare a rimorchiare?"
+  },
+  {
+    "id": "qsf-0077",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a farti mettere una camicia scelta da tua madre per andare a ballare?"
+  },
+  {
+    "id": "qsf-0078",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a mangiare l'ultimo pezzo di pizza anche se tutti l'hanno toccato?"
+  },
+  {
+    "id": "qsf-0079",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo a ridere a una battuta che non hai capito e farti chiedere perché?"
+  },
+  {
+    "id": "qsf-0080",
+    "category": "assurde",
+    "text": "Quanto ti divertiresti a vedere un amico cercare di vendere un frigorifero rotto al mercatino?"
+  },
+  {
+    "id": "qsf-0081",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se un amico iniziasse a raccontare del tuo primo bacio a tavola coi parenti?"
+  },
+  {
+    "id": "qsf-0082",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a gareggiare a karaoke contro un bambino che conosce tutte le canzoni?"
+  },
+  {
+    "id": "qsf-0083",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio chi continua a fotografare la cena prima di farti mangiare?"
+  },
+  {
+    "id": "qsf-0084",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a ballare da solo al centro della pista per un cocktail gratis?"
+  },
+  {
+    "id": "qsf-0085",
+    "category": "tra-amici",
+    "text": "Quanto ti vergogneresti a mostrare ai presenti l'ultima foto che hai mandato alla tua ragazza?"
+  },
+  {
+    "id": "qsf-0086",
+    "category": "tra-amici",
+    "text": "Quanto ti dà fastidio quando uno arriva a mani vuote e critica quello che c'è da bere?"
+  },
+  {
+    "id": "qsf-0087",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a mangiare pizza fredda avanzata dalla sera prima?"
+  },
+  {
+    "id": "qsf-0088",
+    "category": "figuracce",
+    "text": "Quanto ti darebbe fastidio non capire una battuta che hanno capito tutti gli altri cinque?"
+  },
+  {
+    "id": "qsf-0089",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a fare la spesa con un carrello che emette una scoreggia a ogni curva?"
+  },
+  {
+    "id": "qsf-0090",
+    "category": "gli-sbandati",
+    "text": "Quanto ti fideresti dell'amico che ti dice «Vieni, conosco io delle ragazze»?"
+  },
+  {
+    "id": "qsf-0091",
+    "category": "tra-amici",
+    "text": "Quanto ti darebbe fastidio se un amico ti mettesse in vivavoce senza dirtelo?"
+  },
+  {
+    "id": "qsf-0092",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti un idiota a urlare «Buon compleanno» alla persona sbagliata?"
+  },
+  {
+    "id": "qsf-0093",
+    "category": "gli-sbandati",
+    "text": "Quanto ti divertiresti a guardare due amici che provano a fare i misteriosi in discoteca?"
+  },
+  {
+    "id": "qsf-0094",
+    "category": "serate-disastri",
+    "text": "Quanto ti fideresti del gruppo quando dice «Abbiamo organizzato tutto noi»?"
+  },
+  {
+    "id": "qsf-0095",
+    "category": "assurde",
+    "text": "Quanto ti sentiresti scemo se il tuo assistente vocale ti correggesse davanti agli ospiti?"
+  },
+  {
+    "id": "qsf-0096",
+    "category": "tra-amici",
+    "text": "Quanto ti incazzeresti se uno raccontasse in giro una figura di merda che gli avevi confidato?"
+  },
+  {
+    "id": "qsf-0097",
+    "category": "assurde",
+    "text": "Quanto ti darebbe fastidio se un'app ti notificasse ogni volta che dici una cazzata?"
+  },
+  {
+    "id": "qsf-0098",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo se qualcuno ti facesse notare che hai il cartellino del prezzo attaccato ai pantaloni?"
+  },
+  {
+    "id": "qsf-0099",
+    "category": "gli-sbandati",
+    "text": "Quanto ti sentiresti un coglione se una ragazza ti invitasse a uscire solo per chiederti consigli sul tuo amico?"
+  },
+  {
+    "id": "qsf-0100",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio aspettare mezz'ora quello che ha detto «Sono sotto»?"
+  },
+  {
+    "id": "qsf-0101",
+    "category": "assurde",
+    "text": "Quanto ti fideresti di un amico che ti assicura di saper montare un mobile senza guardare le istruzioni?"
+  },
+  {
+    "id": "qsf-0102",
+    "category": "tra-amici",
+    "text": "Quanto ti pesa essere sempre quello che deve decidere dove andare a mangiare?"
+  },
+  {
+    "id": "qsf-0103",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio quando a cena uno vuole dividere il conto dopo aver ordinato il doppio?"
+  },
+  {
+    "id": "qsf-0104",
+    "category": "gli-sbandati",
+    "text": "Quanto ti farebbe ridere sentire un amico dire «Non sono geloso» mentre controlla le storie di qualcuno?"
+  },
+  {
+    "id": "qsf-0105",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se qualcuno leggesse ad alta voce i messaggi che scrivevi a 14 anni?"
+  },
+  {
+    "id": "qsf-0106",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a far vedere la tua prima foto della patente?"
+  },
+  {
+    "id": "qsf-0107",
+    "category": "assurde",
+    "text": "Quanto ti vergogneresti se una tua foto brutta finisse su un cartellone pubblicitario per errore?"
+  },
+  {
+    "id": "qsf-0108",
+    "category": "gli-sbandati",
+    "text": "Quanto ti darebbe fastidio uno che racconta ogni appuntamento come se fosse una finale di Champions?"
+  },
+  {
+    "id": "qsf-0109",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio chi ordina cinque piatti e poi chiede di assaggiare il tuo?"
+  },
+  {
+    "id": "qsf-0110",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto a far tagliare i tuoi capelli da uno dei presenti?"
+  },
+  {
+    "id": "qsf-0111",
+    "category": "assurde",
+    "text": "Quanto ti sentiresti scemo se un ragazzino ti vendesse una tua stessa penna a cinque euro?"
+  },
+  {
+    "id": "qsf-0112",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti di un amico che ti dice «Conosco una scorciatoia»?"
+  },
+  {
+    "id": "qsf-0113",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se tua madre mostrasse agli amici le tue foto delle medie?"
+  },
+  {
+    "id": "qsf-0114",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio quello che dice «Ultima partita» e poi ne chiede altre cinque?"
+  },
+  {
+    "id": "qsf-0115",
+    "category": "gli-sbandati",
+    "text": "Quanto ti brucerebbe se una ragazza facesse i complimenti al tuo amico per una battuta che hai inventato tu?"
+  },
+  {
+    "id": "qsf-0116",
+    "category": "figuracce",
+    "text": "Quanto ti farebbe male all'orgoglio perdere a braccio di ferro contro tuo fratello minore?"
+  },
+  {
+    "id": "qsf-0117",
+    "category": "serate-disastri",
+    "text": "Quanto ti brucerebbe essere eliminato per primo da un gioco che hai proposto tu?"
+  },
+  {
+    "id": "qsf-0118",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti se la ragazza che ti piace leggesse la tua chat con gli amici su di lei?"
+  },
+  {
+    "id": "qsf-0119",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a far scegliere al gruppo una frase da scrivere sul retro della tua felpa?"
+  },
+  {
+    "id": "qsf-0120",
+    "category": "tra-amici",
+    "text": "Quanto ti brucerebbe perdere una scommessa contro uno che aveva scelto a caso?"
+  },
+  {
+    "id": "qsf-0121",
+    "category": "assurde",
+    "text": "Quanto ti vergogneresti se la tua vecchia maestra ti sorprendesse a litigare con un distributore automatico?"
+  },
+  {
+    "id": "qsf-0122",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo se salutassi qualcuno che stava salutando la persona dietro di te?"
+  },
+  {
+    "id": "qsf-0123",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a dormire sul pavimento per risparmiare sull'albergo?"
+  },
+  {
+    "id": "qsf-0124",
+    "category": "tra-amici",
+    "text": "Quanto ti dà fastidio quello che assaggia sempre il tuo cibo senza chiedere?"
+  },
+  {
+    "id": "qsf-0125",
+    "category": "gli-sbandati",
+    "text": "Quanto ti sentiresti scemo a comprare un profumo costoso e ricevere un complimento sul deodorante?"
+  },
+  {
+    "id": "qsf-0126",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a uscire ancora dopo aver già messo il pigiama?"
+  },
+  {
+    "id": "qsf-0127",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a scambiare la tua suoneria con un rutto registrato dagli amici per una settimana?"
+  },
+  {
+    "id": "qsf-0128",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti a far leggere la tua bio di Tinder ai tuoi amici?"
+  },
+  {
+    "id": "qsf-0129",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti a raccontare un segreto all'amico più pettegolo del gruppo?"
+  },
+  {
+    "id": "qsf-0130",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti un coglione se inciampassi mentre cerchi di fare il figo?"
+  },
+  {
+    "id": "qsf-0131",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a chiedere al barista dove sia il bagno mentre ci sei davanti?"
+  },
+  {
+    "id": "qsf-0132",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto a farti prendere per il culo una settimana in cambio di 20 euro?"
+  },
+  {
+    "id": "qsf-0133",
+    "category": "assurde",
+    "text": "Quanto ti divertiresti se uno dei presenti fosse costretto a parlare al megafono per una giornata?"
+  },
+  {
+    "id": "qsf-0134",
+    "category": "gli-sbandati",
+    "text": "Quanto ti darebbe fastidio ricevere un «Visualizzato» dopo aver scritto un poema di tre messaggi?"
+  },
+  {
+    "id": "qsf-0135",
+    "category": "serate-disastri",
+    "text": "Quanto ti divertiresti a vedere un amico fare karaoke completamente stonato?"
+  },
+  {
+    "id": "qsf-0136",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio chi mette il video in pausa ogni volta che deve dire qualcosa?"
+  },
+  {
+    "id": "qsf-0137",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se durante una videochiamata qualcuno urlasse che è finita la carta igienica?"
+  },
+  {
+    "id": "qsf-0138",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a bere dal bicchiere di un amico che ha appena limonato con qualcuno?"
+  },
+  {
+    "id": "qsf-0139",
+    "category": "assurde",
+    "text": "Quanto ti fideresti di uno che vuole fare il barbecue usando solo l'accendino della macchina?"
+  },
+  {
+    "id": "qsf-0140",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto a dormire in mezzo a due amici su un divano piccolo?"
+  },
+  {
+    "id": "qsf-0141",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti se partisse la tua playlist da rimorchio davanti a tutti?"
+  },
+  {
+    "id": "qsf-0142",
+    "category": "assurde",
+    "text": "Quanto ti fideresti di un amico che sostiene di saper pilotare un aereo perché gioca ai videogiochi?"
+  },
+  {
+    "id": "qsf-0143",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti preso per il culo se tutti applaudissero dopo il tuo parcheggio?"
+  },
+  {
+    "id": "qsf-0144",
+    "category": "tra-amici",
+    "text": "Quanto ti darebbe fastidio quando un amico inizia una storia con «Non ti incazzare, però...»?"
+  },
+  {
+    "id": "qsf-0145",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio chi dice «Ho sonno» per tre ore senza andare a dormire?"
+  },
+  {
+    "id": "qsf-0146",
+    "category": "tra-amici",
+    "text": "Quanto ti darebbe fastidio ricevere dieci chiamate perché hai scritto «arrivo» e sei in ritardo?"
+  },
+  {
+    "id": "qsf-0147",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti un coglione se durante un colloquio ti chiamassero per chiedere dove hai parcheggiato male?"
+  },
+  {
+    "id": "qsf-0148",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio quello che propone Monopoly e vuole smettere dopo mezz'ora?"
+  },
+  {
+    "id": "qsf-0149",
+    "category": "assurde",
+    "text": "Quanto ti vergogneresti se un bambino ti sfidasse a FIFA e ti desse cinque gol?"
+  },
+  {
+    "id": "qsf-0150",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a confessare al gruppo qual è la tua tecnica di rimorchio?"
+  },
+  {
+    "id": "qsf-0151",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto a portare un amico a casa alle quattro anche se abita dall'altra parte della città?"
+  },
+  {
+    "id": "qsf-0152",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a farti chiamare «Principessa» da tutto il gruppo per un mese in cambio di 50 euro?"
+  },
+  {
+    "id": "qsf-0153",
+    "category": "gli-sbandati",
+    "text": "Quanto ti darebbe fastidio uno che parla per tutta la serata di una ragazza che ha incontrato due minuti?"
+  },
+  {
+    "id": "qsf-0154",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a cucinare per tutti e sei se loro lavassero i piatti?"
+  },
+  {
+    "id": "qsf-0155",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se la tua playlist di allenamento partisse in ufficio a tutto volume?"
+  },
+  {
+    "id": "qsf-0156",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a uscire con una maglietta su cui c'è stampata la tua peggior foto?"
+  },
+  {
+    "id": "qsf-0157",
+    "category": "gli-sbandati",
+    "text": "Quanto ti darebbe fastidio se un amico iniziasse a fare il simpatico con degli sconosciuti al tavolo accanto?"
+  },
+  {
+    "id": "qsf-0158",
+    "category": "serate-disastri",
+    "text": "Quanto ti fideresti a salire in macchina con quello che parcheggia sempre storto?"
+  },
+  {
+    "id": "qsf-0159",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto a pagare la pizza a un amico che si è dimenticato il portafoglio per la terza volta?"
+  },
+  {
+    "id": "qsf-0160",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a fare un complimento a una ragazza e sentirti rispondere «È mia madre»?"
+  },
+  {
+    "id": "qsf-0161",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a incontrare il tuo ex professore mentre fai una cazzata con gli amici?"
+  },
+  {
+    "id": "qsf-0162",
+    "category": "assurde",
+    "text": "Quanto ti incazzeresti se una macchinetta ti mangiasse due euro e poi ti salutasse con una vocina?"
+  },
+  {
+    "id": "qsf-0163",
+    "category": "serate-disastri",
+    "text": "Quanto ti divertiresti a commentare un appuntamento disastroso di un amico?"
+  },
+  {
+    "id": "qsf-0164",
+    "category": "gli-sbandati",
+    "text": "Quanto ti fideresti di un amico che promette di non inviare uno screenshot della tua chat?"
+  },
+  {
+    "id": "qsf-0165",
+    "category": "tra-amici",
+    "text": "Quanto ti darebbe fastidio se i tuoi amici votassero per impedirti di scegliere la musica?"
+  },
+  {
+    "id": "qsf-0166",
+    "category": "assurde",
+    "text": "Quanto ti vergogneresti se il tuo soprannome comparisse sulla torta del tuo compleanno al ristorante?"
+  },
+  {
+    "id": "qsf-0167",
+    "category": "serate-disastri",
+    "text": "Quanto ti incazzeresti se qualcuno svegliasse tutti alle otto dopo una serata finita alle quattro?"
+  },
+  {
+    "id": "qsf-0168",
+    "category": "tra-amici",
+    "text": "Quanto ti darebbe fastidio se qualcuno ti chiamasse «amore» per prenderti per il culo davanti agli sconosciuti?"
+  },
+  {
+    "id": "qsf-0169",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti a comprare preservativi davanti al professore che avevi alle medie?"
+  },
+  {
+    "id": "qsf-0170",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se il parrucchiere ti chiedesse se sei sicuro del taglio appena finito?"
+  },
+  {
+    "id": "qsf-0171",
+    "category": "tra-amici",
+    "text": "Quanto ti brucerebbe perdere a un gioco contro quello a cui hai appena spiegato le regole?"
+  },
+  {
+    "id": "qsf-0172",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti un coglione se ti facessero notare che hai passato dieci minuti a cercare il telefono che hai in mano?"
+  },
+  {
+    "id": "qsf-0173",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a restare fino alla fine di una festa in cui la musica fa cagare?"
+  },
+  {
+    "id": "qsf-0174",
+    "category": "assurde",
+    "text": "Quanto ti fideresti di un amico che confonde il freno e la frizione ma vuole insegnarti a guidare?"
+  },
+  {
+    "id": "qsf-0175",
+    "category": "gli-sbandati",
+    "text": "Quanto ti fideresti di un amico che dice di sapere come si prepara un Negroni ma non trova il gin?"
+  },
+  {
+    "id": "qsf-0176",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio quello che durante una partita dice sempre «Era lag»?"
+  },
+  {
+    "id": "qsf-0177",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a mostrare ai presenti l'ultimo tentativo di rimorchio che hai scritto?"
+  },
+  {
+    "id": "qsf-0178",
+    "category": "tra-amici",
+    "text": "Quanto ti dà fastidio quando uno vuole dividere il conto al centesimo ma si dimentica le proprie birre?"
+  },
+  {
+    "id": "qsf-0179",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a farti presentare a una ragazza da tua nonna?"
+  },
+  {
+    "id": "qsf-0180",
+    "category": "figuracce",
+    "text": "Quanto ti darebbe fastidio avere il cibo tra i denti e scoprirlo dopo aver parlato con tutti?"
+  },
+  {
+    "id": "qsf-0181",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se il tuo telefono correggesse «ti amo» in «ti ano» davanti alla destinataria?"
+  },
+  {
+    "id": "qsf-0182",
+    "category": "gli-sbandati",
+    "text": "Quanto ti brucerebbe se una ragazza ti dicesse «Mi piacciono gli uomini alti» guardando il tuo amico?"
+  },
+  {
+    "id": "qsf-0183",
+    "category": "tra-amici",
+    "text": "Quanto ti incazzeresti se qualcuno mangiasse l'ultimo pezzo di lasagna che avevi messo da parte?"
+  },
+  {
+    "id": "qsf-0184",
+    "category": "serate-disastri",
+    "text": "Quanto ti dà fastidio quello che in macchina vuole fare il DJ ma non sa mai cosa mettere?"
+  },
+  {
+    "id": "qsf-0185",
+    "category": "assurde",
+    "text": "Quanto ti darebbe fastidio se una nonna sconosciuta ti battesse a briscola e ti prendesse per il culo?"
+  },
+  {
+    "id": "qsf-0186",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti a spiegare ai tuoi genitori una foto scattata alle quattro del mattino?"
+  },
+  {
+    "id": "qsf-0187",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio uno che ti chiede il punteggio ogni tre minuti mentre guardi una partita?"
+  },
+  {
+    "id": "qsf-0188",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo a mandare uno screenshot proprio alla persona di cui parla lo screenshot?"
+  },
+  {
+    "id": "qsf-0189",
+    "category": "tra-amici",
+    "text": "Quanto ti incazzeresti se un amico usasse il tuo deodorante senza chiedere?"
+  },
+  {
+    "id": "qsf-0190",
+    "category": "assurde",
+    "text": "Quanto ti divertiresti a vedere l'amico più tirchio condurre un programma di televendite?"
+  },
+  {
+    "id": "qsf-0191",
+    "category": "gli-sbandati",
+    "text": "Quanto ti fideresti di un amico che ti deve coprire quando torni tardi?"
+  },
+  {
+    "id": "qsf-0192",
+    "category": "assurde",
+    "text": "Quanto ti divertiresti se la tua voce diventasse quella del navigatore di tutti gli amici?"
+  },
+  {
+    "id": "qsf-0193",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti di un amico che dice di saper riparare il tuo computer dopo un tutorial?"
+  },
+  {
+    "id": "qsf-0194",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti a scoprire che hai parlato per dieci minuti col microfono aperto?"
+  },
+  {
+    "id": "qsf-0195",
+    "category": "serate-disastri",
+    "text": "Quanto ti incazzeresti se qualcuno ordinasse per te una pizza che non ti piace?"
+  },
+  {
+    "id": "qsf-0196",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se un amico trovasse un video in cui provi a cantare seriamente?"
+  },
+  {
+    "id": "qsf-0197",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a uscire con qualcuno che parla soltanto dei propri ex?"
+  },
+  {
+    "id": "qsf-0198",
+    "category": "assurde",
+    "text": "Quanto ti vergogneresti a spiegare a un bambino perché ti chiamano col tuo soprannome?"
+  },
+  {
+    "id": "qsf-0199",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti a dormire sul divano mentre gli altri cinque sono ancora svegli?"
+  },
+  {
+    "id": "qsf-0200",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio chi accende tutte le luci quando voi state guardando un film?"
+  },
+  {
+    "id": "qsf-0201",
+    "category": "figuracce",
+    "text": "Quanto ti darebbe fastidio avere una macchia sui pantaloni e scoprirla solo a fine serata?"
+  },
+  {
+    "id": "qsf-0202",
+    "category": "tra-amici",
+    "text": "Quanto saresti disposto a far scegliere agli amici la tua foto profilo per una settimana?"
+  },
+  {
+    "id": "qsf-0203",
+    "category": "assurde",
+    "text": "Quanto ti divertiresti se uno dei presenti dovesse fare il telecronista mentre prepari la pasta?"
+  },
+  {
+    "id": "qsf-0204",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto ad andare a una festa in cui conosci soltanto uno degli invitati?"
+  },
+  {
+    "id": "qsf-0205",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a raccontare ai presenti come hai dato il tuo primo bacio?"
+  },
+  {
+    "id": "qsf-0206",
+    "category": "assurde",
+    "text": "Quanto ti fideresti di un amico che vuole insegnarti a cucinare dopo aver bruciato i toast?"
+  },
+  {
+    "id": "qsf-0207",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo a provare ad aprire la macchina sbagliata davanti al proprietario?"
+  },
+  {
+    "id": "qsf-0208",
+    "category": "serate-disastri",
+    "text": "Quanto ti fideresti dell'amico che deve portare il ghiaccio a una festa?"
+  },
+  {
+    "id": "qsf-0209",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti a lasciare il telefono sbloccato agli amici per cinque minuti?"
+  },
+  {
+    "id": "qsf-0210",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti a raccontare quante volte hai controllato una storia Instagram prima di scrivere a qualcuno?"
+  },
+  {
+    "id": "qsf-0211",
+    "category": "assurde",
+    "text": "Quanto ti fideresti di un amico che sostiene che la Terra è piatta solo per vincere una discussione?"
+  },
+  {
+    "id": "qsf-0212",
+    "category": "tra-amici",
+    "text": "Quanto ti fideresti di un amico che dice «Te li ridò domani»?"
+  },
+  {
+    "id": "qsf-0213",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo a scambiare due sconosciuti per tuoi amici e insultarli da lontano?"
+  },
+  {
+    "id": "qsf-0214",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio chi apre una confezione nuova mentre ce n'è una già aperta?"
+  },
+  {
+    "id": "qsf-0215",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto a far scegliere al gruppo la tua prima frase su un'app di incontri?"
+  },
+  {
+    "id": "qsf-0216",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a fare un discorso serio indossando un cappello a forma di pollo?"
+  },
+  {
+    "id": "qsf-0217",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo se chiedessi di abbassare la musica e scoprissi che arriva dal tuo telefono?"
+  },
+  {
+    "id": "qsf-0218",
+    "category": "gli-sbandati",
+    "text": "Quanto ti fideresti dell'amico che dice «Tranquillo, le scrivo solo una cosa»?"
+  },
+  {
+    "id": "qsf-0219",
+    "category": "serate-disastri",
+    "text": "Quanto ti girano i coglioni se uno cambia canzone ogni venti secondi?"
+  },
+  {
+    "id": "qsf-0220",
+    "category": "tra-amici",
+    "text": "Quanto ti vergogneresti a far sentire al gruppo un tuo vecchio vocale romantico?"
+  },
+  {
+    "id": "qsf-0221",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti se la tua ragazza scoprisse il soprannome che avevi al liceo?"
+  },
+  {
+    "id": "qsf-0222",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio se uno commentasse ogni tua carta a poker?"
+  },
+  {
+    "id": "qsf-0223",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a mangiare una pizza con le patatine sopra, ma al posto del pomodoro ci fosse la Nutella?"
+  },
+  {
+    "id": "qsf-0224",
+    "category": "tra-amici",
+    "text": "Quanto ti incazzeresti se un amico prestasse a un altro una cosa che hai prestato tu a lui?"
+  },
+  {
+    "id": "qsf-0225",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se i colleghi vedessero il tuo soprannome nella chat degli amici?"
+  },
+  {
+    "id": "qsf-0226",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti un coglione se chiedessi indicazioni in un posto dove lavori da un anno?"
+  },
+  {
+    "id": "qsf-0227",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio pagare 15 euro di parcheggio per una cena da 12?"
+  },
+  {
+    "id": "qsf-0228",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti se durante un appuntamento il tuo telefono mostrasse una notifica dal gruppo «I falliti»?"
+  },
+  {
+    "id": "qsf-0229",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a partecipare a una sfilata di moda con vestiti comprati al supermercato?"
+  },
+  {
+    "id": "qsf-0230",
+    "category": "tra-amici",
+    "text": "Quanto ti fidi del gruppo quando promette di non raccontare niente a nessuno?"
+  },
+  {
+    "id": "qsf-0231",
+    "category": "tra-amici",
+    "text": "Quanto ti vergogneresti se tutti gli amici conoscessero il nome con cui hai salvato la tua ex?"
+  },
+  {
+    "id": "qsf-0232",
+    "category": "serate-disastri",
+    "text": "Quanto ti darebbe fastidio se qualcuno finisse gli snack prima ancora che inizi il film?"
+  },
+  {
+    "id": "qsf-0233",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo se ti facessero notare che hai le scarpe diverse?"
+  },
+  {
+    "id": "qsf-0234",
+    "category": "gli-sbandati",
+    "text": "Quanto ti vergogneresti se tua madre trovasse un preservativo nel tuo portafoglio e ti facesse i complimenti?"
+  },
+  {
+    "id": "qsf-0235",
+    "category": "assurde",
+    "text": "Quanto ti darebbe fastidio se il vicino applaudisse ogni volta che riesci a mettere la macchina in garage?"
+  },
+  {
+    "id": "qsf-0236",
+    "category": "assurde",
+    "text": "Quanto ti sentiresti scemo se il tuo gatto avesse più follower di te?"
+  },
+  {
+    "id": "qsf-0237",
+    "category": "gli-sbandati",
+    "text": "Quanto ti divertiresti a vedere un amico provare a fare il sensuale durante un karaoke?"
+  },
+  {
+    "id": "qsf-0238",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se un amico mostrasse il tuo primo selfie su Instagram?"
+  },
+  {
+    "id": "qsf-0239",
+    "category": "serate-disastri",
+    "text": "Quanto ti brucerebbe se un amico vincesse a beer pong lanciando a caso?"
+  },
+  {
+    "id": "qsf-0240",
+    "category": "tra-amici",
+    "text": "Quanto ti incazzeresti se un amico rovinasse una tua maglietta e dicesse «Tanto era vecchia»?"
+  },
+  {
+    "id": "qsf-0241",
+    "category": "gli-sbandati",
+    "text": "Quanto ti fideresti dell'amico che dice «Se fai una figura di merda, intervengo io»?"
+  },
+  {
+    "id": "qsf-0242",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a presentarti a una festa vestito come la tua foto della patente?"
+  },
+  {
+    "id": "qsf-0243",
+    "category": "serate-disastri",
+    "text": "Quanto saresti disposto a portarti la cena da casa perché gli altri hanno scelto un ristorante troppo caro?"
+  },
+  {
+    "id": "qsf-0244",
+    "category": "tra-amici",
+    "text": "Quanto ti dà fastidio quello che racconta tre volte la stessa battuta?"
+  },
+  {
+    "id": "qsf-0245",
+    "category": "figuracce",
+    "text": "Quanto ti sentiresti scemo se un bambino ti spiegasse come usare il bancomat?"
+  },
+  {
+    "id": "qsf-0246",
+    "category": "assurde",
+    "text": "Quanto saresti disposto a passare una serata rispondendo a tutti soltanto con proverbi inventati?"
+  },
+  {
+    "id": "qsf-0247",
+    "category": "figuracce",
+    "text": "Quanto ti vergogneresti se ti squillasse il telefono con una suoneria ridicola in una stanza silenziosa?"
+  },
+  {
+    "id": "qsf-0248",
+    "category": "tra-amici",
+    "text": "Quanto ti darebbe fastidio prestare 10 euro e doverli richiedere quattro volte?"
+  },
+  {
+    "id": "qsf-0249",
+    "category": "gli-sbandati",
+    "text": "Quanto saresti disposto ad andare in discoteca senza telefono per una sera?"
+  },
+  {
+    "id": "qsf-0250",
+    "category": "serate-disastri",
+    "text": "Quanto ti incazzeresti se ti rubassero l'ultima patatina mentre stai guardando il telefono?"
+  }
+]

@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "question_0001",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti impieghi a fare la doccia?",
+    "impostorQuestion": "Quanti minuti resisteresti a un primo appuntamento disastroso?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0002",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante volte rimandi la sveglia al mattino?",
+    "impostorQuestion": "Quante persone hai bloccato sui social?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0003",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti giorni riesci a tenere in ordine la camera?",
+    "impostorQuestion": "Quanti giorni resisteresti senza Instagram?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0004",
+    "categoryId": "everyday",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti impieghi a vestirti per uscire?",
+    "impostorQuestion": "Quanti minuti dureresti a un provino televisivo?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0005",
+    "categoryId": "everyday",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore dormi di solito a notte?",
+    "impostorQuestion": "Quante ore passeresti in un centro commerciale senza comprare nulla?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0006",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetti prima di sollecitare un amico in ritardo?",
+    "impostorQuestion": "Quanti minuti impiegheresti a dichiararti alla tua crush?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0007",
+    "categoryId": "everyday",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quante volte controlli di avere le chiavi prima di partire?",
+    "impostorQuestion": "Quante persone baceresti per vincere una scommessa?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0008",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per un taglio di capelli?",
+    "impostorQuestion": "Quanti euro pagheresti per una maglietta firmata da un cantante?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0009",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti giorni indosseresti la stessa felpa senza lavarla?",
+    "impostorQuestion": "Quanti giorni passeresti in tenda a un festival?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0010",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti minuti riesci a stare senza controllare il telefono?",
+    "impostorQuestion": "Quanti minuti resisteresti in una stanza piena di zanzare?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0011",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti cuscini usi per dormire?",
+    "impostorQuestion": "Quanti amori segreti hai avuto a scuola?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0012",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante paia di scarpe porti in vacanza?",
+    "impostorQuestion": "Quanti ex inviteresti alla tua festa di compleanno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0013",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti impieghi a trovare un parcheggio in centro?",
+    "impostorQuestion": "Quanti minuti balleresti da solo davanti a tutti?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0014",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per comprare un ombrello?",
+    "impostorQuestion": "Quanti euro daresti a un amico per tagliarsi i baffi?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0015",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante sveglie imposti per alzarti al mattino?",
+    "impostorQuestion": "Quante volte controlleresti il profilo del tuo ex in una sera?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0016",
+    "categoryId": "everyday",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti passi sotto le coperte dopo esserti svegliato?",
+    "impostorQuestion": "Quanti minuti resteresti a parlare con un venditore insistente?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0017",
+    "categoryId": "everyday",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni riusciresti a vivere senza lavatrice?",
+    "impostorQuestion": "Quanti giorni trascorreresti in crociera con i tuoi suoceri?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0018",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti messaggi mandi mediamente in un giorno?",
+    "impostorQuestion": "Quante foto scatteresti durante un matrimonio?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0019",
+    "categoryId": "everyday",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti impieghi a preparare la valigia?",
+    "impostorQuestion": "Quanti minuti riusciresti a fingere di conoscere un VIP?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0020",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per una sveglia nuova?",
+    "impostorQuestion": "Quanti euro pagheresti per evitare di fare una figura di merda?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0021",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore passeresti a letto durante una domenica libera?",
+    "impostorQuestion": "Quante ore resisteresti a una maratona di karaoke?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0022",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte apri il frigorifero senza prendere nulla al giorno?",
+    "impostorQuestion": "Quante volte guardi le storie della persona che ti piace al giorno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0023",
+    "categoryId": "everyday",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti impieghi a lavare i piatti dopo cena?",
+    "impostorQuestion": "Quanti minuti passeresti a parlare con uno sconosciuto in treno?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0024",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quante persone inviteresti a cena a casa tua?",
+    "impostorQuestion": "Quanti tatuaggi faresti se te li regalassero?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0025",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore riesci a concentrarti senza pause?",
+    "impostorQuestion": "Quante ore balleresti a un matrimonio?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0026",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per un regalo a un collega?",
+    "impostorQuestion": "Quanti euro pagheresti per una foto con il tuo idolo?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0027",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti impieghi a scegliere cosa indossare per una festa?",
+    "impostorQuestion": "Quanti minuti ci metteresti a trovare il coraggio di cantare in pubblico?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0028",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte perdi le chiavi in un mese?",
+    "impostorQuestion": "Quante volte ti è capitato di baciare la persona sbagliata nella vita?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0029",
+    "categoryId": "everyday",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti giorni resisteresti senza specchi?",
+    "impostorQuestion": "Quanti giorni terresti una dieta soltanto di gelato?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0030",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetti un autobus prima di chiamare un taxi?",
+    "impostorQuestion": "Quanti minuti ascolteresti un monologo del tuo ex?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0031",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per un paio di pantofole?",
+    "impostorQuestion": "Quanti euro scommetteresti per una sfida a braccio di ferro?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0032",
+    "categoryId": "everyday",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante volte ti addormenti sul divano in una settimana?",
+    "impostorQuestion": "Quante volte fingi di ridere alle battute del capo in una settimana?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0033",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante ore passeresti senza parlare con nessuno?",
+    "impostorQuestion": "Quante ore ti divertiresti a un raduno di cosplayer?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0034",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti impieghi ad apparecchiare per sei persone?",
+    "impostorQuestion": "Quanti minuti resisteresti in un ascensore con un influencer?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0035",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti giorni terresti il telefono spento in cambio di 100 euro?",
+    "impostorQuestion": "Quanti giorni vivresti con un clown in casa per 100 euro?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0036",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per un tappeto da camera?",
+    "impostorQuestion": "Quanti euro pagheresti per partecipare a una festa esclusiva?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0037",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti passeresti sotto la pioggia senza ombrello?",
+    "impostorQuestion": "Quanti minuti passeresti a cantare da solo in piazza?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0038",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante volte cambi le lenzuola in un mese?",
+    "impostorQuestion": "Quante volte rivedi una story prima di pubblicarla?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0039",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore riesci a stare seduto durante un viaggio?",
+    "impostorQuestion": "Quante ore dureresti in una cena con parenti che non conosci?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0040",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti minuti impieghi a scegliere un film da guardare?",
+    "impostorQuestion": "Quanti minuti passeresti a scegliere un nome per un gatto?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0041",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante volte ti guardi allo specchio prima di uscire?",
+    "impostorQuestion": "Quante volte controlli i like di una foto nei primi dieci minuti?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0042",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per un paio di occhiali da sole?",
+    "impostorQuestion": "Quanti euro pagheresti per avere un posto VIP a un concerto?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0043",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni riusciresti a non usare il microonde?",
+    "impostorQuestion": "Quanti giorni resisteresti senza baciare il tuo partner?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0044",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti impieghi ad asciugarti i capelli?",
+    "impostorQuestion": "Quanti minuti ti alleneresti a un ballo virale?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0045",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte controlli il meteo prima di partire in vacanza?",
+    "impostorQuestion": "Quante volte controlli se la tua crush è online prima di scriverle?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0046",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti minuti resti al telefono con tua madre?",
+    "impostorQuestion": "Quanti minuti parleresti con un cantante incontrato per strada?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0047",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per una pianta da appartamento?",
+    "impostorQuestion": "Quanti euro pagheresti per far chiamare il tuo cane con un nome assurdo?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0048",
+    "categoryId": "everyday",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore trascorri di solito davanti al computer dopo il lavoro?",
+    "impostorQuestion": "Quante ore resteresti in fila per un parco divertimenti?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0049",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti giorni resisteresti senza caffè?",
+    "impostorQuestion": "Quanti giorni resisteresti senza ascoltare musica?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0050",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante volte rileggi un messaggio prima di inviarlo?",
+    "impostorQuestion": "Quante volte proveresti una battuta prima di usarla in discoteca?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0051",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti minuti impieghi a rifare il letto?",
+    "impostorQuestion": "Quanti minuti impiegheresti a inventare un soprannome ridicolo per un amico?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0052",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per una borraccia?",
+    "impostorQuestion": "Quanti euro pagheresti per non vedere spoiler della tua serie preferita?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0053",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni lasceresti i piatti nel lavandino?",
+    "impostorQuestion": "Quanti giorni riusciresti a convivere con un coinquilino rumoroso?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0054",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore dormiresti in più se domani non lavorassi?",
+    "impostorQuestion": "Quante ore rimarresti a una festa in cui non conosci nessuno?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0055",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte apri WhatsApp durante un film?",
+    "impostorQuestion": "Quante volte sbirceresti il telefono del partner se te lo lasciasse in mano?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0056",
+    "categoryId": "everyday",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti impieghi a fare una telefonata importante?",
+    "impostorQuestion": "Quanti minuti parleresti davanti a una telecamera in diretta?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0057",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per un cuscino?",
+    "impostorQuestion": "Quanti euro daresti a un amico per farsi un piercing ridicolo?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0058",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante volte vai dal parrucchiere in un anno?",
+    "impostorQuestion": "Quante volte hai visto il tuo film preferito in vita tua?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0059",
+    "categoryId": "everyday",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni potresti lavorare senza ferie?",
+    "impostorQuestion": "Quanti giorni resisteresti a Ibiza senza spendere un euro?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0060",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti impieghi a scegliere cosa ordinare al ristorante?",
+    "impostorQuestion": "Quanti minuti ci metteresti a scrivere una bio per Tinder?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0061",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante paia di calzini metti in valigia per un weekend?",
+    "impostorQuestion": "Quante persone aggiungeresti a un gruppo WhatsApp segreto?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0062",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per una lampada da comodino?",
+    "impostorQuestion": "Quanti euro pagheresti per ricevere una dedica in radio?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0063",
+    "categoryId": "everyday",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti aspetti prima di andare via da una festa noiosa?",
+    "impostorQuestion": "Quanti minuti ascolteresti un venditore di aspirapolvere?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0064",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quante ore dedichi alle pulizie in una settimana?",
+    "impostorQuestion": "Quante ore passeresti a costruire un castello di sabbia gigantesco?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0065",
+    "categoryId": "everyday",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti giorni resteresti senza connessione internet in vacanza?",
+    "impostorQuestion": "Quanti giorni resisteresti a un reality senza essere eliminato?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0066",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte sbagli la password prima di ricordarla?",
+    "impostorQuestion": "Quante volte faresti una dichiarazione d'amore prima di arrenderti?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0067",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti minuti impieghi a cambiare una gomma bucata?",
+    "impostorQuestion": "Quanti minuti resisteresti a una lezione di ballo con tuo padre?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0068",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per un regalo di Natale a un amico?",
+    "impostorQuestion": "Quanti euro pagheresti per un drink preparato da un famoso attore?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0069",
+    "categoryId": "everyday",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti impieghi a riordinare la scrivania?",
+    "impostorQuestion": "Quanti minuti passeresti a cercare un filtro Instagram perfetto?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0070",
+    "categoryId": "everyday",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quante volte sbadigli durante una riunione lunga?",
+    "impostorQuestion": "Quante volte fingeresti di ridere durante uno spettacolo di cabaret scadente?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0071",
+    "categoryId": "everyday",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quante ore passeresti in pigiama il sabato?",
+    "impostorQuestion": "Quante ore passeresti travestito da mascotte in un centro commerciale?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0072",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti giorni riusciresti a non usare l'ascensore?",
+    "impostorQuestion": "Quanti giorni resisteresti senza vedere la tua serie preferita?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0073",
+    "categoryId": "everyday",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte ricarichi il telefono durante una giornata?",
+    "impostorQuestion": "Quante volte cambieresti il nome scelto per tuo figlio prima di decidere?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0074",
+    "categoryId": "everyday",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per una cover del telefono?",
+    "impostorQuestion": "Quanti euro pagheresti per un autografo di un calciatore?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0075",
+    "categoryId": "everyday",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti perdi ogni mattina a cercare qualcosa?",
+    "impostorQuestion": "Quanti minuti passeresti a cercare un amico disperso in discoteca?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0076",
+    "categoryId": "food",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quanti minuti cuoci la pasta?",
+    "impostorQuestion": "Quanti minuti duri a letto?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0077",
+    "categoryId": "food",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante fette di pizza mangeresti a un buffet?",
+    "impostorQuestion": "Quanti selfie scatti prima di pubblicarne uno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0078",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per un sushi all you can eat?",
+    "impostorQuestion": "Quanti euro spenderesti per un costume di Halloween ridicolo?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0079",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti gelati mangi in una settimana d'estate?",
+    "impostorQuestion": "Quante persone hai baciato durante una vacanza estiva?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0080",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti aspetteresti per una pizza gratis?",
+    "impostorQuestion": "Quanti minuti aspetteresti per entrare in un locale esclusivo?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0081",
+    "categoryId": "food",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante birre berresti durante una grigliata di amici?",
+    "impostorQuestion": "Quante puntate di una serie guarderesti di fila?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0082",
+    "categoryId": "food",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro pagheresti per un hamburger gigante?",
+    "impostorQuestion": "Quanti euro pagheresti per un taglio di capelli fatto da un amico?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0083",
+    "categoryId": "food",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante patatine rubi dal piatto di un amico?",
+    "impostorQuestion": "Quante foto scatti al tuo cane durante una passeggiata?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0084",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti dedichi a preparare la colazione?",
+    "impostorQuestion": "Quanti minuti spenderesti a leggere i messaggi del tuo ex?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0085",
+    "categoryId": "food",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante volte ordini cibo a domicilio in un mese?",
+    "impostorQuestion": "Quante volte vai al cinema in un mese?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0086",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti piatti di lasagne mangeresti a un pranzo di famiglia?",
+    "impostorQuestion": "Quanti shot accetteresti a una festa di laurea?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0087",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per una torta di compleanno?",
+    "impostorQuestion": "Quanti euro daresti per far cantare tuo padre al karaoke?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0088",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore passeresti a un brunch illimitato?",
+    "impostorQuestion": "Quante ore sopporteresti un viaggio in pullman con il tuo ex?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0089",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti cucchiaini di zucchero metti nel caffè?",
+    "impostorQuestion": "Quanti messaggi mandi prima di rinunciare a un appuntamento?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0090",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetti prima di mangiare una pizza bollente?",
+    "impostorQuestion": "Quanti minuti impieghi a rileggere un messaggio imbarazzante prima di inviarlo?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0091",
+    "categoryId": "food",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti biscotti mangeresti in una sera davanti alla TV?",
+    "impostorQuestion": "Quanti selfie faresti con un cantante incontrato per strada?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0092",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per un cappuccino e un cornetto?",
+    "impostorQuestion": "Quanti euro offriresti a un amico per raccontarti un segreto?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0093",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante pizze riusciresti a mangiare in un giorno?",
+    "impostorQuestion": "Quanti appuntamenti avresti in una settimana da single?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0094",
+    "categoryId": "food",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti impieghi a finire un kebab?",
+    "impostorQuestion": "Quanti minuti riusciresti a stare in una sauna?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0095",
+    "categoryId": "food",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti bicchieri d'acqua bevi durante una cena?",
+    "impostorQuestion": "Quanti tentativi faresti per conquistare un peluche al luna park?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0096",
+    "categoryId": "food",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro pagheresti per una colazione in hotel?",
+    "impostorQuestion": "Quanti euro spenderesti per un souvenir completamente inutile?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0097",
+    "categoryId": "food",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti minuti aspetteresti per provare un ristorante famoso?",
+    "impostorQuestion": "Quanti minuti aspetteresti per farti una foto con un personaggio famoso?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0098",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante porzioni di tiramisù mangeresti dopo cena?",
+    "impostorQuestion": "Quante volte torneresti con il tuo ex prima di imparare la lezione?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0099",
+    "categoryId": "food",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti giorni mangeresti pizza senza stancarti?",
+    "impostorQuestion": "Quanti giorni resisteresti in un reality senza parlare con nessuno?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0100",
+    "categoryId": "food",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per un aperitivo con tagliere?",
+    "impostorQuestion": "Quanti euro spenderesti per una felpa con una scritta imbarazzante?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0101",
+    "categoryId": "food",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante uova useresti per una frittata per te?",
+    "impostorQuestion": "Quante foto profilo proveresti prima di scegliere quella giusta?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0102",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti impieghi a fare un panino elaborato?",
+    "impostorQuestion": "Quanti minuti dureresti come presentatore improvvisato di una festa?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0103",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante tazze di caffè bevi in una giornata intensa?",
+    "impostorQuestion": "Quante volte controlleresti il telefono del partner in un giorno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0104",
+    "categoryId": "food",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per una bottiglia di vino da regalare?",
+    "impostorQuestion": "Quanti euro pagheresti per farti leggere il futuro?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0105",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti pezzi di sushi mangi di solito a cena?",
+    "impostorQuestion": "Quanti invitati vorresti al tuo compleanno ideale?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0106",
+    "categoryId": "food",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti impieghi a preparare una pastasciutta?",
+    "impostorQuestion": "Quanti minuti passeresti sul palco di un talent show?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0107",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti hamburger mangeresti in una sfida tra amici?",
+    "impostorQuestion": "Quanti ex inviteresti a un pranzo di compleanno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0108",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per una cena al primo appuntamento?",
+    "impostorQuestion": "Quanti euro spenderesti per un biglietto di un festival?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0109",
+    "categoryId": "food",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante volte assaggi il sugo mentre cucini?",
+    "impostorQuestion": "Quante volte riascolti un messaggio vocale imbarazzante?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0110",
+    "categoryId": "food",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti minuti impieghi a tagliare una torta per dieci persone?",
+    "impostorQuestion": "Quanti minuti parleresti con un alieno se lo incontrassi?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0111",
+    "categoryId": "food",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante caramelle mangeresti durante un film?",
+    "impostorQuestion": "Quante foto scatteresti a un tramonto da sogno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0112",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni riusciresti a stare senza dolci?",
+    "impostorQuestion": "Quanti giorni resteresti senza vedere la tua crush?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0113",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per una pizza gourmet?",
+    "impostorQuestion": "Quanti euro pagheresti per un mazzo di fiori alla persona che ti piace?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0114",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante fette di torta prenderesti a un matrimonio?",
+    "impostorQuestion": "Quanti balli faresti con sconosciuti a una festa?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0115",
+    "categoryId": "food",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti minuti impieghi a ordinare al bar quando non sai cosa prendere?",
+    "impostorQuestion": "Quanti minuti impiegheresti a scegliere un tatuaggio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0116",
+    "categoryId": "food",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti panini mangeresti dopo una giornata sugli sci?",
+    "impostorQuestion": "Quanti film guarderesti su un volo di dodici ore?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0117",
+    "categoryId": "food",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per un barattolo di pistacchio?",
+    "impostorQuestion": "Quanti euro metteresti in una colletta per uno scherzo?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0118",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante volte mangeresti fuori in una settimana di vacanza?",
+    "impostorQuestion": "Quante volte usciresti in discoteca in una settimana di vacanza?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0119",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti impieghi a lavare i piatti di una cena per quattro?",
+    "impostorQuestion": "Quanti minuti resteresti al telefono con un ex che vuole spiegarsi?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0120",
+    "categoryId": "food",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro pagheresti per una colazione a letto?",
+    "impostorQuestion": "Quanti euro pagheresti per un brindisi con un personaggio famoso?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0121",
+    "categoryId": "food",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti chili di gelato compreresti per una festa di trenta persone?",
+    "impostorQuestion": "Quanti chili di vestiti porteresti per un weekend?",
+    "unit": "kilograms"
+  },
+  {
+    "id": "question_0122",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti cucchiai di Nutella mangeresti di nascosto?",
+    "impostorQuestion": "Quante bugie diresti per organizzare una festa a sorpresa?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0123",
+    "categoryId": "food",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per una cena di anniversario?",
+    "impostorQuestion": "Quanti euro spenderesti per un abito di Carnevale?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0124",
+    "categoryId": "food",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte cambi idea sul gusto del gelato prima di ordinarlo?",
+    "impostorQuestion": "Quanti selfie scatti prima di mandarne uno alla tua crush?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0125",
+    "categoryId": "food",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti impieghi a scegliere dove cenare con gli amici?",
+    "impostorQuestion": "Quanti minuti impieghi a scegliere la foto per un post?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0126",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante puntate di una serie guardi di fila?",
+    "impostorQuestion": "Quanti cocktail bevi di solito durante una serata?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0127",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti resisti davanti a un film brutto?",
+    "impostorQuestion": "Quanti minuti resteresti chiuso in bagno a una festa?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0128",
+    "categoryId": "pop",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante volte hai rivisto il tuo film preferito?",
+    "impostorQuestion": "Quante volte hai cambiato taglio di capelli in un anno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0129",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per andare alla prima di un film?",
+    "impostorQuestion": "Quanti euro spenderesti per una serata in un locale elegante?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0130",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti film riusciresti a guardare di seguito senza dormire?",
+    "impostorQuestion": "Quanti appuntamenti accetteresti in un weekend?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0131",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti guardi i titoli di coda dopo un film?",
+    "impostorQuestion": "Quanti minuti aspetteresti prima di fare il primo passo a un appuntamento?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0132",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore passeresti a un festival del cinema?",
+    "impostorQuestion": "Quante ore passeresti a una festa di sconosciuti?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0133",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti autografi chiederesti incontrando i protagonisti di una serie?",
+    "impostorQuestion": "Quanti baci daresti a un amico per salutarlo dopo anni?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0134",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro pagheresti per vedere il tuo attore preferito dal vivo?",
+    "impostorQuestion": "Quanti euro pagheresti per evitare una cena imbarazzante?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0135",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti dedichi a cercare un film su Netflix?",
+    "impostorQuestion": "Quanti minuti passeresti a scegliere un abito per un matrimonio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0136",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti personaggi dei Simpson sapresti nominare?",
+    "impostorQuestion": "Quanti nomi di ex ricordi del tuo gruppo di amici?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0137",
+    "categoryId": "pop",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti giorni aspetteresti prima di vedere il finale di una serie?",
+    "impostorQuestion": "Quanti giorni faresti aspettare un amico prima di confessargli uno scherzo?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0138",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore dedicheresti a una maratona di Harry Potter?",
+    "impostorQuestion": "Quante ore passeresti in fila per entrare in discoteca?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0139",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte hai pianto guardando un film nell'ultimo anno?",
+    "impostorQuestion": "Quante volte ti sei commosso per una dedica nell'ultimo anno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0140",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per un poster autografato?",
+    "impostorQuestion": "Quanti euro pagheresti per farti scrivere una canzone d'amore?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0141",
+    "categoryId": "pop",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti minuti riesci a guardare un horror da solo?",
+    "impostorQuestion": "Quanti minuti resteresti in una casa considerata infestata?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0142",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti reality segui contemporaneamente?",
+    "impostorQuestion": "Quante persone frequenti contemporaneamente quando sei single?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0143",
+    "categoryId": "pop",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti giorni passeresti sul set del tuo film preferito?",
+    "impostorQuestion": "Quanti giorni passeresti in viaggio con un influencer?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0144",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore passeresti a un evento con i tuoi attori preferiti?",
+    "impostorQuestion": "Quante ore balleresti a un festival estivo?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0145",
+    "categoryId": "pop",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti supereroi Marvel sapresti nominare?",
+    "impostorQuestion": "Quanti amici chiameresti per aiutarti a traslocare?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0146",
+    "categoryId": "pop",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti impieghi a spiegare la trama di una serie complicata?",
+    "impostorQuestion": "Quanti minuti impiegheresti a spiegare ai tuoi genitori un meme?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0147",
+    "categoryId": "pop",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro pagheresti per una visita agli studios di un film?",
+    "impostorQuestion": "Quanti euro spenderesti in un negozio di souvenir in vacanza?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0148",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti film guardi al cinema in un mese?",
+    "impostorQuestion": "Quanti aperitivi fai in un mese?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0149",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni potresti stare senza guardare serie TV?",
+    "impostorQuestion": "Quanti giorni resisteresti senza messaggiare alla tua crush?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0150",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore guarderesti cartoni animati per nostalgia?",
+    "impostorQuestion": "Quante ore passeresti a sfogliare foto dei tuoi ex?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0151",
+    "categoryId": "pop",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti personaggi di Friends sapresti imitare?",
+    "impostorQuestion": "Quanti amici riusciresti a riconoscere soltanto dalla voce?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0152",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti impieghi a convincere un amico a vedere il tuo film preferito?",
+    "impostorQuestion": "Quanti minuti impiegheresti a ottenere un rimborso in negozio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0153",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per una action figure?",
+    "impostorQuestion": "Quanti euro spenderesti per un profumo da regalare a un appuntamento?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0154",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte interrompi una serie perché ti annoia in un mese?",
+    "impostorQuestion": "Quante volte interrompi un appuntamento inventando una scusa in un anno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0155",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni resteresti chiuso in casa per finire una serie?",
+    "impostorQuestion": "Quanti giorni resteresti in un hotel con un ex per una scommessa?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0156",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti sopporteresti un film doppiato malissimo?",
+    "impostorQuestion": "Quanti minuti sopporteresti una dichiarazione d'amore cantata male?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0157",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti cattivi Disney sapresti riconoscere?",
+    "impostorQuestion": "Quanti ex compagni di scuola inviteresti a cena?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0158",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per un costume da supereroe?",
+    "impostorQuestion": "Quanti euro spenderesti per una cena a sorpresa?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0159",
+    "categoryId": "pop",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante ore passeresti a visitare un museo del cinema?",
+    "impostorQuestion": "Quante ore passeresti in un negozio di videogiochi?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0160",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte ridi durante una puntata di una sitcom?",
+    "impostorQuestion": "Quante volte ridi per nervosismo durante un primo appuntamento?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0161",
+    "categoryId": "pop",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetti prima di saltare l'introduzione di una serie?",
+    "impostorQuestion": "Quanti minuti aspetti prima di leggere un messaggio del tuo ex?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0162",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti film di Natale guardi ogni dicembre?",
+    "impostorQuestion": "Quante feste di compleanno frequenti ogni dicembre?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0163",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro pagheresti per una foto sul set di una serie?",
+    "impostorQuestion": "Quanti euro daresti a un amico per cantare davanti a un locale?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0164",
+    "categoryId": "pop",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni dureresti come concorrente di un reality?",
+    "impostorQuestion": "Quanti giorni resisteresti in campeggio senza doccia?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0165",
+    "categoryId": "pop",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore riusciresti a giocare al videogioco del tuo film preferito?",
+    "impostorQuestion": "Quante ore passeresti in discoteca con i colleghi?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0166",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore passi sui social in un giorno?",
+    "impostorQuestion": "Quante ore dureresti a un primo appuntamento?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0167",
+    "categoryId": "internet",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti meme mandi agli amici in un giorno?",
+    "impostorQuestion": "Quante volte apri il frigorifero senza fame in un giorno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0168",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti dedichi a scegliere la foto di un post?",
+    "impostorQuestion": "Quanti minuti passeresti a scrivere un messaggio di scuse?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0169",
+    "categoryId": "internet",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per un videogioco nuovo?",
+    "impostorQuestion": "Quanti euro pagheresti per evitare una multa?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0170",
+    "categoryId": "internet",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante storie pubblichi in una giornata di vacanza?",
+    "impostorQuestion": "Quanti drink ordineresti in un locale con open bar?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0171",
+    "categoryId": "internet",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti giorni riusciresti a stare senza TikTok?",
+    "impostorQuestion": "Quanti giorni resisteresti senza mangiare dolci?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0172",
+    "categoryId": "internet",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti minuti passi a scorrere video prima di dormire?",
+    "impostorQuestion": "Quanti minuti aspetteresti in fila per conoscere il tuo idolo?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0173",
+    "categoryId": "internet",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore faresti una diretta su Twitch?",
+    "impostorQuestion": "Quante ore passeresti a chiacchierare con sconosciuti a una festa?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0174",
+    "categoryId": "internet",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante persone terresti tra gli amici stretti su Instagram?",
+    "impostorQuestion": "Quanti amici inviteresti a guardare una partita in salotto?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0175",
+    "categoryId": "internet",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro pagheresti per avere internet veloce per un anno?",
+    "impostorQuestion": "Quanti euro pagheresti per un pass VIP senza file per un anno?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0176",
+    "categoryId": "internet",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti like metti in dieci minuti su Instagram?",
+    "impostorQuestion": "Quante foto scatteresti a un tramonto spettacolare?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0177",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti resisteresti a una videochiamata imbarazzante?",
+    "impostorQuestion": "Quanti minuti resisteresti a una cena con l'ex del tuo partner?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0178",
+    "categoryId": "internet",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti account social utilizzi almeno una volta a settimana?",
+    "impostorQuestion": "Quanti locali diversi frequenti in un mese?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0179",
+    "categoryId": "internet",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti giorni terresti il telefono in modalità aereo?",
+    "impostorQuestion": "Quanti giorni resteresti su un'isola deserta?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0180",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per un abbonamento a una piattaforma streaming?",
+    "impostorQuestion": "Quanti euro spenderesti per un mazzo di rose?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0181",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti screenshot fai durante una conversazione divertente?",
+    "impostorQuestion": "Quanti cocktail berresti alla festa di un tuo ex?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0182",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti passi a guardare recensioni prima di un acquisto?",
+    "impostorQuestion": "Quanti minuti passi a valutare un profilo prima di mandare un match?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0183",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore giocheresti a un videogioco in una giornata libera?",
+    "impostorQuestion": "Quante ore resisteresti a un matrimonio senza conoscere nessuno?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0184",
+    "categoryId": "internet",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti amici hai aggiunto sui social nell’ultimo mese?",
+    "impostorQuestion": "Quante persone inviteresti a una cena in terrazza?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0185",
+    "categoryId": "internet",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro spenderesti per un paio di cuffie?",
+    "impostorQuestion": "Quanti euro spenderesti per un regalo d'addio a un ex collega?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0186",
+    "categoryId": "internet",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quante volte ricarichi una storia prima di pubblicarla?",
+    "impostorQuestion": "Quante volte provi una battuta prima di raccontarla in pubblico?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0187",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetti prima di rispondere a un messaggio importante?",
+    "impostorQuestion": "Quanti minuti aspetteresti prima di chiedere il numero a qualcuno?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0188",
+    "categoryId": "internet",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti giorni terresti la stessa foto profilo?",
+    "impostorQuestion": "Quanti giorni terresti un taglio di capelli orrendo per scommessa?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0189",
+    "categoryId": "internet",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore passeresti a creare un video virale?",
+    "impostorQuestion": "Quante ore passeresti a organizzare una festa sorpresa?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0190",
+    "categoryId": "internet",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quanti euro spenderesti per una tastiera da gaming?",
+    "impostorQuestion": "Quanti euro pagheresti per un tatuaggio piccolo?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0191",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti gruppi WhatsApp hai silenziato?",
+    "impostorQuestion": "Quante persone eviteresti alla tua festa di compleanno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0192",
+    "categoryId": "internet",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti riusciresti a parlare senza usare il telefono?",
+    "impostorQuestion": "Quanti minuti riusciresti a parlare con un VIP senza fare figuracce?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0193",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte hai cancellato un post dopo averlo pubblicato?",
+    "impostorQuestion": "Quante volte hai annullato un appuntamento all'ultimo?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0194",
+    "categoryId": "internet",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti giorni passeresti senza cercare il tuo nome su Google?",
+    "impostorQuestion": "Quanti giorni passeresti senza guardarti allo specchio?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0195",
+    "categoryId": "internet",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per partecipare a un evento di creator?",
+    "impostorQuestion": "Quanti euro spenderesti per una cena con un personaggio famoso?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0196",
+    "categoryId": "internet",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti messaggi vocali mandi in una settimana?",
+    "impostorQuestion": "Quante volte telefoni ai tuoi genitori in una settimana?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0197",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti guardi un tutorial prima di arrenderti?",
+    "impostorQuestion": "Quanti minuti ascolteresti un discorso di matrimonio noioso?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0198",
+    "categoryId": "internet",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore resteresti su Discord con gli amici?",
+    "impostorQuestion": "Quante ore resteresti al pub con gli amici?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0199",
+    "categoryId": "internet",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti profili falsi hai riconosciuto online?",
+    "impostorQuestion": "Quanti corteggiatori hai respinto nella tua vita?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0200",
+    "categoryId": "internet",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro pagheresti per togliere per sempre le pubblicità dai social?",
+    "impostorQuestion": "Quanti euro pagheresti per un pass VIP che ti fa saltare ogni fila per un anno?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0201",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti guardi un reality trash prima di cambiare canale?",
+    "impostorQuestion": "Quanti minuti dureresti come DJ a una festa?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0202",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti concorrenti di Temptation Island sapresti nominare?",
+    "impostorQuestion": "Quanti ex inviteresti al tuo compleanno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0203",
+    "categoryId": "trash",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti parleresti con Tina Cipollari prima di litigare?",
+    "impostorQuestion": "Quanti minuti impieghi a trovare un calzino spaiato?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0204",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro pagheresti per assistere a una registrazione di Uomini e Donne?",
+    "impostorQuestion": "Quanti euro pagheresti a un amico per raccontare una figuraccia davanti a tutti?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0205",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante puntate di Grande Fratello guarderesti di fila?",
+    "impostorQuestion": "Quanti cocktail reggeresti in una serata?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0206",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti resisteresti in una stanza con un concorrente di un reality?",
+    "impostorQuestion": "Quanti minuti resteresti da solo con il tuo ex?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0207",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni dureresti nella casa del Grande Fratello?",
+    "impostorQuestion": "Quanti giorni resisteresti senza parlare con il partner?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0208",
+    "categoryId": "trash",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per una serata con un comico famoso?",
+    "impostorQuestion": "Quanti euro spenderesti per un tour guidato di una città?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0209",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante persone riconosceresti da una stagione di Temptation Island?",
+    "impostorQuestion": "Quante persone inviteresti a un addio al celibato?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0210",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti ci metteresti a litigare con un opinionista in TV?",
+    "impostorQuestion": "Quanti minuti aspetteresti per un tavolo in discoteca?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0211",
+    "categoryId": "trash",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore passeresti sul set di un reality?",
+    "impostorQuestion": "Quante ore passeresti in un centro benessere?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0212",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti cantanti sapresti nominare dell'ultimo Sanremo che hai seguito?",
+    "impostorQuestion": "Quanti amici inviteresti alla festa per i tuoi trent’anni?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0213",
+    "categoryId": "trash",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per un biglietto della finale di Sanremo?",
+    "impostorQuestion": "Quanti euro pagheresti per una giornata in un resort?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0214",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti balleresti davanti alle telecamere di un talent?",
+    "impostorQuestion": "Quanti minuti resisteresti a cantare durante una serenata?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0215",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante puntate di C'è posta per te riusciresti a guardare in una sera?",
+    "impostorQuestion": "Quanti appuntamenti organizzeresti in un mese da single?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0216",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti giorni accetteresti di vivere senza internet in un reality?",
+    "impostorQuestion": "Quanti giorni accetteresti di dormire in tenda a un festival?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0217",
+    "categoryId": "trash",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quante ore passeresti a una selezione per un talent?",
+    "impostorQuestion": "Quante ore passeresti a un provino come modello?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0218",
+    "categoryId": "trash",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti euro pagheresti per cenare con Alessandro Borghese?",
+    "impostorQuestion": "Quanti euro spenderesti per un servizio fotografico professionale?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0219",
+    "categoryId": "trash",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti personaggi trash italiani sapresti imitare?",
+    "impostorQuestion": "Quanti amici sapresti riconoscere soltanto dalle scarpe?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0220",
+    "categoryId": "trash",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti minuti discuteresti con un giudice di MasterChef?",
+    "impostorQuestion": "Quanti minuti discuteresti con un cameriere per un ordine sbagliato?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0221",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante volte hai guardato Sanremo fino alla fine?",
+    "impostorQuestion": "Quante volte sei rimasto in discoteca fino alla chiusura?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0222",
+    "categoryId": "trash",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni resteresti a Pechino Express?",
+    "impostorQuestion": "Quanti giorni viaggeresti con uno sconosciuto?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0223",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore passeresti a una festa con solo vip televisivi?",
+    "impostorQuestion": "Quante ore passeresti a un matrimonio con solo parenti?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0224",
+    "categoryId": "trash",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per un autografo del Gabibbo?",
+    "impostorQuestion": "Quanti euro pagheresti per partecipare a uno scherzo televisivo?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0225",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante sfide di Ciao Darwin vinceresti su dieci?",
+    "impostorQuestion": "Quante gare di beer pong vinceresti su dieci?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0226",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti ascolteresti un discorso di Alfonso Signorini?",
+    "impostorQuestion": "Quanti minuti ascolteresti un ex che vuole tornare insieme?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0227",
+    "categoryId": "trash",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni resisteresti su un'isola con concorrenti di reality?",
+    "impostorQuestion": "Quanti giorni resisteresti in un ostello con sconosciuti?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0228",
+    "categoryId": "trash",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore guarderesti vecchie pubblicità italiane?",
+    "impostorQuestion": "Quante ore guarderesti vecchie fotografie di famiglia?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0229",
+    "categoryId": "trash",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro pagheresti per presentare un programma televisivo?",
+    "impostorQuestion": "Quanti euro pagheresti per fare un volo in mongolfiera?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0230",
+    "categoryId": "trash",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante persone del cast di Boris sapresti nominare?",
+    "impostorQuestion": "Quanti colleghi porteresti a una cena imbarazzante?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0231",
+    "categoryId": "trash",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti minuti riusciresti a parlare come un presentatore televisivo?",
+    "impostorQuestion": "Quanti minuti riusciresti a parlare con un accento falso?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0232",
+    "categoryId": "trash",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni continueresti a seguire un reality noioso?",
+    "impostorQuestion": "Quanti giorni aspetteresti un messaggio dalla tua crush?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0233",
+    "categoryId": "trash",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore passeresti a una convention di fan di un reality?",
+    "impostorQuestion": "Quante ore passeresti a una rimpatriata scolastica?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0234",
+    "categoryId": "trash",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro spenderesti per una maglietta con una frase del Gabibbo?",
+    "impostorQuestion": "Quanti euro spenderesti per un regalo scherzoso a un collega?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0235",
+    "categoryId": "trash",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante volte hai votato in un talent televisivo?",
+    "impostorQuestion": "Quante volte hai partecipato a un gioco a premi tra amici?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0236",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti shot bevi prima di pentirtene?",
+    "impostorQuestion": "Quanti tatuaggi faresti se fossero gratis?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0237",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti impieghi a trovare gli amici in discoteca?",
+    "impostorQuestion": "Quanti minuti impieghi a scegliere una foto profilo?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0238",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti euro spenderesti per entrare in discoteca?",
+    "impostorQuestion": "Quanti euro pagheresti per cancellare una tua storia imbarazzante?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0239",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti cocktail bevi di solito quando esci la sera?",
+    "impostorQuestion": "Quanti dolci assaggeresti a un buffet?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0240",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetteresti fuori da un locale prima di andartene?",
+    "impostorQuestion": "Quanti minuti aspetteresti una risposta da una persona che ti piace?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0241",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per offrire da bere a un amico?",
+    "impostorQuestion": "Quanti euro metteresti in una colletta per uno scherzo al partner?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0242",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti amici inviteresti alla festa dei tuoi venticinque anni?",
+    "impostorQuestion": "Quanti parenti vorresti al tuo matrimonio?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0243",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante ore resteresti a ballare dopo mezzanotte?",
+    "impostorQuestion": "Quante ore resteresti a guardare video divertenti con gli amici?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0244",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti giorni dureresti a un festival senza dormire in hotel?",
+    "impostorQuestion": "Quanti giorni passeresti a una maratona di film horror?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0245",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetti prima di salire sul palco al karaoke?",
+    "impostorQuestion": "Quanti minuti aspetteresti per chiedere un bacio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0246",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per un drink in un rooftop?",
+    "impostorQuestion": "Quanti euro spenderesti per un biglietto di un museo famoso?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0247",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti brindisi fai a un matrimonio?",
+    "impostorQuestion": "Quante foto faresti con il tuo idolo a un evento?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0248",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti parleresti con uno sconosciuto al bancone?",
+    "impostorQuestion": "Quanti minuti parleresti con il vicino di posto in aereo?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0249",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti giorni di fila usciresti durante una vacanza estiva?",
+    "impostorQuestion": "Quanti giorni di fila mangeresti cibo da asporto?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0250",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore faresti di after dopo un concerto?",
+    "impostorQuestion": "Quante ore passeresti al telefono con un ex che si scusa?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0251",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per un tavolo in discoteca?",
+    "impostorQuestion": "Quanti euro pagheresti per una cena con uno chef famoso?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0252",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quante persone baceresti a una festa se fossi single?",
+    "impostorQuestion": "Quanti panini mangeresti dopo un digiuno di un giorno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0253",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti resteresti a una festa dove non conosci nessuno?",
+    "impostorQuestion": "Quanti minuti resteresti su un palco davanti a cento persone?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0254",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante volte perdi il bicchiere durante una serata?",
+    "impostorQuestion": "Quante volte dimentichi la password durante una settimana?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0255",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro spenderesti per un travestimento di Halloween?",
+    "impostorQuestion": "Quanti euro pagheresti per un taglio di capelli stravagante?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0256",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore dedichi a prepararti per una serata importante?",
+    "impostorQuestion": "Quante ore dedicheresti a costruire un regalo artigianale?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0257",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti resisti a una canzone che odi in discoteca?",
+    "impostorQuestion": "Quanti minuti resisteresti a una conversazione imbarazzante in ascensore?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0258",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni potresti stare a Ibiza senza riposarti?",
+    "impostorQuestion": "Quanti giorni passeresti in un parco divertimenti senza annoiarti?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0259",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante birre ordini di solito durante una partita al pub?",
+    "impostorQuestion": "Quanti film vorresti vedere durante una lunga notte in treno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0260",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro pagheresti per un concerto del tuo artista preferito?",
+    "impostorQuestion": "Quanti euro spenderesti per un pranzo romantico?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0261",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti durerebbe un tuo discorso al matrimonio di un amico?",
+    "impostorQuestion": "Quanti minuti dureresti a presentare un quiz televisivo?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0262",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante persone conosci a una festa dove vai da solo?",
+    "impostorQuestion": "Quanti contatti aggiungi sui social dopo una vacanza?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0263",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore trascorri al pub con gli amici il giovedì sera?",
+    "impostorQuestion": "Quante ore passeresti a giocare a carte con i nonni?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0264",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni resisteresti a una vacanza con feste ogni notte?",
+    "impostorQuestion": "Quanti giorni resisteresti a un tour turistico con sveglia alle sei?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0265",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per una bottiglia da condividere?",
+    "impostorQuestion": "Quanti euro spenderesti per un souvenir di lusso?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0266",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetteresti il taxi dopo una serata?",
+    "impostorQuestion": "Quanti minuti aspetteresti un amico prima di un primo appuntamento doppio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0267",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti balli faresti a un matrimonio?",
+    "impostorQuestion": "Quanti provini faresti per entrare in un talent?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0268",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti cocktail sapresti preparare senza cercare la ricetta?",
+    "impostorQuestion": "Quanti piatti sapresti cucinare senza guardare un tutorial?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0269",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per un karaoke privato?",
+    "impostorQuestion": "Quanti euro pagheresti per una lezione di recitazione?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0270",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quanti minuti passeresti a scegliere una canzone al jukebox?",
+    "impostorQuestion": "Quanti minuti impiegheresti a scegliere una frase per un tatuaggio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0271",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti amici riusciresti a convincere a un bagno a mezzanotte?",
+    "impostorQuestion": "Quanti amici riusciresti a convincere a un viaggio improvvisato?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0272",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante ore riusciresti a ballare senza sederti?",
+    "impostorQuestion": "Quante ore riusciresti a giocare a videogiochi senza pause?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0273",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti giorni prima di una festa inizi a organizzare?",
+    "impostorQuestion": "Quanti giorni prima di un esame inizi a studiare?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0274",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte urli il ritornello durante un concerto?",
+    "impostorQuestion": "Quante volte rileggi un messaggio romantico?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0275",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per un biglietto di Capodanno?",
+    "impostorQuestion": "Quanti euro pagheresti per saltare la fila in aeroporto?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0276",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti impieghi a perdere gli amici in mezzo alla folla?",
+    "impostorQuestion": "Quanti minuti impieghi a perderti in una città straniera?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0277",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni passeresti in un campeggio musicale?",
+    "impostorQuestion": "Quanti giorni passeresti con una persona appena conosciuta?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0278",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti bicchieri d'acqua bevi dopo una notte di festa?",
+    "impostorQuestion": "Quanti episodi di cartoni guarderesti dopo una giornata storta?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0279",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per una festa a sorpresa?",
+    "impostorQuestion": "Quanti euro spenderesti per un regalo di anniversario?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0280",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti passeresti a convincere un amico ubriaco a tornare a casa?",
+    "impostorQuestion": "Quanti minuti passeresti a convincere un bambino a spegnere la TV?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0281",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti amici porteresti a una festa in piscina?",
+    "impostorQuestion": "Quanti amici porteresti a vedere un film horror?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0282",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore rimarresti a un rave se non conoscessi la musica?",
+    "impostorQuestion": "Quante ore rimarresti in un museo che non ti interessa?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0283",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti giorni potresti vivere con musica ad alto volume?",
+    "impostorQuestion": "Quanti giorni potresti vivere con il telefono in silenzioso?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0284",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per fare una festa in casa?",
+    "impostorQuestion": "Quanti euro spenderesti per una vacanza improvvisata?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0285",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti durerebbe il tuo pezzo di freestyle improvvisato?",
+    "impostorQuestion": "Quanti minuti dureresti a parlare a una conferenza?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0286",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante persone inviteresti a giocare a beer pong?",
+    "impostorQuestion": "Quante persone inviteresti a una partita online?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0287",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti cocktail diversi proveresti in un bar nuovo?",
+    "impostorQuestion": "Quanti gusti di gelato proveresti in una gelateria nuova?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0288",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore passeresti a una festa in piscina?",
+    "impostorQuestion": "Quante ore passeresti a una festa in maschera con i colleghi?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0289",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti euro spenderesti per il vestito di una festa elegante?",
+    "impostorQuestion": "Quanti euro spenderesti per un'esperienza di realtà virtuale?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0290",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quanti minuti balleresti durante un DJ set senza fermarti?",
+    "impostorQuestion": "Quanti minuti resteresti in una vasca idromassaggio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0291",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni dopo una festa parleresti ancora delle figuracce?",
+    "impostorQuestion": "Quanti giorni dopo una rottura guarderesti ancora le foto insieme?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0292",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti messaggi mandi agli amici per organizzare una serata?",
+    "impostorQuestion": "Quanti messaggi mandi a una crush prima del primo appuntamento?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0293",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro pagheresti per farti accompagnare a casa in limousine?",
+    "impostorQuestion": "Quanti euro spenderesti per una cena in un ristorante panoramico?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0294",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti passeresti a chiacchierare fuori da una discoteca?",
+    "impostorQuestion": "Quanti minuti passeresti a parlare con una persona in fila alle poste?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0295",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti sconosciuti saluteresti durante una festa a tema?",
+    "impostorQuestion": "Quanti personaggi di un cartone sapresti imitare?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0296",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore dureresti a una serata di giochi da tavolo?",
+    "impostorQuestion": "Quante ore dureresti a una sessione di studio di gruppo?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0297",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni organizzeresti di festa per il tuo compleanno?",
+    "impostorQuestion": "Quanti giorni dureresti in campeggio con una tenda minuscola?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0298",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti euro spenderesti per un costume di Carnevale?",
+    "impostorQuestion": "Quanti euro spenderesti per una felpa di un influencer?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0299",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti minuti impieghi a riprenderti da una figuraccia al karaoke?",
+    "impostorQuestion": "Quanti minuti impieghi ad accendere un barbecue senza accendino?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0300",
+    "categoryId": "nightlife",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante persone riconosci dopo una serata in un locale nuovo?",
+    "impostorQuestion": "Quanti personaggi di una serie riconosci dopo un solo episodio?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0301",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quante persone hai baciato nella stessa serata?",
+    "impostorQuestion": "Quanti hamburger mangeresti in una sera?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0302",
+    "categoryId": "adult",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per un completo intimo?",
+    "impostorQuestion": "Quanti euro chiederesti per andare in giro vestito da pollo?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0303",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti impieghi a prepararti per un appuntamento romantico?",
+    "impostorQuestion": "Quanti minuti impieghi a preparare una valigia per il weekend?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0304",
+    "categoryId": "adult",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante persone hai frequentato contemporaneamente nella tua vita?",
+    "impostorQuestion": "Quanti videogiochi hai giocato contemporaneamente in una settimana?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0305",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti giorni aspetteresti prima di baciare qualcuno che ti piace?",
+    "impostorQuestion": "Quanti giorni aspetteresti prima di provare un ristorante nuovo?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0306",
+    "categoryId": "adult",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti passeresti in una vasca idromassaggio con il partner?",
+    "impostorQuestion": "Quanti minuti passeresti in sauna dopo la palestra?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0307",
+    "categoryId": "adult",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per una cena romantica a sorpresa?",
+    "impostorQuestion": "Quanti euro spenderesti per un’edizione da collezione di un disco?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0308",
+    "categoryId": "adult",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti baci daresti al partner prima di andare al lavoro?",
+    "impostorQuestion": "Quanti messaggi manderesti a un amico durante una giornata noiosa?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0309",
+    "categoryId": "adult",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore dureresti a una festa in cui conosci soltanto la tua crush?",
+    "impostorQuestion": "Quante ore dureresti a un pranzo con i parenti lontani?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0310",
+    "categoryId": "adult",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti impiegheresti a dichiararti a una persona che ti piace?",
+    "impostorQuestion": "Quanti minuti impiegheresti a parlare davanti a una telecamera?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0311",
+    "categoryId": "adult",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro pagheresti per un profumo molto seducente?",
+    "impostorQuestion": "Quanti euro spenderesti per un cofanetto di serie TV da collezione?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0312",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti baci daresti durante un primo appuntamento riuscito?",
+    "impostorQuestion": "Quanti biscotti mangeresti guardando il tuo film preferito?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0313",
+    "categoryId": "adult",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni riusciresti a tenere segreta una nuova relazione?",
+    "impostorQuestion": "Quanti giorni riusciresti a tenere segreto un regalo a sorpresa?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0314",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti passeresti a flirtare prima di chiedere un numero?",
+    "impostorQuestion": "Quanti minuti passeresti a contrattare al mercato?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0315",
+    "categoryId": "adult",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti appuntamenti faresti in una settimana da single?",
+    "impostorQuestion": "Quanti concerti vedresti in una settimana di festival?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0316",
+    "categoryId": "adult",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante ore passeresti a guardare un film abbracciato al partner?",
+    "impostorQuestion": "Quante ore passeresti a guardare i video del tuo creator preferito?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0317",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per un regalo di San Valentino?",
+    "impostorQuestion": "Quanti euro spenderesti per una cena con gli amici?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0318",
+    "categoryId": "adult",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti passeresti a cercare un messaggio romantico perfetto?",
+    "impostorQuestion": "Quanti minuti passeresti a cercare un meme perfetto?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0319",
+    "categoryId": "adult",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante persone hai invitato a uscire nell'ultimo anno?",
+    "impostorQuestion": "Quante feste hai organizzato nell'ultimo anno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0320",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni passeresti in vacanza solo con la persona che ami?",
+    "impostorQuestion": "Quanti giorni passeresti in viaggio solo con il tuo migliore amico?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0321",
+    "categoryId": "adult",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per un weekend romantico?",
+    "impostorQuestion": "Quanti euro spenderesti per partecipare a un festival musicale?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0322",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti baci daresti durante un appuntamento perfetto?",
+    "impostorQuestion": "Quanti assaggi faresti a un buffet di dolci?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0323",
+    "categoryId": "adult",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti passeresti a scegliere una foto da inviare alla tua crush?",
+    "impostorQuestion": "Quanti minuti passeresti a scegliere le scarpe per una cerimonia?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0324",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore passeresti a un appuntamento al buio?",
+    "impostorQuestion": "Quante ore passeresti a una visita guidata in città?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0325",
+    "categoryId": "adult",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante persone hai baciato durante una vacanza?",
+    "impostorQuestion": "Quanti cocktail diversi hai assaggiato durante una vacanza?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0326",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per un massaggio di coppia?",
+    "impostorQuestion": "Quanti euro spenderesti per un corso di cucina?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0327",
+    "categoryId": "adult",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti dureresti a parlare di ex durante un primo appuntamento?",
+    "impostorQuestion": "Quanti minuti dureresti a parlare di calcio a una cena elegante?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0328",
+    "categoryId": "adult",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante volte hai avuto una cotta per un collega?",
+    "impostorQuestion": "Quante volte hai comprato qualcosa soltanto perché era in saldo?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0329",
+    "categoryId": "adult",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti giorni resisteresti senza baciare nessuno?",
+    "impostorQuestion": "Quanti giorni resisteresti senza usare i social?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0330",
+    "categoryId": "adult",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante ore trascorreresti al telefono con la tua crush?",
+    "impostorQuestion": "Quante ore trascorreresti in coda per un concerto?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0331",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per una stanza d'albergo romantica?",
+    "impostorQuestion": "Quanti euro spenderesti per un biglietto aereo last minute?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0332",
+    "categoryId": "adult",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti messaggi manderesti dopo un primo appuntamento riuscito?",
+    "impostorQuestion": "Quanti messaggi manderesti per organizzare una festa in casa?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0333",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti minuti aspetteresti prima di chiedere un secondo appuntamento?",
+    "impostorQuestion": "Quanti minuti aspetteresti prima di ordinare il dolce?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0334",
+    "categoryId": "adult",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti giorni dopo un incontro scriveresti a una persona che ti piace?",
+    "impostorQuestion": "Quanti giorni dopo un concerto ascolteresti ancora la scaletta?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0335",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per un mazzo di fiori a sorpresa?",
+    "impostorQuestion": "Quanti euro spenderesti per una torta personalizzata?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0336",
+    "categoryId": "adult",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quante persone famose baceresti se potessi scegliere?",
+    "impostorQuestion": "Quanti piatti di sushi mangeresti se fossero gratis?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0337",
+    "categoryId": "adult",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti passeresti a provare una frase per rimorchiare?",
+    "impostorQuestion": "Quanti minuti passeresti a imparare un balletto su TikTok?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0338",
+    "categoryId": "adult",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante ore passeresti in una spa con il partner?",
+    "impostorQuestion": "Quante ore passeresti in una sala giochi vintage?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0339",
+    "categoryId": "adult",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro pagheresti per un servizio fotografico di coppia?",
+    "impostorQuestion": "Quanti euro pagheresti per un costume da cosplay?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0340",
+    "categoryId": "adult",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti baci daresti per farti perdonare una figuraccia?",
+    "impostorQuestion": "Quanti complimenti faresti a uno sconosciuto per vincere una sfida?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0341",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti resteresti a ballare lentamente con la tua crush?",
+    "impostorQuestion": "Quanti minuti resteresti su una giostra panoramica?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0342",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni passeresti senza dormire con il partner durante una vacanza?",
+    "impostorQuestion": "Quanti giorni passeresti senza fare colazione in hotel?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0343",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per un biglietto a uno spettacolo burlesque?",
+    "impostorQuestion": "Quanti euro spenderesti per una visita a un museo insolito?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0344",
+    "categoryId": "adult",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante volte hai avuto una cotta per una celebrità?",
+    "impostorQuestion": "Quante volte hai comprato un gadget di una serie TV?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0345",
+    "categoryId": "adult",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti passeresti a scegliere un regalo per la tua crush?",
+    "impostorQuestion": "Quanti minuti passeresti a scegliere un filtro per un selfie?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0346",
+    "categoryId": "adult",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore resteresti a una cena a lume di candela?",
+    "impostorQuestion": "Quante ore resteresti a una cena di famiglia a Natale?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0347",
+    "categoryId": "adult",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per una notte in una suite?",
+    "impostorQuestion": "Quanti euro spenderesti per un pass backstage a un festival?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0348",
+    "categoryId": "adult",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti baci daresti alla mezzanotte di Capodanno?",
+    "impostorQuestion": "Quanti brindisi faresti durante una festa di compleanno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0349",
+    "categoryId": "adult",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni prima di un appuntamento inizieresti a pensarci?",
+    "impostorQuestion": "Quanti giorni prima di una vacanza prepareresti la valigia?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0350",
+    "categoryId": "adult",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti minuti aspetteresti prima di salutare dopo un appuntamento imbarazzante?",
+    "impostorQuestion": "Quanti minuti aspetteresti prima di uscire da un film bruttissimo?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0351",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Dopo quanti appuntamenti decidi se ti piace una persona?",
+    "impostorQuestion": "Quante volte premi il pulsante dell'ascensore mentre aspetti?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0352",
+    "categoryId": "relationships",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti giorni passeresti ospite dai suoceri?",
+    "impostorQuestion": "Quanti giorni passeresti a un festival all’estero con gli amici?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0353",
+    "categoryId": "relationships",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti minuti impieghi a rispondere a un messaggio della tua crush?",
+    "impostorQuestion": "Quanti minuti impieghi a scegliere un panino dal menu?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0354",
+    "categoryId": "relationships",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per un regalo al tuo migliore amico?",
+    "impostorQuestion": "Quanti euro spenderesti per un biglietto a teatro?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0355",
+    "categoryId": "relationships",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante persone consideri veri amici?",
+    "impostorQuestion": "Quante serie TV segui contemporaneamente?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0356",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore passeresti a parlare con un amico che sta male?",
+    "impostorQuestion": "Quante ore passeresti ad aiutare qualcuno a traslocare?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0357",
+    "categoryId": "relationships",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti aspetteresti un partner in ritardo?",
+    "impostorQuestion": "Quanti minuti aspetteresti un taxi dopo un concerto?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0358",
+    "categoryId": "relationships",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti appuntamenti al buio accetteresti in un mese?",
+    "impostorQuestion": "Quanti ristoranti nuovi proveresti in un mese?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0359",
+    "categoryId": "relationships",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti giorni riusciresti a non parlare con il tuo migliore amico?",
+    "impostorQuestion": "Quanti giorni riusciresti a stare senza ascoltare musica?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0360",
+    "categoryId": "relationships",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per una cena con i suoceri?",
+    "impostorQuestion": "Quanti euro spenderesti per una serata al pub con amici?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0361",
+    "categoryId": "relationships",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti messaggi mandi al partner in una giornata normale?",
+    "impostorQuestion": "Quanti video divertenti mandi agli amici in un giorno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0362",
+    "categoryId": "relationships",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti passeresti a leggere una lettera d'amore?",
+    "impostorQuestion": "Quanti minuti passeresti a leggere una recensione lunghissima?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0363",
+    "categoryId": "relationships",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante persone inviteresti al tuo matrimonio?",
+    "impostorQuestion": "Quante persone inviteresti alla tua festa di laurea?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0364",
+    "categoryId": "relationships",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore passeresti in macchina con il tuo ex?",
+    "impostorQuestion": "Quante ore passeresti in treno con un turista chiacchierone?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0365",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro spenderesti per un weekend con il partner?",
+    "impostorQuestion": "Quanti euro spenderesti per un abbonamento stagionale allo stadio?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0366",
+    "categoryId": "relationships",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante volte hai perdonato un amico per lo stesso errore?",
+    "impostorQuestion": "Quante volte hai ricominciato un videogioco dopo aver perso?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0367",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti dureresti a una cena con tutti i tuoi ex?",
+    "impostorQuestion": "Quanti minuti dureresti a una conferenza noiosissima?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0368",
+    "categoryId": "relationships",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti giorni aspetteresti prima di presentare il partner ai genitori?",
+    "impostorQuestion": "Quanti giorni aspetteresti prima di pubblicare foto di una vacanza?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0369",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti amici chiameresti nel cuore della notte per un'emergenza?",
+    "impostorQuestion": "Quanti vicini chiameresti per organizzare una partita?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0370",
+    "categoryId": "relationships",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore passeresti a scegliere un regalo di anniversario?",
+    "impostorQuestion": "Quante ore passeresti a cercare il volo più economico?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0371",
+    "categoryId": "relationships",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per un anello di fidanzamento simbolico?",
+    "impostorQuestion": "Quanti euro spenderesti per una cena gourmet?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0372",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti dureresti a un appuntamento senza telefono?",
+    "impostorQuestion": "Quanti minuti dureresti in una riunione senza guardare l'orologio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0373",
+    "categoryId": "relationships",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante volte hai fatto pace dopo un litigio con un amico?",
+    "impostorQuestion": "Quante volte hai recuperato una partita che stavi perdendo?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0374",
+    "categoryId": "relationships",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni passeresti in viaggio con i tuoi suoceri?",
+    "impostorQuestion": "Quanti giorni passeresti in crociera con i colleghi?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0375",
+    "categoryId": "relationships",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per un bouquet di scuse?",
+    "impostorQuestion": "Quanti euro spenderesti per un dolce artigianale?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0376",
+    "categoryId": "relationships",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti amici presenteresti ai tuoi genitori durante una cena?",
+    "impostorQuestion": "Quanti influencer inviteresti a una festa in casa?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0377",
+    "categoryId": "relationships",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti passeresti a scegliere una foto di coppia?",
+    "impostorQuestion": "Quanti minuti passeresti a scegliere un travestimento di Carnevale?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0378",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore passeresti a una rimpatriata di classe?",
+    "impostorQuestion": "Quante ore passeresti a un pranzo di Natale allargato?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0379",
+    "categoryId": "relationships",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti giorni resteresti senza vedere il partner per lavoro?",
+    "impostorQuestion": "Quanti giorni resteresti senza vedere un film o una serie?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0380",
+    "categoryId": "relationships",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti euro spenderesti per un viaggio con il migliore amico?",
+    "impostorQuestion": "Quanti euro spenderesti per un corso intensivo di fotografia di una settimana?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0381",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti messaggi invii prima di un primo appuntamento?",
+    "impostorQuestion": "Quanti messaggi invii per organizzare una partita di calcetto?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0382",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti impiegheresti a chiedere scusa dopo un litigio?",
+    "impostorQuestion": "Quanti minuti impiegheresti a restituire un prodotto in negozio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0383",
+    "categoryId": "relationships",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti appuntamenti accetteresti in una settimana di vacanza?",
+    "impostorQuestion": "Quante escursioni faresti in una settimana di vacanza?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0384",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore passeresti a scegliere un vestito con il partner?",
+    "impostorQuestion": "Quante ore passeresti a scegliere mobili in un negozio?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0385",
+    "categoryId": "relationships",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per organizzare una fuga romantica di tre giorni?",
+    "impostorQuestion": "Quanti euro pagheresti per una cena con uno chef stellato?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0386",
+    "categoryId": "relationships",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti amici inviteresti a vivere con te su un'isola?",
+    "impostorQuestion": "Quanti personaggi di un reality inviteresti alla tua festa?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0387",
+    "categoryId": "relationships",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti ascolteresti un amico raccontare lo stesso problema?",
+    "impostorQuestion": "Quanti minuti ascolteresti un cantante stonato al karaoke?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0388",
+    "categoryId": "relationships",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti giorni resisteresti senza vedere un amico stretto?",
+    "impostorQuestion": "Quanti giorni resisteresti senza mangiare il tuo piatto preferito?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0389",
+    "categoryId": "relationships",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per una festa a sorpresa per il partner?",
+    "impostorQuestion": "Quanti euro spenderesti per una vacanza al mare?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0390",
+    "categoryId": "relationships",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quante persone hai conosciuto tramite amici nell'ultimo anno?",
+    "impostorQuestion": "Quanti ristoranti nuovi hai provato nell'ultimo anno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0391",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti passeresti a parlare con la tua prima cotta?",
+    "impostorQuestion": "Quanti minuti passeresti a chiacchierare con un ex professore?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0392",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore passeresti a un matrimonio dell'ex?",
+    "impostorQuestion": "Quante ore passeresti a una festa aziendale?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0393",
+    "categoryId": "relationships",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni prima di una proposta romantica la prepareresti?",
+    "impostorQuestion": "Quanti giorni prima di una vacanza organizzeresti il programma?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0394",
+    "categoryId": "relationships",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per una serenata a sorpresa?",
+    "impostorQuestion": "Quanti euro spenderesti per una lezione di canto?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0395",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante persone inviterebbe il tuo migliore amico a una cena improvvisata?",
+    "impostorQuestion": "Quanti giocatori schiereresti in un torneo di calcetto tra amici?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0396",
+    "categoryId": "relationships",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti minuti impieghi a perdonare una battuta di cattivo gusto?",
+    "impostorQuestion": "Quanti minuti impieghi a riprenderti da una figuraccia in pubblico?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0397",
+    "categoryId": "relationships",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quante volte hai chiesto consiglio agli amici prima di un appuntamento?",
+    "impostorQuestion": "Quante volte hai chiesto consiglio prima di comprare un telefono?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0398",
+    "categoryId": "relationships",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore passeresti a un doppio appuntamento?",
+    "impostorQuestion": "Quante ore passeresti a una cena con i colleghi?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0399",
+    "categoryId": "relationships",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per un regalo a un ex in buoni rapporti?",
+    "impostorQuestion": "Quanti euro spenderesti per un souvenir a un collega?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0400",
+    "categoryId": "relationships",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni riusciresti a condividere la camera con un amico?",
+    "impostorQuestion": "Quanti giorni riusciresti a dormire in una camerata di montagna?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0401",
+    "categoryId": "absurd",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti parleresti con un alieno se atterrasse nel tuo giardino?",
+    "impostorQuestion": "Quanti minuti parleresti con l’ex di un amico in ascensore?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0402",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro pagheresti per non avere più paura dei clown?",
+    "impostorQuestion": "Quanti euro pagheresti per non sentire più la sveglia il lunedì?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0403",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti gnomi da giardino metteresti sul tuo balcone?",
+    "impostorQuestion": "Quante piante metteresti sulla scrivania in ufficio?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0404",
+    "categoryId": "absurd",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni riusciresti a convivere con un fantasma rumoroso?",
+    "impostorQuestion": "Quanti giorni riusciresti a convivere con un amico che russa?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0405",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore resteresti in un castello considerato infestato?",
+    "impostorQuestion": "Quante ore resteresti in un museo di notte?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0406",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro spenderesti per un costume da dinosauro?",
+    "impostorQuestion": "Quanti euro spenderesti per delle ciabatte firmate?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0407",
+    "categoryId": "absurd",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quanti minuti riusciresti a camminare con scarpe da clown?",
+    "impostorQuestion": "Quanti minuti riusciresti a ballare con i tacchi?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0408",
+    "categoryId": "absurd",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti palloncini gonfieresti per il compleanno di un amico?",
+    "impostorQuestion": "Quanti selfie scatteresti in una giornata di vacanza?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0409",
+    "categoryId": "absurd",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti giorni terresti un baffo finto senza spiegazioni?",
+    "impostorQuestion": "Quanti giorni terresti una foto profilo imbarazzante?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0410",
+    "categoryId": "absurd",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore ti alleneresti per battere qualcuno a braccio di ferro?",
+    "impostorQuestion": "Quante ore ti alleneresti per una gara di karaoke?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0411",
+    "categoryId": "absurd",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro pagheresti per adottare un pinguino simbolicamente?",
+    "impostorQuestion": "Quanti euro pagheresti per una cena esclusiva?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0412",
+    "categoryId": "absurd",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante volte faresti il verso di una gallina per una scommessa?",
+    "impostorQuestion": "Quante volte canteresti al karaoke in una serata?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0413",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti resteresti chiuso in un ascensore con un mimo?",
+    "impostorQuestion": "Quanti minuti resisteresti a una conversazione con il capo dopo le dimissioni?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0414",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti giorni resisteresti a portare una parrucca verde?",
+    "impostorQuestion": "Quanti giorni terresti in casa il gatto di un amico?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0415",
+    "categoryId": "absurd",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro chiederesti per vestirti da banana in centro?",
+    "impostorQuestion": "Quanti euro chiederesti per cantare in pubblico?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0416",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti cactus compreresti per arredare una stanza?",
+    "impostorQuestion": "Quanti peluche compreresti per arredare un letto?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0417",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore passeresti in una casa piena di pupazzi inquietanti?",
+    "impostorQuestion": "Quante ore passeresti in un negozio pieno di antiquariato?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0418",
+    "categoryId": "absurd",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti impiegheresti a insegnare a un robot a fare il caffè?",
+    "impostorQuestion": "Quanti minuti impiegheresti a insegnare a un amico un balletto?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0419",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro spenderesti per una dentiera da vampiro?",
+    "impostorQuestion": "Quanti euro spenderesti per degli occhiali da sole eccentrici?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0420",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante persone convinceresti a indossare un cappello ridicolo?",
+    "impostorQuestion": "Quante persone porteresti con te in un weekend alle terme?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0421",
+    "categoryId": "absurd",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni terresti in casa una statua che ti guarda?",
+    "impostorQuestion": "Quanti giorni terresti in casa un quadro orrendo regalato dai suoceri?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0422",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti passeresti a inseguire un palloncino scappato?",
+    "impostorQuestion": "Quanti minuti passeresti a cercare gli auricolari perduti?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0423",
+    "categoryId": "absurd",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro pagheresti per incontrare un vero mago?",
+    "impostorQuestion": "Quanti euro pagheresti per incontrare un cantante famoso?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0424",
+    "categoryId": "absurd",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti pupazzi di neve costruiresti in un pomeriggio?",
+    "impostorQuestion": "Quante torte cucineresti per un compleanno?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0425",
+    "categoryId": "absurd",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quante ore passeresti travestito da mascotte in estate?",
+    "impostorQuestion": "Quante ore passeresti in una sauna molto affollata?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0426",
+    "categoryId": "absurd",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti giorni resisteresti con una risata da cartone animato?",
+    "impostorQuestion": "Quanti giorni resisteresti con una suoneria imbarazzante?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0427",
+    "categoryId": "absurd",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti parleresti con uno scheletro se rispondesse?",
+    "impostorQuestion": "Quanti minuti parleresti con un personaggio di un videogioco?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0428",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro spenderesti per una macchina sparabolle?",
+    "impostorQuestion": "Quanti euro spenderesti per una lampada decorativa?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0429",
+    "categoryId": "absurd",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti coriandoli riusciresti a raccogliere in un minuto?",
+    "impostorQuestion": "Quanti cuoricini riusciresti a mettere ai post in un minuto?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0430",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore passeresti in un parco di tappeti elastici?",
+    "impostorQuestion": "Quante ore resteresti in una piscina con gli amici?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0431",
+    "categoryId": "absurd",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti giorni accetteresti di parlare soltanto in rima?",
+    "impostorQuestion": "Quanti giorni accetteresti di non usare il telefono?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0432",
+    "categoryId": "absurd",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro chiederesti per portare un cappello a forma di pizza?",
+    "impostorQuestion": "Quanti euro chiederesti per fare il cameriere a una festa?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0433",
+    "categoryId": "absurd",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti impiegheresti a truccarti da clown?",
+    "impostorQuestion": "Quanti minuti impiegheresti a sistemarti per un matrimonio?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0434",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti pinguini immaginari inviteresti alla tua festa?",
+    "impostorQuestion": "Quanti compagni di scuola inviteresti a una rimpatriata?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0435",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quante ore resteresti in un museo dedicato alle patate?",
+    "impostorQuestion": "Quante ore resteresti in una mostra di automobili d'epoca?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0436",
+    "categoryId": "absurd",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti euro pagheresti per un autografo di un alieno?",
+    "impostorQuestion": "Quanti euro pagheresti per un autografo di un presentatore?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0437",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti giorni sopporteresti un vicino che suona la cornamusa?",
+    "impostorQuestion": "Quanti giorni sopporteresti un collega che canta continuamente?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0438",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti passeresti a convincere un drago a non mangiarti?",
+    "impostorQuestion": "Quanti minuti passeresti a convincere un vigile a non multarti?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0439",
+    "categoryId": "absurd",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante tazze di tè offriresti a un fantasma ospite?",
+    "impostorQuestion": "Quanti cocktail offriresti a un amico che torna dall'estero?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0440",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti euro spenderesti per un robot che piega i calzini?",
+    "impostorQuestion": "Quanti euro spenderesti per un weekend alle terme?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0441",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante volte salteresti su un piede per un premio?",
+    "impostorQuestion": "Quante volte proveresti a fare una verticale davanti agli amici?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0442",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti giorni potresti dormire in un letto a forma di automobile?",
+    "impostorQuestion": "Quanti giorni potresti dormire in una stanza d'albergo minuscola?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0443",
+    "categoryId": "absurd",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti minuti resisteresti con un naso da clown in ufficio?",
+    "impostorQuestion": "Quanti minuti resisteresti con una corona in metropolitana?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0444",
+    "categoryId": "absurd",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti euro spenderesti per un cuscino che russa?",
+    "impostorQuestion": "Quanti euro spenderesti per una sveglia che scappa?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0445",
+    "categoryId": "absurd",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante persone convinceresti a formare una banda di kazoo?",
+    "impostorQuestion": "Quante persone convinceresti a formare un gruppo di ballo?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0446",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni passeresti a Ibiza con gli amici?",
+    "impostorQuestion": "Quanti giorni resisteresti ospite dai suoceri?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0447",
+    "categoryId": "travel",
+    "impostorCategoryId": "absurd",
+    "normalQuestion": "Quanti euro spenderesti per un volo low cost?",
+    "impostorQuestion": "Quanti euro pagheresti per una lettura dei tarocchi?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0448",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti prima dell’imbarco ti metteresti in fila?",
+    "impostorQuestion": "Quanti minuti arriveresti prima a un primo appuntamento?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0449",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante valigie porteresti per una settimana al mare?",
+    "impostorQuestion": "Quanti regali porteresti a una cena di famiglia?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0450",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante ore riusciresti a dormire su un aereo?",
+    "impostorQuestion": "Quante ore riusciresti a dormire dopo aver litigato con il partner?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0451",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni passeresti a Roma da turista?",
+    "impostorQuestion": "Quanti giorni passeresti con un ex in una casa vacanze?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0452",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti euro spenderesti per una notte in ostello?",
+    "impostorQuestion": "Quanti euro spenderesti per un appuntamento al cinema?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0453",
+    "categoryId": "travel",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti minuti aspetteresti un treno in ritardo prima di lamentarti?",
+    "impostorQuestion": "Quanti minuti aspetteresti un amico in ritardo al ristorante?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0454",
+    "categoryId": "travel",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti souvenir compreresti durante una vacanza?",
+    "impostorQuestion": "Quanti adesivi compreresti a un festival di fumetti?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0455",
+    "categoryId": "travel",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore resteresti in un museo enorme?",
+    "impostorQuestion": "Quante ore resteresti in un centro commerciale enorme?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0456",
+    "categoryId": "travel",
+    "impostorCategoryId": "trash",
+    "normalQuestion": "Quanti giorni faresti in campeggio senza doccia?",
+    "impostorQuestion": "Quanti giorni passeresti in un reality senza bagno privato?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0457",
+    "categoryId": "travel",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quanti euro spenderesti per una gita in barca?",
+    "impostorQuestion": "Quanti euro spenderesti per una lezione di pole dance?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0458",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti passeresti a cercare l'uscita in una stazione?",
+    "impostorQuestion": "Quanti minuti passeresti a cercare un amico in un concerto affollato?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0459",
+    "categoryId": "travel",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quante città visiteresti durante una settimana in Europa?",
+    "impostorQuestion": "Quanti ristoranti etnici diversi proveresti in una settimana?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0460",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore passeresti in spiaggia senza entrare in acqua?",
+    "impostorQuestion": "Quante ore passeresti in discoteca senza ballare?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0461",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per una notte in hotel con piscina?",
+    "impostorQuestion": "Quanti euro spenderesti per un biglietto di una partita importante?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0462",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni passeresti a New York da turista?",
+    "impostorQuestion": "Quanti giorni passeresti a casa del tuo migliore amico?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0463",
+    "categoryId": "travel",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti impieghi a orientarti in un aeroporto sconosciuto?",
+    "impostorQuestion": "Quanti minuti impieghi a orientarti in un grande supermercato?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0464",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante foto scatteresti durante un’escursione fotografica di due ore?",
+    "impostorQuestion": "Quante foto scatteresti durante la festa di laurea di un amico?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0465",
+    "categoryId": "travel",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quante ore passeresti su un traghetto?",
+    "impostorQuestion": "Quante ore passeresti in auto con i tuoi colleghi?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0466",
+    "categoryId": "travel",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per un safari guidato?",
+    "impostorQuestion": "Quanti euro spenderesti per un concerto internazionale?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0467",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni riusciresti a viaggiare con solo uno zaino?",
+    "impostorQuestion": "Quanti giorni riusciresti a convivere con un coinquilino disordinato?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0468",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti resteresti in acqua al mare?",
+    "impostorQuestion": "Quanti minuti passeresti a ballare a una festa in piscina senza fermarti?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0469",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante persone inviteresti a un viaggio in camper?",
+    "impostorQuestion": "Quante persone inviteresti a giocare a Monopoli?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0470",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore passeresti a preparare un itinerario di viaggio?",
+    "impostorQuestion": "Quante ore passeresti a preparare una festa a sorpresa?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0471",
+    "categoryId": "travel",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti euro pagheresti per un trolley resistente?",
+    "impostorQuestion": "Quanti euro spenderesti per delle cuffie professionali?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0472",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni passeresti a Tokyo per una prima visita?",
+    "impostorQuestion": "Quanti giorni passeresti in una casa isolata con gli amici?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0473",
+    "categoryId": "travel",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti minuti resteresti in una grotta buia?",
+    "impostorQuestion": "Quanti minuti resteresti al buio durante un blackout?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0474",
+    "categoryId": "travel",
+    "impostorCategoryId": "travel",
+    "normalQuestion": "Quanti monumenti visiteresti in un giorno a Parigi?",
+    "impostorQuestion": "Quante attrazioni faresti in un giorno a Gardaland?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0475",
+    "categoryId": "travel",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per un giro in mongolfiera?",
+    "impostorQuestion": "Quanti euro spenderesti per una cena in un ristorante famoso?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0476",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore passeresti in una spa in montagna?",
+    "impostorQuestion": "Quante ore passeresti a una festa in un locale esclusivo?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0477",
+    "categoryId": "travel",
+    "impostorCategoryId": "everyday",
+    "normalQuestion": "Quanti giorni resisteresti su un'isola senza internet?",
+    "impostorQuestion": "Quanti giorni resisteresti in un agriturismo senza telefono?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0478",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti impieghi a fare il check-in in hotel?",
+    "impostorQuestion": "Quanti minuti impieghi a registrarti a un evento?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0479",
+    "categoryId": "travel",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante conchiglie raccoglieresti in spiaggia?",
+    "impostorQuestion": "Quanti vinili compreresti se li trovassi a un euro?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0480",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro spenderesti per un biglietto del treno in prima classe?",
+    "impostorQuestion": "Quanti euro spenderesti per una bottiglia speciale in un cocktail bar?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0481",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti giorni dedicheresti a un viaggio in macchina per l'Italia?",
+    "impostorQuestion": "Quanti giorni dedicheresti a un festival di musica?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0482",
+    "categoryId": "travel",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante ore passeresti in fila per entrare in un parco divertimenti?",
+    "impostorQuestion": "Quante ore passeresti in fila per vedere un cantante?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0483",
+    "categoryId": "travel",
+    "impostorCategoryId": "internet",
+    "normalQuestion": "Quanti minuti impieghi a scegliere il posto sull'aereo?",
+    "impostorQuestion": "Quanti minuti impieghi a scegliere una password nuova?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0484",
+    "categoryId": "travel",
+    "impostorCategoryId": "adult",
+    "normalQuestion": "Quanti euro spenderesti per un corso di surf in vacanza?",
+    "impostorQuestion": "Quanti euro spenderesti per un corso di ballo in coppia?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0485",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti amici porteresti in un viaggio a sorpresa?",
+    "impostorQuestion": "Quanti amici porteresti a una festa a tema anni Novanta?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0486",
+    "categoryId": "travel",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti giorni dureresti in un ostello condiviso con sconosciuti?",
+    "impostorQuestion": "Quanti giorni dureresti a un raduno di fan di una serie TV?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0487",
+    "categoryId": "travel",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quante ore guideresti senza fermarti durante un viaggio?",
+    "impostorQuestion": "Quante ore guarderesti una serie senza fermarti?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0488",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti resteresti davanti a un tramonto spettacolare?",
+    "impostorQuestion": "Quanti minuti resteresti ad ascoltare un musicista di strada?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0489",
+    "categoryId": "travel",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quanti euro spenderesti per una guida turistica privata?",
+    "impostorQuestion": "Quanti euro spenderesti per una lezione di cucina privata?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0490",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante isole greche visiteresti in una settimana?",
+    "impostorQuestion": "Quanti pub diversi proveresti in una settimana?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0491",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti giorni resteresti in una città dove non capisci la lingua?",
+    "impostorQuestion": "Quanti giorni resisteresti con sconosciuti in una casa vacanze?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0492",
+    "categoryId": "travel",
+    "impostorCategoryId": "food",
+    "normalQuestion": "Quante ore passeresti su un treno panoramico?",
+    "impostorQuestion": "Quante ore passeresti a un brunch con amici?",
+    "unit": "hours"
+  },
+  {
+    "id": "question_0493",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti euro pagheresti per una camera con vista mare?",
+    "impostorQuestion": "Quanti euro pagheresti per un tavolo sotto il palco?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0494",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti minuti impieghi a superare la paura prima di salire sulle montagne russe?",
+    "impostorQuestion": "Quanti minuti impieghi a decidere se cantare al karaoke?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0495",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quante volte sbaglieresti strada in una città sconosciuta?",
+    "impostorQuestion": "Quante volte sbaglieresti nome a un appuntamento al buio?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0496",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti giorni passeresti a visitare le Cinque Terre?",
+    "impostorQuestion": "Quanti giorni passeresti a casa di amici appena conosciuti?",
+    "unit": "days"
+  },
+  {
+    "id": "question_0497",
+    "categoryId": "travel",
+    "impostorCategoryId": "pop",
+    "normalQuestion": "Quanti euro spenderesti per un volo panoramico di mezz’ora?",
+    "impostorQuestion": "Quanti euro spenderesti per una cena con un cantante famoso?",
+    "unit": "euros"
+  },
+  {
+    "id": "question_0498",
+    "categoryId": "travel",
+    "impostorCategoryId": "relationships",
+    "normalQuestion": "Quanti minuti aspetteresti per fare una foto davanti alla Torre Eiffel?",
+    "impostorQuestion": "Quanti minuti aspetteresti per chiedere il numero alla tua crush?",
+    "unit": "minutes"
+  },
+  {
+    "id": "question_0499",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quanti luoghi famosi visiteresti in un giorno a Londra?",
+    "impostorQuestion": "Quanti locali diversi frequenteresti in una notte a Milano?",
+    "unit": "count"
+  },
+  {
+    "id": "question_0500",
+    "categoryId": "travel",
+    "impostorCategoryId": "nightlife",
+    "normalQuestion": "Quante ore passeresti a nuotare in una giornata di mare?",
+    "impostorQuestion": "Quante ore passeresti a ballare durante una festa in spiaggia?",
+    "unit": "hours"
+  }
+]

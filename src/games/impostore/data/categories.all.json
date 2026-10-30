@@ -1,0 +1,68 @@
+[
+  {
+    "id": "everyday",
+    "name": "Classici e quotidianità",
+    "targetWords": 225,
+    "targetQuestionPairs": 75
+  },
+  {
+    "id": "food",
+    "name": "Cibo e bevande",
+    "targetWords": 180,
+    "targetQuestionPairs": 50
+  },
+  {
+    "id": "pop",
+    "name": "Cinema, serie e TV",
+    "targetWords": 180,
+    "targetQuestionPairs": 40
+  },
+  {
+    "id": "internet",
+    "name": "Meme e Internet",
+    "targetWords": 150,
+    "targetQuestionPairs": 35
+  },
+  {
+    "id": "trash",
+    "name": "Trash italiano",
+    "targetWords": 100,
+    "targetQuestionPairs": 35
+  },
+  {
+    "id": "nightlife",
+    "name": "Serate e feste",
+    "targetWords": 130,
+    "targetQuestionPairs": 65
+  },
+  {
+    "id": "adult",
+    "name": "Hot e doppi sensi",
+    "targetWords": 100,
+    "targetQuestionPairs": 50
+  },
+  {
+    "id": "relationships",
+    "name": "Amore e relazioni",
+    "targetWords": 100,
+    "targetQuestionPairs": 50
+  },
+  {
+    "id": "absurd",
+    "name": "Assurdità",
+    "targetWords": 155,
+    "targetQuestionPairs": 45
+  },
+  {
+    "id": "travel",
+    "name": "Luoghi e viaggi",
+    "targetWords": 180,
+    "targetQuestionPairs": 55
+  },
+  {
+    "id": "sbandati",
+    "name": "Gli sbandati",
+    "targetWords": 750,
+    "targetQuestionPairs": 0
+  }
+]

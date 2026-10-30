@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "cpp-0001",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si presenti in ritardo e chieda perché sono già tutti lì?"
+  },
+  {
+    "id": "cpp-0002",
+    "category": "assurde",
+    "text": "Chi è più probabile che inizi una dieta mangiando un kebab senza cipolla e dica che è salutare?"
+  },
+  {
+    "id": "cpp-0003",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che dica «Stasera non bevo» e passi mezz'ora a spiegare perché?"
+  },
+  {
+    "id": "cpp-0004",
+    "category": "figuracce",
+    "text": "Chi è più probabile che urli «Gol!» guardando il replay di una partita già finita?"
+  },
+  {
+    "id": "cpp-0005",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che si faccia bloccare da una ragazza e dica «Sta facendo la difficile»?"
+  },
+  {
+    "id": "cpp-0006",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che scriva un poema d'amore e poi si vergogni a premere invio?"
+  },
+  {
+    "id": "cpp-0007",
+    "category": "figuracce",
+    "text": "Chi è più probabile che saluti qualcuno abbracciandolo mentre quello gli sta solo porgendo la mano?"
+  },
+  {
+    "id": "cpp-0008",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che apra una birra, la dimentichi e ne apra un'altra?"
+  },
+  {
+    "id": "cpp-0009",
+    "category": "assurde",
+    "text": "Chi è più probabile che si presenti a una grigliata con una sola fetta di formaggio come contributo?"
+  },
+  {
+    "id": "cpp-0010",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che racconti un segreto cominciando con «Non dirlo a nessuno»?"
+  },
+  {
+    "id": "cpp-0011",
+    "category": "figuracce",
+    "text": "Chi è più probabile che si vanti di saper parcheggiare e abbia bisogno di tre persone che gli facciano i segnali?"
+  },
+  {
+    "id": "cpp-0012",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che racconti di aver fatto colpo su una ragazza che nemmeno si ricorda di lui?"
+  },
+  {
+    "id": "cpp-0013",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che dica di essere bravissimo a cucinare e faccia bruciare i toast?"
+  },
+  {
+    "id": "cpp-0014",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che si perda nel tragitto dal bagno al tavolo del ristorante?"
+  },
+  {
+    "id": "cpp-0015",
+    "category": "assurde",
+    "text": "Chi è più probabile che venga cacciato da un torneo perché contesta il lancio della monetina?"
+  },
+  {
+    "id": "cpp-0016",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che chieda di spegnere le luci e dopo un minuto cerchi qualcosa che non trova?"
+  },
+  {
+    "id": "cpp-0017",
+    "category": "assurde",
+    "text": "Chi è più probabile che si faccia assumere come bagnino senza saper nuotare e poi cambi idea?"
+  },
+  {
+    "id": "cpp-0018",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si faccia prestare 20 euro e poi offra da bere con quei soldi?"
+  },
+  {
+    "id": "cpp-0019",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica di non essere geloso e poi chieda chi cazzo è quello?"
+  },
+  {
+    "id": "cpp-0020",
+    "category": "figuracce",
+    "text": "Chi è più probabile che cerchi di fare una battuta davanti a una ragazza e offenda accidentalmente suo padre?"
+  },
+  {
+    "id": "cpp-0021",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica «Non sento niente» dopo due cocktail e poi perda le chiavi?"
+  },
+  {
+    "id": "cpp-0022",
+    "category": "figuracce",
+    "text": "Chi è più probabile che tenti di fare una foto artistica e si metta il dito sull'obiettivo?"
+  },
+  {
+    "id": "cpp-0023",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che dopo una giornata di cazzate dica «Comunque siamo persone mature»?"
+  },
+  {
+    "id": "cpp-0024",
+    "category": "assurde",
+    "text": "Chi è più probabile che tenti di negoziare uno sconto col parchimetro?"
+  },
+  {
+    "id": "cpp-0025",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che dica di conoscere un parcheggio gratis e porti tutti in un parcheggio a pagamento?"
+  },
+  {
+    "id": "cpp-0026",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che ti presti una felpa e ti chieda tre volte al giorno quando la restituisci?"
+  },
+  {
+    "id": "cpp-0027",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica di aver smesso di scriverle e poi ammetta che è stato bloccato?"
+  },
+  {
+    "id": "cpp-0028",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che vada a un matrimonio solo per sfondarsi al buffet?"
+  },
+  {
+    "id": "cpp-0029",
+    "category": "figuracce",
+    "text": "Chi è più probabile che inciampi entrando in un locale e saluti tutti come se fosse previsto?"
+  },
+  {
+    "id": "cpp-0030",
+    "category": "assurde",
+    "text": "Chi è più probabile che chieda a un bambino di spiegargli come funziona il proprio cellulare?"
+  },
+  {
+    "id": "cpp-0031",
+    "category": "figuracce",
+    "text": "Chi è più probabile che dica una cazzata in una riunione e la giustifichi con «Era una provocazione»?"
+  },
+  {
+    "id": "cpp-0032",
+    "category": "assurde",
+    "text": "Chi è più probabile che si presenti a una gara di corsa e chieda se può usare la bici?"
+  },
+  {
+    "id": "cpp-0033",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che porti una bottiglia a una festa e se la riporti a casa perché non è stata aperta?"
+  },
+  {
+    "id": "cpp-0034",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che si innamori di una ragazza perché gli ha prestato una penna?"
+  },
+  {
+    "id": "cpp-0035",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che chieda il rimborso di 1,20 euro dopo un viaggio di gruppo?"
+  },
+  {
+    "id": "cpp-0036",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che faccia una battuta brutta e la ripeta più forte perché nessuno ride?"
+  },
+  {
+    "id": "cpp-0037",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che perda il biglietto del parcheggio dopo averlo infilato in tasca?"
+  },
+  {
+    "id": "cpp-0038",
+    "category": "figuracce",
+    "text": "Chi è più probabile che faccia finta di sapere dov'è un posto e accompagni tutti nella direzione opposta?"
+  },
+  {
+    "id": "cpp-0039",
+    "category": "assurde",
+    "text": "Chi è più probabile che venga assunto in un negozio per sbaglio e se ne accorga il secondo giorno?"
+  },
+  {
+    "id": "cpp-0040",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che vada in discoteca e passi due ore a cercare un amico che è già tornato a casa?"
+  },
+  {
+    "id": "cpp-0041",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che racconti una storia inventata e venga smentito da chi era presente?"
+  },
+  {
+    "id": "cpp-0042",
+    "category": "figuracce",
+    "text": "Chi è più probabile che mandi uno screenshot della conversazione alla persona di cui sta parlando male?"
+  },
+  {
+    "id": "cpp-0043",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che faccia il seduttore per dieci minuti e poi chieda dov'è il bagno perché gli scappa?"
+  },
+  {
+    "id": "cpp-0044",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che a fine serata dica «Sono stato tranquillo» mentre tutti guardano il tavolo rotto?"
+  },
+  {
+    "id": "cpp-0045",
+    "category": "assurde",
+    "text": "Chi è più probabile che scriva un libro intitolato «Come diventare ricchi» dopo aver vinto 20 euro al gratta e vinci?"
+  },
+  {
+    "id": "cpp-0046",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che venga preso per il culo dagli amici e chieda seriamente perché?"
+  },
+  {
+    "id": "cpp-0047",
+    "category": "assurde",
+    "text": "Chi è più probabile che compri una pianta e le dia il nome della sua ex?"
+  },
+  {
+    "id": "cpp-0048",
+    "category": "figuracce",
+    "text": "Chi è più probabile che venga beccato con il telefono in mano dopo aver detto «Non lo sto guardando»?"
+  },
+  {
+    "id": "cpp-0049",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che racconti la stessa scopata per tre anni perché non gliene sono capitate altre?"
+  },
+  {
+    "id": "cpp-0050",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che rovesci la Coca-Cola sulle carte e proponga di asciugarle col phon?"
+  },
+  {
+    "id": "cpp-0051",
+    "category": "assurde",
+    "text": "Chi è più probabile che fondi un sindacato perché gli amici non vogliono lasciargli il telecomando?"
+  },
+  {
+    "id": "cpp-0052",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che faccia il duro con gli amici e poi abbia paura di chiamare il cameriere?"
+  },
+  {
+    "id": "cpp-0053",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che dica «Non ho fame» e poi mangi dal piatto di tutti?"
+  },
+  {
+    "id": "cpp-0054",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che chieda agli amici di rileggere un messaggio di tre parole prima di inviarlo?"
+  },
+  {
+    "id": "cpp-0055",
+    "category": "figuracce",
+    "text": "Chi è più probabile che si metta a cantare con le cuffie e scopra che tutti lo sentono?"
+  },
+  {
+    "id": "cpp-0056",
+    "category": "figuracce",
+    "text": "Chi è più probabile che faccia il figo con una parola inglese e la pronunci completamente a caso?"
+  },
+  {
+    "id": "cpp-0057",
+    "category": "assurde",
+    "text": "Chi è più probabile che chiami l'assistenza tecnica perché il televisore è spento dalla presa?"
+  },
+  {
+    "id": "cpp-0058",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che in discoteca si faccia più amici al bancone che in pista?"
+  },
+  {
+    "id": "cpp-0059",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che insista per andare a ballare e poi passi la serata seduto?"
+  },
+  {
+    "id": "cpp-0060",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si faccia pagare la benzina anche per accompagnarti a due vie di distanza?"
+  },
+  {
+    "id": "cpp-0061",
+    "category": "assurde",
+    "text": "Chi è più probabile che si presenti a un colloquio e chieda subito quanti giorni di ferie ha?"
+  },
+  {
+    "id": "cpp-0062",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che mandi un vocale di sette minuti per dire che non ha tempo di parlare?"
+  },
+  {
+    "id": "cpp-0063",
+    "category": "figuracce",
+    "text": "Chi è più probabile che dica «L'ho già letto» di un libro e poi non sappia dire come si chiama?"
+  },
+  {
+    "id": "cpp-0064",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che a una festa chiami «fratello» persone che non ha mai visto?"
+  },
+  {
+    "id": "cpp-0065",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che provi a fare una foto sexy e chieda agli amici se è venuta bene?"
+  },
+  {
+    "id": "cpp-0066",
+    "category": "figuracce",
+    "text": "Chi è più probabile che finisca un colloquio di lavoro senza aver capito per quale posizione si candidava?"
+  },
+  {
+    "id": "cpp-0067",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che ordini da mangiare per tutti e dimentichi il proprio ordine?"
+  },
+  {
+    "id": "cpp-0068",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che rovini un appuntamento parlando per mezz'ora di fantacalcio?"
+  },
+  {
+    "id": "cpp-0069",
+    "category": "assurde",
+    "text": "Chi è più probabile che metta un annuncio per vendere un frigorifero rotto descrivendolo come «molto silenzioso»?"
+  },
+  {
+    "id": "cpp-0070",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che ti chiami dieci volte perché non hai risposto a un messaggio mandato un minuto prima?"
+  },
+  {
+    "id": "cpp-0071",
+    "category": "assurde",
+    "text": "Chi è più probabile che chiami il cane «Direttore» solo per urlare «Direttore, vieni qui» al parco?"
+  },
+  {
+    "id": "cpp-0072",
+    "category": "figuracce",
+    "text": "Chi è più probabile che abbia il prezzo ancora attaccato ai vestiti mentre si vanta dell'acquisto?"
+  },
+  {
+    "id": "cpp-0073",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che perda il telecomando mentre è seduto sopra?"
+  },
+  {
+    "id": "cpp-0074",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che chieda «Posso assaggiare?» e si mangi mezzo panino?"
+  },
+  {
+    "id": "cpp-0075",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che passi un'intera serata a parlare di una ragazza vista per trenta secondi?"
+  },
+  {
+    "id": "cpp-0076",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che vada in bagno e torni dicendo «Raga, abbiamo un problema»?"
+  },
+  {
+    "id": "cpp-0077",
+    "category": "assurde",
+    "text": "Chi è più probabile che prenda sul serio l'oroscopo soltanto quando dice che diventerà ricco?"
+  },
+  {
+    "id": "cpp-0078",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che conosca una ragazza e inizi a pianificare le vacanze insieme prima di sapere il cognome?"
+  },
+  {
+    "id": "cpp-0079",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che dica «Tranquilli, sono organizzato» e non trovi le chiavi di casa?"
+  },
+  {
+    "id": "cpp-0080",
+    "category": "figuracce",
+    "text": "Chi è più probabile che vada a una festa e scopra di aver sbagliato indirizzo solo quando arriva il dolce?"
+  },
+  {
+    "id": "cpp-0081",
+    "category": "figuracce",
+    "text": "Chi è più probabile che chiami il cameriere dicendo «Papà»?"
+  },
+  {
+    "id": "cpp-0082",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che venga invitato a cena e chieda se può portarsi a casa gli avanzi?"
+  },
+  {
+    "id": "cpp-0083",
+    "category": "assurde",
+    "text": "Chi è più probabile che ordini un caffè decaffeinato e si lamenti che non lo sveglia?"
+  },
+  {
+    "id": "cpp-0084",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che mandi un messaggio rischioso e poi metta il telefono in modalità aereo per la paura?"
+  },
+  {
+    "id": "cpp-0085",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che si faccia quaranta minuti di macchina per risparmiare due euro sul kebab?"
+  },
+  {
+    "id": "cpp-0086",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che faccia il fenomeno a beer pong e poi manchi proprio il tavolo?"
+  },
+  {
+    "id": "cpp-0087",
+    "category": "figuracce",
+    "text": "Chi è più probabile che durante una foto di gruppo cada proprio mentre tutti sono in posa?"
+  },
+  {
+    "id": "cpp-0088",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica «Non mi interessa più» e continui a guardare tutte le sue storie?"
+  },
+  {
+    "id": "cpp-0089",
+    "category": "assurde",
+    "text": "Chi è più probabile che venga battuto a briscola da una nonna e chieda il controllo delle carte?"
+  },
+  {
+    "id": "cpp-0090",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che chieda un passaggio e poi critichi la musica per tutto il viaggio?"
+  },
+  {
+    "id": "cpp-0091",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che riceva un complimento e lo racconti al gruppo come se avesse vinto un premio?"
+  },
+  {
+    "id": "cpp-0092",
+    "category": "assurde",
+    "text": "Chi è più probabile che provi a convincere un gatto a rispettare gli orari della casa?"
+  },
+  {
+    "id": "cpp-0093",
+    "category": "figuracce",
+    "text": "Chi è più probabile che esca dal bagno con un pezzo di carta igienica attaccato alla scarpa?"
+  },
+  {
+    "id": "cpp-0094",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che critichi il taglio di capelli di tutti e vada in giro con una scodella in testa?"
+  },
+  {
+    "id": "cpp-0095",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che faccia un ordine da asporto e poi dimentichi di andarlo a ritirare?"
+  },
+  {
+    "id": "cpp-0096",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che dica «Sto arrivando» mentre è ancora in mutande?"
+  },
+  {
+    "id": "cpp-0097",
+    "category": "figuracce",
+    "text": "Chi è più probabile che si dimentichi di aver messo la videochiamata in vivavoce?"
+  },
+  {
+    "id": "cpp-0098",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che organizzi una serata e poi non si presenti?"
+  },
+  {
+    "id": "cpp-0099",
+    "category": "assurde",
+    "text": "Chi è più probabile che vada a fare una commissione e torni con un contratto per una palestra?"
+  },
+  {
+    "id": "cpp-0100",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che racconti di aver avuto una storia seria durata un weekend?"
+  },
+  {
+    "id": "cpp-0101",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che pretenda la rivincita finché non vince e poi dichiari finita la serata?"
+  },
+  {
+    "id": "cpp-0102",
+    "category": "assurde",
+    "text": "Chi è più probabile che inizi a collezionare gli scontrini dei kebab come fossero figurine?"
+  },
+  {
+    "id": "cpp-0103",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che faccia il romantico e sbagli il nome della ragazza?"
+  },
+  {
+    "id": "cpp-0104",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che debba cambiare macchina perché ha sbagliato a contare i posti?"
+  },
+  {
+    "id": "cpp-0105",
+    "category": "figuracce",
+    "text": "Chi è più probabile che cerchi il telefono mentre lo sta usando per fare una chiamata?"
+  },
+  {
+    "id": "cpp-0106",
+    "category": "assurde",
+    "text": "Chi è più probabile che passi mezz'ora a discutere con un parcheggiatore e scopra che è un altro cliente?"
+  },
+  {
+    "id": "cpp-0107",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica «Questa è quella giusta» ogni volta che conosce una ragazza nuova?"
+  },
+  {
+    "id": "cpp-0108",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che perda una partita e sostenga che la sedia gli porta sfortuna?"
+  },
+  {
+    "id": "cpp-0109",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si offenda per un insulto che ha inventato lui?"
+  },
+  {
+    "id": "cpp-0110",
+    "category": "figuracce",
+    "text": "Chi è più probabile che lasci una recensione negativa al locale sbagliato?"
+  },
+  {
+    "id": "cpp-0111",
+    "category": "figuracce",
+    "text": "Chi è più probabile che confonda una persona famosa con il proprio cameriere?"
+  },
+  {
+    "id": "cpp-0112",
+    "category": "assurde",
+    "text": "Chi è più probabile che chiami il servizio clienti per chiedere come si apre una bottiglia?"
+  },
+  {
+    "id": "cpp-0113",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che faccia un brindisi lunghissimo e si dimentichi cosa voleva dire?"
+  },
+  {
+    "id": "cpp-0114",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che riceva una foto provocante e risponda «Bella la camera»?"
+  },
+  {
+    "id": "cpp-0115",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che debba chiedere un prestito per pagare una multa da 30 euro?"
+  },
+  {
+    "id": "cpp-0116",
+    "category": "assurde",
+    "text": "Chi è più probabile che voglia aprire un ristorante dopo aver imparato a fare la pasta al tonno?"
+  },
+  {
+    "id": "cpp-0117",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che si porti a casa la pizza avanzata degli altri senza chiedere?"
+  },
+  {
+    "id": "cpp-0118",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che inizi una discussione a cui non capisce niente e alla fine dica «È questione di opinioni»?"
+  },
+  {
+    "id": "cpp-0119",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che vada a comprare i preservativi e torni con le caramelle perché si vergognava?"
+  },
+  {
+    "id": "cpp-0120",
+    "category": "figuracce",
+    "text": "Chi è più probabile che faccia una scoreggia e incolpi il cane, anche se non c'è un cane?"
+  },
+  {
+    "id": "cpp-0121",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che apra una discussione nel gruppo alle due di notte su una cazzata?"
+  },
+  {
+    "id": "cpp-0122",
+    "category": "figuracce",
+    "text": "Chi è più probabile che chieda a una persona quando nasce il bambino e scopra che non è incinta?"
+  },
+  {
+    "id": "cpp-0123",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che porti una cassa Bluetooth senza averla caricata?"
+  },
+  {
+    "id": "cpp-0124",
+    "category": "assurde",
+    "text": "Chi è più probabile che apra un canale YouTube su qualcosa che non sa fare?"
+  },
+  {
+    "id": "cpp-0125",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che controlli le storie dell'ex con un account secondario e venga sgamato?"
+  },
+  {
+    "id": "cpp-0126",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che apra un sacchetto di patatine e dica «Ne mangio solo due»?"
+  },
+  {
+    "id": "cpp-0127",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che metta una storia soltanto per farla vedere a una persona che non lo segue?"
+  },
+  {
+    "id": "cpp-0128",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si ricordi tutte le figure di merda degli altri e dimentichi le proprie?"
+  },
+  {
+    "id": "cpp-0129",
+    "category": "assurde",
+    "text": "Chi è più probabile che passi un pomeriggio a cercare un video che dura sette secondi?"
+  },
+  {
+    "id": "cpp-0130",
+    "category": "figuracce",
+    "text": "Chi è più probabile che si faccia fotografare in palestra e poi scopra che non c'era la memoria?"
+  },
+  {
+    "id": "cpp-0131",
+    "category": "figuracce",
+    "text": "Chi è più probabile che inciampi salendo in macchina davanti a qualcuno che voleva impressionare?"
+  },
+  {
+    "id": "cpp-0132",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica «Con quella ci stavo» dopo averle parlato per undici secondi?"
+  },
+  {
+    "id": "cpp-0133",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che rida così forte alla propria battuta da non riuscire a finirla?"
+  },
+  {
+    "id": "cpp-0134",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che perda cinque euro a poker e inizi a sospettare che state barando?"
+  },
+  {
+    "id": "cpp-0135",
+    "category": "assurde",
+    "text": "Chi è più probabile che chieda a ChatGPT se è normale che tutti i suoi amici siano coglioni?"
+  },
+  {
+    "id": "cpp-0136",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che faccia il filosofo sull'amore dopo due birre e un due di picche?"
+  },
+  {
+    "id": "cpp-0137",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che apra il frigo ogni cinque minuti sperando che compaia altro cibo?"
+  },
+  {
+    "id": "cpp-0138",
+    "category": "figuracce",
+    "text": "Chi è più probabile che faccia ciao a qualcuno che non lo stava salutando?"
+  },
+  {
+    "id": "cpp-0139",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che dica «Offro io» e poi scopra di aver dimenticato il portafoglio?"
+  },
+  {
+    "id": "cpp-0140",
+    "category": "assurde",
+    "text": "Chi è più probabile che si iscriva a una maratona e chieda se il percorso è in discesa?"
+  },
+  {
+    "id": "cpp-0141",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che si innamori della barista perché gli ha detto «Ciao, caro»?"
+  },
+  {
+    "id": "cpp-0142",
+    "category": "assurde",
+    "text": "Chi è più probabile che porti un metro al bar per dimostrare che gli hanno dato una pizza troppo piccola?"
+  },
+  {
+    "id": "cpp-0143",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che cominci ogni storia con «Non ti puoi immaginare» e racconti una cosa normalissima?"
+  },
+  {
+    "id": "cpp-0144",
+    "category": "figuracce",
+    "text": "Chi è più probabile che chiami «mamma» la professoressa e finga di non averlo detto?"
+  },
+  {
+    "id": "cpp-0145",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che si faccia prestare un caricatore e lo dimentichi a casa propria?"
+  },
+  {
+    "id": "cpp-0146",
+    "category": "figuracce",
+    "text": "Chi è più probabile che saluti il manichino in un negozio?"
+  },
+  {
+    "id": "cpp-0147",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che prometta di non bere e poi passi tutta la serata a parlare di quanto beve poco?"
+  },
+  {
+    "id": "cpp-0148",
+    "category": "assurde",
+    "text": "Chi è più probabile che venda una penna senza inchiostro definendola «vintage»?"
+  },
+  {
+    "id": "cpp-0149",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che chieda una foto di gruppo e poi si lamenti della faccia che ha in tutte?"
+  },
+  {
+    "id": "cpp-0150",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che faccia il DJ tutta la sera e metta quattro volte la stessa canzone?"
+  },
+  {
+    "id": "cpp-0151",
+    "category": "figuracce",
+    "text": "Chi è più probabile che cerchi di conquistare una ragazza facendo il simpatico e le versi addosso l'acqua?"
+  },
+  {
+    "id": "cpp-0152",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si addormenti sul divano e si svegli incazzato perché nessuno lo ha coinvolto?"
+  },
+  {
+    "id": "cpp-0153",
+    "category": "assurde",
+    "text": "Chi è più probabile che crei un foglio Excel per decidere chi deve alzarsi ad aprire la porta?"
+  },
+  {
+    "id": "cpp-0154",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che faccia bruciare una pizza surgelata e sostenga di preferirla croccante?"
+  },
+  {
+    "id": "cpp-0155",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che esca con 12 euro sul conto e proponga di dividere anche il parcheggio?"
+  },
+  {
+    "id": "cpp-0156",
+    "category": "assurde",
+    "text": "Chi è più probabile che dica di essere un imprenditore perché ha venduto tre felpe su Vinted?"
+  },
+  {
+    "id": "cpp-0157",
+    "category": "figuracce",
+    "text": "Chi è più probabile che saluti il proprio capo chiamandolo col soprannome che usa per insultarlo?"
+  },
+  {
+    "id": "cpp-0158",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che si presenti con un gioco da tavolo senza sapere come si gioca?"
+  },
+  {
+    "id": "cpp-0159",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che abbia una scusa pronta per qualsiasi cosa, anche quando nessuno lo accusa?"
+  },
+  {
+    "id": "cpp-0160",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che riceva un «Ahahah» e lo interpreti come una dichiarazione d'amore?"
+  },
+  {
+    "id": "cpp-0161",
+    "category": "assurde",
+    "text": "Chi è più probabile che si faccia un tatuaggio in latino e scopra che significa «patate al forno»?"
+  },
+  {
+    "id": "cpp-0162",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che chieda un consiglio, faccia il contrario e poi venga a lamentarsi?"
+  },
+  {
+    "id": "cpp-0163",
+    "category": "figuracce",
+    "text": "Chi è più probabile che chieda informazioni in un ufficio in cui lavora da sei mesi?"
+  },
+  {
+    "id": "cpp-0164",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che dica «È l'ultima partita» e faccia iniziare un torneo di sei ore?"
+  },
+  {
+    "id": "cpp-0165",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che si faccia una doccia, metta il profumo e poi venga bidonato?"
+  },
+  {
+    "id": "cpp-0166",
+    "category": "assurde",
+    "text": "Chi è più probabile che inizi a litigare con il proprio navigatore perché gli dà ordini?"
+  },
+  {
+    "id": "cpp-0167",
+    "category": "figuracce",
+    "text": "Chi è più probabile che faccia una presentazione davanti a tutti con la patta dei pantaloni aperta?"
+  },
+  {
+    "id": "cpp-0168",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica di avere un appuntamento e poi passi la serata a giocare alla PlayStation?"
+  },
+  {
+    "id": "cpp-0169",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che si svegli dopo una serata e chieda se c’era anche lui?"
+  },
+  {
+    "id": "cpp-0170",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che voglia fare le squadre e poi litighi perché non gli piace la propria?"
+  },
+  {
+    "id": "cpp-0171",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che passi tutta la serata a cercare di rimorchiare e finisca a parlare col padre della ragazza?"
+  },
+  {
+    "id": "cpp-0172",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che prenoti per sei persone e metta la data sbagliata?"
+  },
+  {
+    "id": "cpp-0173",
+    "category": "assurde",
+    "text": "Chi è più probabile che faccia causa a un amico perché gli ha rubato un nome su PlayStation?"
+  },
+  {
+    "id": "cpp-0174",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che racconti una sua impresa e diventi sempre più forte a ogni versione?"
+  },
+  {
+    "id": "cpp-0175",
+    "category": "figuracce",
+    "text": "Chi è più probabile che racconti una barzelletta sbagliando il finale?"
+  },
+  {
+    "id": "cpp-0176",
+    "category": "figuracce",
+    "text": "Chi è più probabile che dimentichi il nome di un amico della propria ragazza tre secondi dopo la presentazione?"
+  },
+  {
+    "id": "cpp-0177",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che vada a prendere una pizza e torni con un kebab perché ha cambiato idea?"
+  },
+  {
+    "id": "cpp-0178",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che venga beccato a guardare un culo e faccia finta di osservare le scarpe?"
+  },
+  {
+    "id": "cpp-0179",
+    "category": "assurde",
+    "text": "Chi è più probabile che cerchi di pagare il kebab con i punti del supermercato?"
+  },
+  {
+    "id": "cpp-0180",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si presenti con un pacco di patatine da 80 centesimi e pretenda metà grigliata?"
+  },
+  {
+    "id": "cpp-0181",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che debba essere convinto per un'ora a uscire e poi non voglia tornare a casa?"
+  },
+  {
+    "id": "cpp-0182",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che ordini il panino più grande e poi lasci metà perché è pieno?"
+  },
+  {
+    "id": "cpp-0183",
+    "category": "figuracce",
+    "text": "Chi è più probabile che si addormenti durante un film che ha insistito per scegliere?"
+  },
+  {
+    "id": "cpp-0184",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che mandi un messaggio alla ragazza sbagliata e provi comunque a rimorchiarla?"
+  },
+  {
+    "id": "cpp-0185",
+    "category": "assurde",
+    "text": "Chi è più probabile che partecipi a un quiz televisivo e sbagli il proprio cognome?"
+  },
+  {
+    "id": "cpp-0186",
+    "category": "assurde",
+    "text": "Chi è più probabile che si iscriva in palestra e dopo una settimana chieda se può avere il diploma?"
+  },
+  {
+    "id": "cpp-0187",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che venga friendzonato e dica «Almeno mi sono fatto un'amica»?"
+  },
+  {
+    "id": "cpp-0188",
+    "category": "figuracce",
+    "text": "Chi è più probabile che chiami qualcuno per sbaglio mentre ne parla male?"
+  },
+  {
+    "id": "cpp-0189",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che tenti di aprire la porta del box con le chiavi della macchina?"
+  },
+  {
+    "id": "cpp-0190",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che faccia il fenomeno spiegando una cosa che ha appena imparato su TikTok?"
+  },
+  {
+    "id": "cpp-0191",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che racconti ai genitori di essere a una cena tranquilla mentre si sente musica da discoteca dietro?"
+  },
+  {
+    "id": "cpp-0192",
+    "category": "assurde",
+    "text": "Chi è più probabile che venga scambiato per un dipendente Ikea e inizi davvero a dare indicazioni?"
+  },
+  {
+    "id": "cpp-0193",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che dica «Non facciamo tardi» e alle cinque proponga di prendere un cornetto?"
+  },
+  {
+    "id": "cpp-0194",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che ti chieda di mantenere un segreto e poi lo racconti a tutti per primo?"
+  },
+  {
+    "id": "cpp-0195",
+    "category": "figuracce",
+    "text": "Chi è più probabile che faccia il verso a un professore e lo trovi alle sue spalle?"
+  },
+  {
+    "id": "cpp-0196",
+    "category": "assurde",
+    "text": "Chi è più probabile che si metta gli occhiali da sole dentro casa per sembrare importante?"
+  },
+  {
+    "id": "cpp-0197",
+    "category": "figuracce",
+    "text": "Chi è più probabile che entri nel bagno sbagliato e provi a comportarsi come se fosse normale?"
+  },
+  {
+    "id": "cpp-0198",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si faccia prestare l'accendino e se lo porti a casa?"
+  },
+  {
+    "id": "cpp-0199",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che si finga impegnatissimo per rispondere a un messaggio dopo tre ore?"
+  },
+  {
+    "id": "cpp-0200",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che faccia finta di conoscere il barista per chiedere lo sconto?"
+  },
+  {
+    "id": "cpp-0201",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che venga mandato a comprare il ghiaccio e torni con i gelati?"
+  },
+  {
+    "id": "cpp-0202",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica «Non sono ubriaco» e poi provi a sbloccare il telefono col codice del bancomat?"
+  },
+  {
+    "id": "cpp-0203",
+    "category": "assurde",
+    "text": "Chi è più probabile che scriva un curriculum in cui «so usare il microonde» è una competenza?"
+  },
+  {
+    "id": "cpp-0204",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che faccia un gruppo WhatsApp per organizzare qualcosa e poi non risponda mai?"
+  },
+  {
+    "id": "cpp-0205",
+    "category": "figuracce",
+    "text": "Chi è più probabile che cerchi di aprire la macchina sbagliata per cinque minuti?"
+  },
+  {
+    "id": "cpp-0206",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si metta in posa in tutte le foto anche quando non sa che lo fotografano?"
+  },
+  {
+    "id": "cpp-0207",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che racconti agli amici di una serata incredibile e ometta di essere tornato a casa alle dieci?"
+  },
+  {
+    "id": "cpp-0208",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che vada al supermercato per una bottiglia d'acqua e torni con tre sacchetti?"
+  },
+  {
+    "id": "cpp-0209",
+    "category": "assurde",
+    "text": "Chi è più probabile che faccia il DJ a un funerale e chieda se possono ballare?"
+  },
+  {
+    "id": "cpp-0210",
+    "category": "figuracce",
+    "text": "Chi è più probabile che chieda lo sconto al supermercato perché il prodotto è già aperto da lui?"
+  },
+  {
+    "id": "cpp-0211",
+    "category": "assurde",
+    "text": "Chi è più probabile che faccia una recensione di cinque pagine per un kebab da quattro euro?"
+  },
+  {
+    "id": "cpp-0212",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che faccia una battuta talmente brutta che il gruppo rimane zitto per punizione?"
+  },
+  {
+    "id": "cpp-0213",
+    "category": "figuracce",
+    "text": "Chi è più probabile che si presenti con due scarpe diverse e se ne accorga a pranzo?"
+  },
+  {
+    "id": "cpp-0214",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che chieda il conto tre volte e poi sparisca proprio quando arriva?"
+  },
+  {
+    "id": "cpp-0215",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che riesca a litigare con un amico per una ragazza che non conosce nessuno dei due?"
+  },
+  {
+    "id": "cpp-0216",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che dia consigli economici agli altri con 14 euro sul conto?"
+  },
+  {
+    "id": "cpp-0217",
+    "category": "assurde",
+    "text": "Chi è più probabile che si convinca di essere un influencer dopo aver ottenuto 40 visualizzazioni?"
+  },
+  {
+    "id": "cpp-0218",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che voglia sembrare un tipo misterioso e finisca per sembrare uno che non sa parlare?"
+  },
+  {
+    "id": "cpp-0219",
+    "category": "figuracce",
+    "text": "Chi è più probabile che risponda a una chiamata col nome dell'amico sbagliato?"
+  },
+  {
+    "id": "cpp-0220",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che vada al cinema e si addormenti durante il film che aveva scelto lui?"
+  },
+  {
+    "id": "cpp-0221",
+    "category": "figuracce",
+    "text": "Chi è più probabile che parta con un discorso serio e gli esca un rutto a metà frase?"
+  },
+  {
+    "id": "cpp-0222",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che cerchi su Google come si bacia prima di un appuntamento?"
+  },
+  {
+    "id": "cpp-0223",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che rovini una sorpresa perché non resiste a fare lo spiritoso?"
+  },
+  {
+    "id": "cpp-0224",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che voglia ordinare un'altra pizza quando sono rimasti solo i cartoni?"
+  },
+  {
+    "id": "cpp-0225",
+    "category": "assurde",
+    "text": "Chi è più probabile che si faccia una maglietta con scritto «Staff» per entrare gratis a una festa?"
+  },
+  {
+    "id": "cpp-0226",
+    "category": "assurde",
+    "text": "Chi è più probabile che provi a convincere un vigile che il suo monopattino è un cavallo?"
+  },
+  {
+    "id": "cpp-0227",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che perda una scommessa e inizi subito a negoziare il premio?"
+  },
+  {
+    "id": "cpp-0228",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che durante una videochiamata romantica abbia gli amici nascosti fuori inquadratura?"
+  },
+  {
+    "id": "cpp-0229",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che prepari i cocktail e si dimentichi di mettere il ghiaccio?"
+  },
+  {
+    "id": "cpp-0230",
+    "category": "figuracce",
+    "text": "Chi è più probabile che si metta a discutere col bancomat davanti a una fila di persone?"
+  },
+  {
+    "id": "cpp-0231",
+    "category": "figuracce",
+    "text": "Chi è più probabile che metta un like a una foto di cinque anni fa mentre spia un profilo?"
+  },
+  {
+    "id": "cpp-0232",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dopo un palo dica «Secondo me non era il momento giusto» per sei mesi?"
+  },
+  {
+    "id": "cpp-0233",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che faccia il DJ senza che nessuno gli abbia chiesto di mettere musica?"
+  },
+  {
+    "id": "cpp-0234",
+    "category": "assurde",
+    "text": "Chi è più probabile che finisca a fare il terzo incomodo a un appuntamento e pensi di avere qualche possibilità?"
+  },
+  {
+    "id": "cpp-0235",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che arrivi al box con una busta di snack e li finisca da solo in macchina?"
+  },
+  {
+    "id": "cpp-0236",
+    "category": "figuracce",
+    "text": "Chi è più probabile che dia una pacca sulla spalla a uno sconosciuto e continui la conversazione come niente?"
+  },
+  {
+    "id": "cpp-0237",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che venga lasciato e chieda se può tenersi Netflix?"
+  },
+  {
+    "id": "cpp-0238",
+    "category": "assurde",
+    "text": "Chi è più probabile che compri dei manubri e li usi solo per tenere ferma la porta?"
+  },
+  {
+    "id": "cpp-0239",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che dica «Arrivo tra cinque minuti» mentre è ancora in doccia?"
+  },
+  {
+    "id": "cpp-0240",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che si faccia convincere a comprare una cazzata da un amico più convincente?"
+  },
+  {
+    "id": "cpp-0241",
+    "category": "assurde",
+    "text": "Chi è più probabile che discuta per mezz'ora su quale lato del cuscino sia più fresco?"
+  },
+  {
+    "id": "cpp-0242",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che passi tutta la serata a prendere per il culo gli altri e si offenda appena tocca a lui?"
+  },
+  {
+    "id": "cpp-0243",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che metta la musica troppo alta e poi dica che non riesce a sentire nessuno?"
+  },
+  {
+    "id": "cpp-0244",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che si prepari due ore per un appuntamento che durerà venti minuti?"
+  },
+  {
+    "id": "cpp-0245",
+    "category": "figuracce",
+    "text": "Chi è più probabile che saluti uno sconosciuto con un insulto credendo che sia un amico?"
+  },
+  {
+    "id": "cpp-0246",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che scriva «Mi manchi» e dica subito che era una sfida degli amici?"
+  },
+  {
+    "id": "cpp-0247",
+    "category": "assurde",
+    "text": "Chi è più probabile che si presenti a una gara di cucina con una piadina già confezionata?"
+  },
+  {
+    "id": "cpp-0248",
+    "category": "figuracce",
+    "text": "Chi è più probabile che venga sorpreso a fare le pose davanti allo specchio della palestra?"
+  },
+  {
+    "id": "cpp-0249",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che si presenti a una festa senza sapere di chi sia il compleanno?"
+  },
+  {
+    "id": "cpp-0250",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che venga scelto come tesoriere del gruppo e perda gli scontrini dopo due minuti?"
+  },
+  {
+    "id": "cpp-0251",
+    "category": "figuracce",
+    "text": "Chi è più probabile che si strappi i pantaloni cercando di impressionare qualcuno?"
+  },
+  {
+    "id": "cpp-0252",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica «Ho rimorchiato» e poi si scopra che ha soltanto chiesto dov'era il bagno?"
+  },
+  {
+    "id": "cpp-0253",
+    "category": "assurde",
+    "text": "Chi è più probabile che finisca in TV perché discute con un distributore automatico?"
+  },
+  {
+    "id": "cpp-0254",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che arrivi a una festa e chieda subito la password del Wi-Fi?"
+  },
+  {
+    "id": "cpp-0255",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che litighi per 50 centesimi e poi compri una cosa inutile da 70 euro?"
+  },
+  {
+    "id": "cpp-0256",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che faccia la lista della spesa e dimentichi proprio la cosa più importante?"
+  },
+  {
+    "id": "cpp-0257",
+    "category": "figuracce",
+    "text": "Chi è più probabile che risponda «Anche a te» al cameriere che dice «Buon appetito»?"
+  },
+  {
+    "id": "cpp-0258",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che provi a vendere a un amico un oggetto usato più caro di quanto l'abbia comprato?"
+  },
+  {
+    "id": "cpp-0259",
+    "category": "assurde",
+    "text": "Chi è più probabile che litighi con il robot aspirapolvere perché gli ha rubato una calza?"
+  },
+  {
+    "id": "cpp-0260",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che si faccia prestare un preservativo e lo restituisca il giorno dopo perché non è servito?"
+  },
+  {
+    "id": "cpp-0261",
+    "category": "assurde",
+    "text": "Chi è più probabile che faccia un discorso motivazionale al proprio tostapane perché non funziona?"
+  },
+  {
+    "id": "cpp-0262",
+    "category": "figuracce",
+    "text": "Chi è più probabile che faccia il fenomeno a calcetto e sbagli il pallone da solo?"
+  },
+  {
+    "id": "cpp-0263",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che si faccia un pisolino di dieci minuti e si risvegli la mattina?"
+  },
+  {
+    "id": "cpp-0264",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che sparisca dalla chat per giorni e poi chieda cosa si fa stasera?"
+  },
+  {
+    "id": "cpp-0265",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che si faccia un selfie dopo due birre e pensi di essere un modello?"
+  },
+  {
+    "id": "cpp-0266",
+    "category": "assurde",
+    "text": "Chi è più probabile che si metta a fare il personal trainer dopo tre flessioni?"
+  },
+  {
+    "id": "cpp-0267",
+    "category": "figuracce",
+    "text": "Chi è più probabile che mostri una foto sul telefono e faccia scorrere per errore alla successiva?"
+  },
+  {
+    "id": "cpp-0268",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica «Lei mi guarda» mentre lei sta cercando il cameriere dietro di lui?"
+  },
+  {
+    "id": "cpp-0269",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che insista per una maratona di film e dorma prima dei titoli iniziali?"
+  },
+  {
+    "id": "cpp-0270",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che mangi metà delle patatine e poi chieda chi cazzo le ha finite?"
+  },
+  {
+    "id": "cpp-0271",
+    "category": "assurde",
+    "text": "Chi è più probabile che compri un libro per imparare a leggere più velocemente e non lo apra mai?"
+  },
+  {
+    "id": "cpp-0272",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che proponga una grigliata e si presenti senza carbone?"
+  },
+  {
+    "id": "cpp-0273",
+    "category": "figuracce",
+    "text": "Chi è più probabile che dimentichi il microfono acceso durante una videochiamata importante?"
+  },
+  {
+    "id": "cpp-0274",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che dica «Fate voi» e poi bocci tutte le proposte?"
+  },
+  {
+    "id": "cpp-0275",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che provi a limonare e sbatta il naso contro quello dell'altra persona?"
+  },
+  {
+    "id": "cpp-0276",
+    "category": "figuracce",
+    "text": "Chi è più probabile che vada a stringere una mano e venga ignorato per cinque secondi lunghissimi?"
+  },
+  {
+    "id": "cpp-0277",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che prometta di aiutarti a traslocare e sparisca quando deve arrivare il furgone?"
+  },
+  {
+    "id": "cpp-0278",
+    "category": "assurde",
+    "text": "Chi è più probabile che costruisca una postazione da gaming e si dimentichi di comprare il computer?"
+  },
+  {
+    "id": "cpp-0279",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che mangi una cosa scaduta e dica «Se domani sto bene, era buona»?"
+  },
+  {
+    "id": "cpp-0280",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che venga invitato a un appuntamento e chieda se può portare un amico?"
+  },
+  {
+    "id": "cpp-0281",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che vinca una mano a poker e inizi a spiegare le sue strategie da professionista?"
+  },
+  {
+    "id": "cpp-0282",
+    "category": "figuracce",
+    "text": "Chi è più probabile che sbagli il destinatario di un vocale pieno di insulti?"
+  },
+  {
+    "id": "cpp-0283",
+    "category": "assurde",
+    "text": "Chi è più probabile che vada in banca a chiedere un prestito per comprarsi una sedia da gaming?"
+  },
+  {
+    "id": "cpp-0284",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che prenda per il culo uno in ritardo e si presenti ancora più tardi?"
+  },
+  {
+    "id": "cpp-0285",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che faccia un brindisi romantico e rovesci il bicchiere?"
+  },
+  {
+    "id": "cpp-0286",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che arrivi a mani vuote e si lamenti che non c'è niente da mangiare?"
+  },
+  {
+    "id": "cpp-0287",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che inizi a prepararsi per uscire quando gli altri sono già sotto casa?"
+  },
+  {
+    "id": "cpp-0288",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dica di aver chiuso con le ragazze e dopo cinque minuti chieda un parere su una nuova?"
+  },
+  {
+    "id": "cpp-0289",
+    "category": "assurde",
+    "text": "Chi è più probabile che si iscriva a un corso di cucina e chieda come si accende il fornello?"
+  },
+  {
+    "id": "cpp-0290",
+    "category": "figuracce",
+    "text": "Chi è più probabile che chiami una ragazza con il nome sbagliato mentre cerca di fare il romantico?"
+  },
+  {
+    "id": "cpp-0291",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che dopo aver rimorchiato chieda agli amici cosa deve fare adesso?"
+  },
+  {
+    "id": "cpp-0292",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che a poker dica «Vado all-in» con due patatine al posto delle fiches?"
+  },
+  {
+    "id": "cpp-0293",
+    "category": "assurde",
+    "text": "Chi è più probabile che perda una partita a scacchi contro uno che chiama tutti i pezzi «cosi»?"
+  },
+  {
+    "id": "cpp-0294",
+    "category": "figuracce",
+    "text": "Chi è più probabile che dica «Questo lo so» e dia la risposta più sbagliata possibile?"
+  },
+  {
+    "id": "cpp-0295",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che spenda 100 euro per una stronzata e poi chieda due euro per il parcheggio?"
+  },
+  {
+    "id": "cpp-0296",
+    "category": "serate-disastri",
+    "text": "Chi è più probabile che proponga Monopoly e si incazzi al primo giro?"
+  },
+  {
+    "id": "cpp-0297",
+    "category": "tra-amici",
+    "text": "Chi è più probabile che dica «Raga, ho un'idea» e si senta rispondere «No» da tutti?"
+  },
+  {
+    "id": "cpp-0298",
+    "category": "assurde",
+    "text": "Chi è più probabile che perda il treno perché si è fermato a leggere tutti gli ingredienti delle patatine?"
+  },
+  {
+    "id": "cpp-0299",
+    "category": "figuracce",
+    "text": "Chi è più probabile che rimanga incastrato con lo zaino nella porta mentre cerca di uscire con stile?"
+  },
+  {
+    "id": "cpp-0300",
+    "category": "gli-sbandati",
+    "text": "Chi è più probabile che faccia il figo al bar e chieda un cocktail senza sapere cosa contiene?"
+  }
+]

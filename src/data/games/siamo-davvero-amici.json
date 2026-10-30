@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "sda-0001",
+    "category": "serate-disastri",
+    "text": "Qual è il tuo peggior vizio quando giochi a Monopoly?"
+  },
+  {
+    "id": "sda-0002",
+    "category": "gli-sbandati",
+    "text": "Qual è la prima cosa che guardi sul profilo di qualcuno che ti interessa?"
+  },
+  {
+    "id": "sda-0003",
+    "category": "figuracce",
+    "text": "Qual è l'ultimo acquisto di cui ti sei vergognato davanti al cassiere?"
+  },
+  {
+    "id": "sda-0004",
+    "category": "tra-amici",
+    "text": "Quale dei presenti conosce il maggior numero di tue figure di merda?"
+  },
+  {
+    "id": "sda-0005",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe vivere una settimana in una casa arredata solo con sedie da giardino?"
+  },
+  {
+    "id": "sda-0006",
+    "category": "figuracce",
+    "text": "Qual è la cosa più stupida per cui sei stato sgridato da piccolo?"
+  },
+  {
+    "id": "sda-0007",
+    "category": "assurde",
+    "text": "Se aprissi un ristorante, quale piatto faresti togliere dal menu per non far vergognare i clienti?"
+  },
+  {
+    "id": "sda-0008",
+    "category": "tra-amici",
+    "text": "Quale amico useresti per chiedere uno sconto a un venditore?"
+  },
+  {
+    "id": "sda-0009",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa più scema che hai fatto per evitare di pagare il parcheggio?"
+  },
+  {
+    "id": "sda-0010",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più imbarazzante che hai detto durante un appuntamento?"
+  },
+  {
+    "id": "sda-0011",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa più assurda che qualcuno ha portato a una festa?"
+  },
+  {
+    "id": "sda-0012",
+    "category": "tra-amici",
+    "text": "Quale dei presenti sarebbe il primo a dirti che hai fatto una cazzata, senza girarci intorno?"
+  },
+  {
+    "id": "sda-0013",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti sarebbe il primo a chiedere un consiglio su un messaggio di tre parole?"
+  },
+  {
+    "id": "sda-0014",
+    "category": "figuracce",
+    "text": "Qual è la cosa che fingi di saper fare ma non hai mai imparato?"
+  },
+  {
+    "id": "sda-0015",
+    "category": "assurde",
+    "text": "Se dovessi presentarti a un talent show senza un talento, cosa proveresti a fare?"
+  },
+  {
+    "id": "sda-0016",
+    "category": "assurde",
+    "text": "Se dovessi regalare a un amico il peggior souvenir possibile, cosa compreresti?"
+  },
+  {
+    "id": "sda-0017",
+    "category": "tra-amici",
+    "text": "Quale dei presenti sopravviverebbe meno vivendo completamente da solo?"
+  },
+  {
+    "id": "sda-0018",
+    "category": "gli-sbandati",
+    "text": "Qual è il complimento più assurdo che hai fatto a una ragazza?"
+  },
+  {
+    "id": "sda-0019",
+    "category": "figuracce",
+    "text": "Qual è il messaggio che hai rimpianto subito dopo averlo inviato?"
+  },
+  {
+    "id": "sda-0020",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti spenderebbe tutto il budget della vacanza il primo giorno?"
+  },
+  {
+    "id": "sda-0021",
+    "category": "figuracce",
+    "text": "Qual è la figura di merda che i tuoi amici continuano a ricordarti?"
+  },
+  {
+    "id": "sda-0022",
+    "category": "tra-amici",
+    "text": "Quale dei presenti ha il peggior gusto nel vestire, secondo te?"
+  },
+  {
+    "id": "sda-0023",
+    "category": "serate-disastri",
+    "text": "Qual è il tuo cibo obbligatorio dopo una serata lunga?"
+  },
+  {
+    "id": "sda-0024",
+    "category": "assurde",
+    "text": "Se dovessi dare un titolo a un documentario sulla tua vita, quale sarebbe?"
+  },
+  {
+    "id": "sda-0025",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti si farebbe riconoscere dal barista per una figura di merda?"
+  },
+  {
+    "id": "sda-0026",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti è il peggior compagno per una partita a poker?"
+  },
+  {
+    "id": "sda-0027",
+    "category": "assurde",
+    "text": "Quale dei presenti faresti partecipare a una televendita per comprare qualcosa che non serve?"
+  },
+  {
+    "id": "sda-0028",
+    "category": "tra-amici",
+    "text": "Quale amico ti accompagnerebbe a fare una figuraccia soltanto per ridere?"
+  },
+  {
+    "id": "sda-0029",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più scema che hai scritto nella bio di un social?"
+  },
+  {
+    "id": "sda-0030",
+    "category": "figuracce",
+    "text": "Qual è l'oggetto più imbarazzante che potrebbero trovare in camera tua?"
+  },
+  {
+    "id": "sda-0031",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti sarebbe il primo a chiedere di tornare indietro per prendere qualcosa?"
+  },
+  {
+    "id": "sda-0032",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti darebbe il peggio di sé in un programma di appuntamenti?"
+  },
+  {
+    "id": "sda-0033",
+    "category": "figuracce",
+    "text": "Qual è la cosa più assurda che hai dimenticato uscendo di casa?"
+  },
+  {
+    "id": "sda-0034",
+    "category": "tra-amici",
+    "text": "Quale dei presenti perderesti per primo in una città sconosciuta?"
+  },
+  {
+    "id": "sda-0035",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe essere scambiato per il proprietario di un locale e stare al gioco?"
+  },
+  {
+    "id": "sda-0036",
+    "category": "figuracce",
+    "text": "Qual è la situazione in cui hai capito troppo tardi che stavano prendendo per il culo te?"
+  },
+  {
+    "id": "sda-0037",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa che dici sempre quando sei pronto ad andare a casa?"
+  },
+  {
+    "id": "sda-0038",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti non presenteresti mai alla tua ragazza senza prima avvisarla?"
+  },
+  {
+    "id": "sda-0039",
+    "category": "tra-amici",
+    "text": "Quale dei presenti sarebbe il peggior vicino di casa?"
+  },
+  {
+    "id": "sda-0040",
+    "category": "assurde",
+    "text": "Quale dei presenti riuscirebbe a vendere una penna senza inchiostro come oggetto di lusso?"
+  },
+  {
+    "id": "sda-0041",
+    "category": "gli-sbandati",
+    "text": "Qual è la bugia più ridicola che hai raccontato per rimorchiare?"
+  },
+  {
+    "id": "sda-0042",
+    "category": "assurde",
+    "text": "Se avessi una statua in piazza, quale posa ridicola vorresti evitare?"
+  },
+  {
+    "id": "sda-0043",
+    "category": "figuracce",
+    "text": "Qual è la cosa più stupida che hai rotto per rabbia?"
+  },
+  {
+    "id": "sda-0044",
+    "category": "tra-amici",
+    "text": "Quale amico prenderebbe più sul serio una partita a carte da due euro?"
+  },
+  {
+    "id": "sda-0045",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa più inutile che hai portato in vacanza?"
+  },
+  {
+    "id": "sda-0046",
+    "category": "tra-amici",
+    "text": "Quale amico non lasceresti mai responsabile delle chiavi del box?"
+  },
+  {
+    "id": "sda-0047",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più ridicola che hai fatto per sembrare meno geloso?"
+  },
+  {
+    "id": "sda-0048",
+    "category": "assurde",
+    "text": "Se il tuo animale domestico potesse parlare, quale tua abitudine sputtanerebbe per prima?"
+  },
+  {
+    "id": "sda-0049",
+    "category": "figuracce",
+    "text": "Qual è stata la tua peggiore gaffe in una chat di gruppo?"
+  },
+  {
+    "id": "sda-0050",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti sarebbe il peggior autista per un viaggio di sei ore?"
+  },
+  {
+    "id": "sda-0051",
+    "category": "tra-amici",
+    "text": "Quale amico useresti come alibi, anche sapendo che è un pessimo bugiardo?"
+  },
+  {
+    "id": "sda-0052",
+    "category": "assurde",
+    "text": "Se dovessi chiamare una malattia inventata come un amico, chi sceglieresti?"
+  },
+  {
+    "id": "sda-0053",
+    "category": "serate-disastri",
+    "text": "Qual è la tua peggiore abitudine quando qualcuno ti ospita a casa?"
+  },
+  {
+    "id": "sda-0054",
+    "category": "figuracce",
+    "text": "Qual è l'insulto che ti hanno fatto e che, ripensandoci, era meritato?"
+  },
+  {
+    "id": "sda-0055",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più ridicola che hai detto per giustificare un due di picche?"
+  },
+  {
+    "id": "sda-0056",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti sarebbe il peggiore a spiegare ai genitori perché è tornato alle cinque?"
+  },
+  {
+    "id": "sda-0057",
+    "category": "figuracce",
+    "text": "Qual è l'ultima volta che hai dato una risposta senza aver capito la domanda?"
+  },
+  {
+    "id": "sda-0058",
+    "category": "serate-disastri",
+    "text": "Qual è il pasto più triste che ti sei preparato da solo?"
+  },
+  {
+    "id": "sda-0059",
+    "category": "assurde",
+    "text": "Se dovessi fare un annuncio al megafono in piazza, quale frase ti vergogneresti meno di urlare?"
+  },
+  {
+    "id": "sda-0060",
+    "category": "tra-amici",
+    "text": "Quale dei presenti avrebbe più bisogno di un corso su come vivere da adulto?"
+  },
+  {
+    "id": "sda-0061",
+    "category": "figuracce",
+    "text": "Qual è la cosa più da bambino che fai ancora oggi?"
+  },
+  {
+    "id": "sda-0062",
+    "category": "gli-sbandati",
+    "text": "Qual è il peggior consiglio sentimentale che hai dato a qualcuno?"
+  },
+  {
+    "id": "sda-0063",
+    "category": "tra-amici",
+    "text": "Quale amico difenderesti anche sapendo che ha fatto una figura di merda?"
+  },
+  {
+    "id": "sda-0064",
+    "category": "serate-disastri",
+    "text": "Qual è la peggior pizza che hai ordinato volontariamente?"
+  },
+  {
+    "id": "sda-0065",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe far credere agli altri di essere un esperto dopo aver visto un video di trenta secondi?"
+  },
+  {
+    "id": "sda-0066",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti comprerebbe un gadget ridicolo soltanto perché è in offerta?"
+  },
+  {
+    "id": "sda-0067",
+    "category": "assurde",
+    "text": "Quale dei presenti saprebbe trasformare un tutorial di due minuti in un disastro?"
+  },
+  {
+    "id": "sda-0068",
+    "category": "tra-amici",
+    "text": "Quale dei presenti è più bravo a trovare una scusa per non pagare?"
+  },
+  {
+    "id": "sda-0069",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti sparirebbe dalla chat per una settimana appena trovata una ragazza?"
+  },
+  {
+    "id": "sda-0070",
+    "category": "figuracce",
+    "text": "Qual è la figuraccia che hai fatto davanti a qualcuno che ti piaceva?"
+  },
+  {
+    "id": "sda-0071",
+    "category": "gli-sbandati",
+    "text": "Qual è il motivo più cretino per cui hai smesso di scrivere a qualcuno?"
+  },
+  {
+    "id": "sda-0072",
+    "category": "figuracce",
+    "text": "Qual è la cosa più ridicola che hai fatto mentre eri convinto di essere solo?"
+  },
+  {
+    "id": "sda-0073",
+    "category": "tra-amici",
+    "text": "Quale amico è più bravo a raccontare cazzate restando serissimo?"
+  },
+  {
+    "id": "sda-0074",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe perdere una discussione con un cartello stradale?"
+  },
+  {
+    "id": "sda-0075",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti si presenterebbe a un picnic senza aver portato niente?"
+  },
+  {
+    "id": "sda-0076",
+    "category": "tra-amici",
+    "text": "Quale amico sarebbe il primo a dimenticarsi il tuo compleanno?"
+  },
+  {
+    "id": "sda-0077",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti pubblica le storie più palesemente indirizzate a una persona?"
+  },
+  {
+    "id": "sda-0078",
+    "category": "serate-disastri",
+    "text": "Qual è il posto più ridicolo in cui sei finito durante una serata?"
+  },
+  {
+    "id": "sda-0079",
+    "category": "figuracce",
+    "text": "Qual è il momento in cui ti sei sentito un completo coglione davanti agli amici?"
+  },
+  {
+    "id": "sda-0080",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe diventare allenatore senza conoscere le regole dello sport?"
+  },
+  {
+    "id": "sda-0081",
+    "category": "figuracce",
+    "text": "Qual è il soprannome peggiore che ti abbiano mai dato?"
+  },
+  {
+    "id": "sda-0082",
+    "category": "assurde",
+    "text": "Se la tua vita fosse una sitcom scadente, come si chiamerebbe?"
+  },
+  {
+    "id": "sda-0083",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti non vorresti accanto su un volo di dieci ore?"
+  },
+  {
+    "id": "sda-0084",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti crederebbe a una scusa sentimentale palesemente inventata?"
+  },
+  {
+    "id": "sda-0085",
+    "category": "tra-amici",
+    "text": "Quale amico vorresti come avvocato difensore in un processo inventato?"
+  },
+  {
+    "id": "sda-0086",
+    "category": "tra-amici",
+    "text": "Quale amico ti presterà cinque euro ma te li ricorderà per sempre?"
+  },
+  {
+    "id": "sda-0087",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa che dimentichi più spesso quando esci?"
+  },
+  {
+    "id": "sda-0088",
+    "category": "figuracce",
+    "text": "Qual è la volta che hai provato a fare lo spiritoso e nessuno ha riso?"
+  },
+  {
+    "id": "sda-0089",
+    "category": "assurde",
+    "text": "Se il gruppo dovesse sceglierti un nome da rapper, quale sarebbe il peggiore?"
+  },
+  {
+    "id": "sda-0090",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti si farebbe prestare un preservativo e poi lo restituirebbe intatto?"
+  },
+  {
+    "id": "sda-0091",
+    "category": "tra-amici",
+    "text": "Quale amico dovrebbe assolutamente evitare di leggere la tua cronologia?"
+  },
+  {
+    "id": "sda-0092",
+    "category": "figuracce",
+    "text": "Qual è la cosa più assurda che hai fatto per evitare di salutare qualcuno?"
+  },
+  {
+    "id": "sda-0093",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti sarebbe capace di innamorarsi dopo due messaggi?"
+  },
+  {
+    "id": "sda-0094",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti sceglierebbe il peggior film per una serata al box?"
+  },
+  {
+    "id": "sda-0095",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe farsi cacciare da una biblioteca perché ride da solo?"
+  },
+  {
+    "id": "sda-0096",
+    "category": "tra-amici",
+    "text": "Quale amico ti farebbe prendere una multa semplicemente dandoti indicazioni?"
+  },
+  {
+    "id": "sda-0097",
+    "category": "assurde",
+    "text": "Se ti pagassero per insegnare una cosa inutile, quale corso apriresti?"
+  },
+  {
+    "id": "sda-0098",
+    "category": "figuracce",
+    "text": "Qual è la peggior scusa che hai sentito usare da un amico?"
+  },
+  {
+    "id": "sda-0099",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più stupida che hai fatto per prepararti a un primo appuntamento?"
+  },
+  {
+    "id": "sda-0100",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti si farebbe cacciare da un torneo per aver insultato le regole?"
+  },
+  {
+    "id": "sda-0101",
+    "category": "assurde",
+    "text": "Quale dei presenti sarebbe il più credibile come finto milionario?"
+  },
+  {
+    "id": "sda-0102",
+    "category": "tra-amici",
+    "text": "Quale dei presenti è più pericoloso quando dice «Raga, ho un'idea»?"
+  },
+  {
+    "id": "sda-0103",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti metteresti a gestire il barbecue, se volessi rischiare?"
+  },
+  {
+    "id": "sda-0104",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti avrebbe più probabilità di essere riconosciuto in discoteca per una figuraccia?"
+  },
+  {
+    "id": "sda-0105",
+    "category": "figuracce",
+    "text": "Qual è la cosa più scema che hai fatto dopo aver detto «Guardate e imparate»?"
+  },
+  {
+    "id": "sda-0106",
+    "category": "figuracce",
+    "text": "Qual è stata la peggior volta in cui hai sbagliato persona?"
+  },
+  {
+    "id": "sda-0107",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe finire in televisione perché ha insultato un distributore automatico?"
+  },
+  {
+    "id": "sda-0108",
+    "category": "gli-sbandati",
+    "text": "Qual è la più grande cazzata che hai fatto perché qualcuno ti piaceva?"
+  },
+  {
+    "id": "sda-0109",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti ordinerebbe il piatto più costoso e poi direbbe «Dividiamo»?"
+  },
+  {
+    "id": "sda-0110",
+    "category": "tra-amici",
+    "text": "Quale amico ti farebbe vergognare di più durante un colloquio di lavoro?"
+  },
+  {
+    "id": "sda-0111",
+    "category": "assurde",
+    "text": "Se dovessi scegliere un oggetto da lasciare agli amici nel testamento, quale sarebbe il più assurdo?"
+  },
+  {
+    "id": "sda-0112",
+    "category": "tra-amici",
+    "text": "Quale amico faresti parlare coi tuoi genitori dopo aver combinato un casino?"
+  },
+  {
+    "id": "sda-0113",
+    "category": "figuracce",
+    "text": "Qual è la cosa più inutile che hai comprato convinto fosse un affare?"
+  },
+  {
+    "id": "sda-0114",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti farebbe fallire un'organizzazione di gruppo dimenticando di rispondere?"
+  },
+  {
+    "id": "sda-0115",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più stupida che hai fatto per far ingelosire qualcuno?"
+  },
+  {
+    "id": "sda-0116",
+    "category": "figuracce",
+    "text": "Qual è la figuraccia più recente che hai fatto al ristorante?"
+  },
+  {
+    "id": "sda-0117",
+    "category": "serate-disastri",
+    "text": "Qual è il peggior cibo che hai mangiato per non sprecarlo?"
+  },
+  {
+    "id": "sda-0118",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti direbbe «Non sono ubriaco» prima di rovesciare qualcosa?"
+  },
+  {
+    "id": "sda-0119",
+    "category": "assurde",
+    "text": "Se il tuo frigorifero potesse denunciarti, di cosa ti accuserebbe?"
+  },
+  {
+    "id": "sda-0120",
+    "category": "tra-amici",
+    "text": "Quale amico sarebbe il primo a insultarti se diventassi famoso?"
+  },
+  {
+    "id": "sda-0121",
+    "category": "assurde",
+    "text": "Quale dei presenti si prenderebbe sul serio dopo aver ricevuto due like da un influencer?"
+  },
+  {
+    "id": "sda-0122",
+    "category": "figuracce",
+    "text": "Qual è la scusa più ridicola che hai inventato per non andare da qualche parte?"
+  },
+  {
+    "id": "sda-0123",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa che mangi di nascosto mentre tutti pensano che sei a dieta?"
+  },
+  {
+    "id": "sda-0124",
+    "category": "tra-amici",
+    "text": "Quale dei presenti chiameresti se ti servissero 100 euro senza fare domande?"
+  },
+  {
+    "id": "sda-0125",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti consiglieresti a una ragazza se volessi farla scappare?"
+  },
+  {
+    "id": "sda-0126",
+    "category": "serate-disastri",
+    "text": "Qual è l'ultima serata in cui hai detto «Basta, non esco più»?"
+  },
+  {
+    "id": "sda-0127",
+    "category": "assurde",
+    "text": "Se potessi fare una sola domanda al te stesso di dieci anni fa, quale cazzata gli chiederesti?"
+  },
+  {
+    "id": "sda-0128",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti potrebbe farsi bloccare dopo un singolo vocale?"
+  },
+  {
+    "id": "sda-0129",
+    "category": "tra-amici",
+    "text": "Quale dei presenti ti farebbe fare più tardi a un appuntamento importante?"
+  },
+  {
+    "id": "sda-0130",
+    "category": "figuracce",
+    "text": "Qual è l'ultima cosa che hai rotto e hai fatto finta di niente?"
+  },
+  {
+    "id": "sda-0131",
+    "category": "figuracce",
+    "text": "Qual è stata la tua peggiore esperienza dal parrucchiere?"
+  },
+  {
+    "id": "sda-0132",
+    "category": "tra-amici",
+    "text": "Quale dei presenti farebbe il peggior discorso al tuo matrimonio?"
+  },
+  {
+    "id": "sda-0133",
+    "category": "assurde",
+    "text": "Quale dei presenti farebbe la peggiore guida turistica della propria città?"
+  },
+  {
+    "id": "sda-0134",
+    "category": "gli-sbandati",
+    "text": "Qual è il soprannome peggiore che hai dato a una persona che ti piaceva?"
+  },
+  {
+    "id": "sda-0135",
+    "category": "serate-disastri",
+    "text": "Qual è la prima cosa che fai quando torni a casa alle quattro?"
+  },
+  {
+    "id": "sda-0136",
+    "category": "serate-disastri",
+    "text": "Qual è l'ultima volta che hai pagato troppo per una stronzata?"
+  },
+  {
+    "id": "sda-0137",
+    "category": "figuracce",
+    "text": "Qual è la cosa che dici sempre quando devi giustificare un tuo ritardo?"
+  },
+  {
+    "id": "sda-0138",
+    "category": "gli-sbandati",
+    "text": "Qual è il tuo peggior messaggio mandato a una persona che ti piaceva?"
+  },
+  {
+    "id": "sda-0139",
+    "category": "assurde",
+    "text": "Se potessi togliere per sempre una frase dal vocabolario degli amici, quale elimineresti?"
+  },
+  {
+    "id": "sda-0140",
+    "category": "tra-amici",
+    "text": "Quale dei presenti potrebbe farti ridere durante un funerale soltanto guardandoti?"
+  },
+  {
+    "id": "sda-0141",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti potrebbe restare fidanzato per un mese senza dirlo agli amici?"
+  },
+  {
+    "id": "sda-0142",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe diventare famoso per aver fatto una figuraccia in diretta?"
+  },
+  {
+    "id": "sda-0143",
+    "category": "figuracce",
+    "text": "Qual è la bugia più ridicola che hai raccontato ai tuoi genitori?"
+  },
+  {
+    "id": "sda-0144",
+    "category": "tra-amici",
+    "text": "Quale dei presenti riuscirebbe a organizzarti la peggior festa a sorpresa?"
+  },
+  {
+    "id": "sda-0145",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti rovina più spesso la scelta del ristorante?"
+  },
+  {
+    "id": "sda-0146",
+    "category": "tra-amici",
+    "text": "Quale dei presenti è più bravo a dire «Te l'avevo detto» dopo che è successo il danno?"
+  },
+  {
+    "id": "sda-0147",
+    "category": "figuracce",
+    "text": "Qual è la cosa più stupida che hai detto in una riunione seria?"
+  },
+  {
+    "id": "sda-0148",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti è più capace di farsi convincere a ordinare un altro giro di pizza?"
+  },
+  {
+    "id": "sda-0149",
+    "category": "assurde",
+    "text": "Quale dei presenti sarebbe il peggior presidente della Repubblica per una giornata?"
+  },
+  {
+    "id": "sda-0150",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più imbarazzante che potrebbero trovare nel tuo profilo di incontri?"
+  },
+  {
+    "id": "sda-0151",
+    "category": "tra-amici",
+    "text": "Quale amico sarebbe il peggiore a organizzare una grigliata?"
+  },
+  {
+    "id": "sda-0152",
+    "category": "assurde",
+    "text": "Se fossi un prodotto al supermercato, quale avvertenza avresti sull'etichetta?"
+  },
+  {
+    "id": "sda-0153",
+    "category": "gli-sbandati",
+    "text": "Qual è la volta in cui hai capito troppo tardi che qualcuno ti stava prendendo in giro mentre flirtavi?"
+  },
+  {
+    "id": "sda-0154",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti potrebbe farsi fregare al mercatino da un venditore di pentole?"
+  },
+  {
+    "id": "sda-0155",
+    "category": "figuracce",
+    "text": "Qual è la cosa che tua madre racconta sempre per metterti in imbarazzo?"
+  },
+  {
+    "id": "sda-0156",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe diventare un meme senza nemmeno accorgersene?"
+  },
+  {
+    "id": "sda-0157",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti saprebbe rovinarti un appuntamento con una frase sola?"
+  },
+  {
+    "id": "sda-0158",
+    "category": "serate-disastri",
+    "text": "Qual è il posto in cui non torneresti neanche se offrissero la cena?"
+  },
+  {
+    "id": "sda-0159",
+    "category": "tra-amici",
+    "text": "Quale dei presenti sceglieresti per cucinare la cena a tutti e sei?"
+  },
+  {
+    "id": "sda-0160",
+    "category": "figuracce",
+    "text": "Qual è la parola che hai pronunciato male per anni senza saperlo?"
+  },
+  {
+    "id": "sda-0161",
+    "category": "figuracce",
+    "text": "Qual è la peggior foto che qualcuno potrebbe pubblicare di te?"
+  },
+  {
+    "id": "sda-0162",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe farsi assumere a caso facendo finta di essere uno dello staff?"
+  },
+  {
+    "id": "sda-0163",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti sceglieresti per accompagnarti a un concerto che non conosce?"
+  },
+  {
+    "id": "sda-0164",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti andrebbe in crisi se gli chiedessero di organizzare un appuntamento romantico?"
+  },
+  {
+    "id": "sda-0165",
+    "category": "tra-amici",
+    "text": "Quale dei presenti è capace di raccontare la stessa storia in cinque versioni diverse?"
+  },
+  {
+    "id": "sda-0166",
+    "category": "assurde",
+    "text": "Se dovessi vendere la tua macchina con uno slogan sincero, quale useresti?"
+  },
+  {
+    "id": "sda-0167",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa che ti manda più in bestia quando giochi a carte?"
+  },
+  {
+    "id": "sda-0168",
+    "category": "tra-amici",
+    "text": "Quale amico sceglieresti per tenere i soldi della vacanza?"
+  },
+  {
+    "id": "sda-0169",
+    "category": "gli-sbandati",
+    "text": "Qual è il tuo peggior difetto quando hai bevuto un paio di birre?"
+  },
+  {
+    "id": "sda-0170",
+    "category": "figuracce",
+    "text": "Qual è il vestito più brutto che hai indossato per scelta tua?"
+  },
+  {
+    "id": "sda-0171",
+    "category": "tra-amici",
+    "text": "Quale amico saprebbe inventarti la scusa migliore per non uscire?"
+  },
+  {
+    "id": "sda-0172",
+    "category": "figuracce",
+    "text": "Qual è il tuo gesto più imbarazzante quando cerchi di fare colpo?"
+  },
+  {
+    "id": "sda-0173",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti metteresti a contrattare il prezzo di un oggetto usato?"
+  },
+  {
+    "id": "sda-0174",
+    "category": "assurde",
+    "text": "Se dovessi vivere un mese con un soprannome scelto da tua nonna, quale temeresti?"
+  },
+  {
+    "id": "sda-0175",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più patetica che hai fatto per attirare l'attenzione di una persona?"
+  },
+  {
+    "id": "sda-0176",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti organizzerebbe un viaggio senza controllare i documenti?"
+  },
+  {
+    "id": "sda-0177",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti eviteresti come wingman durante una serata?"
+  },
+  {
+    "id": "sda-0178",
+    "category": "tra-amici",
+    "text": "Quale amico inviteresti a vivere con te per un mese senza impazzire?"
+  },
+  {
+    "id": "sda-0179",
+    "category": "assurde",
+    "text": "Quale dei presenti sarebbe il peggior presentatore di un programma per bambini?"
+  },
+  {
+    "id": "sda-0180",
+    "category": "figuracce",
+    "text": "Qual è stata la tua peggiore figura di merda al telefono?"
+  },
+  {
+    "id": "sda-0181",
+    "category": "figuracce",
+    "text": "Qual è il video di te che vorresti cancellare dalla faccia della Terra?"
+  },
+  {
+    "id": "sda-0182",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti sarebbe capace di raccontare una scopata per tre anni?"
+  },
+  {
+    "id": "sda-0183",
+    "category": "tra-amici",
+    "text": "Quale amico sceglierebbe il posto peggiore per una vacanza di gruppo?"
+  },
+  {
+    "id": "sda-0184",
+    "category": "serate-disastri",
+    "text": "Qual è la spesa più stupida che hai fatto durante una vacanza?"
+  },
+  {
+    "id": "sda-0185",
+    "category": "assurde",
+    "text": "Se dovessi aprire un negozio che vende solo una tua abilità inutile, cosa venderesti?"
+  },
+  {
+    "id": "sda-0186",
+    "category": "gli-sbandati",
+    "text": "Qual è il peggior palo che hai preso?"
+  },
+  {
+    "id": "sda-0187",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti sarebbe il primo ad addormentarsi durante un film horror?"
+  },
+  {
+    "id": "sda-0188",
+    "category": "figuracce",
+    "text": "Qual è la frase più imbarazzante che ti è uscita davanti a uno sconosciuto?"
+  },
+  {
+    "id": "sda-0189",
+    "category": "tra-amici",
+    "text": "Quale dei presenti lasceresti da solo con il tuo telefono sbloccato?"
+  },
+  {
+    "id": "sda-0190",
+    "category": "assurde",
+    "text": "Quale dei presenti potrebbe perdere a briscola contro una nonna e chiedere la rivincita?"
+  },
+  {
+    "id": "sda-0191",
+    "category": "gli-sbandati",
+    "text": "Qual è la scusa peggiore che hai usato per evitare un appuntamento?"
+  },
+  {
+    "id": "sda-0192",
+    "category": "assurde",
+    "text": "Se il tuo cervello avesse un messaggio di errore, cosa ci sarebbe scritto?"
+  },
+  {
+    "id": "sda-0193",
+    "category": "tra-amici",
+    "text": "Quale dei presenti sarebbe il primo a venderti per una pizza?"
+  },
+  {
+    "id": "sda-0194",
+    "category": "figuracce",
+    "text": "Qual è il soprannome che non vorresti far conoscere ai colleghi?"
+  },
+  {
+    "id": "sda-0195",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa per cui sei più tirchio quando esci?"
+  },
+  {
+    "id": "sda-0196",
+    "category": "figuracce",
+    "text": "Qual è il momento in cui hai riso senza poterlo fare?"
+  },
+  {
+    "id": "sda-0197",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti sarebbe più insopportabile dopo aver rimorchiato?"
+  },
+  {
+    "id": "sda-0198",
+    "category": "assurde",
+    "text": "Quale dei presenti riuscirebbe a litigare con un assistente vocale?"
+  },
+  {
+    "id": "sda-0199",
+    "category": "tra-amici",
+    "text": "Quale amico porteresti con te a comprare una macchina usata?"
+  },
+  {
+    "id": "sda-0200",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti sarebbe l'ultimo ad accorgersi di essere nel locale sbagliato?"
+  },
+  {
+    "id": "sda-0201",
+    "category": "figuracce",
+    "text": "Qual è il posto peggiore in cui ti sei addormentato?"
+  },
+  {
+    "id": "sda-0202",
+    "category": "tra-amici",
+    "text": "Quale dei presenti sarebbe il primo che licenzieresti se apriste un'azienda?"
+  },
+  {
+    "id": "sda-0203",
+    "category": "assurde",
+    "text": "Se fossi costretto a fare il testimonial di qualcosa di imbarazzante, cosa sceglieresti?"
+  },
+  {
+    "id": "sda-0204",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti si perderebbe andando dal parcheggio al locale?"
+  },
+  {
+    "id": "sda-0205",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti pensi sia più negato a capire quando qualcuno ci sta provando?"
+  },
+  {
+    "id": "sda-0206",
+    "category": "assurde",
+    "text": "Quale dei presenti avrebbe più possibilità di essere nominato «cliente peggiore dell'anno» da un barista?"
+  },
+  {
+    "id": "sda-0207",
+    "category": "figuracce",
+    "text": "Qual è l'errore più stupido che hai fatto al lavoro o a scuola?"
+  },
+  {
+    "id": "sda-0208",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa che ti dà più fastidio quando qualcuno dorme a casa tua?"
+  },
+  {
+    "id": "sda-0209",
+    "category": "tra-amici",
+    "text": "Quale amico vorresti come compagno a un quiz televisivo?"
+  },
+  {
+    "id": "sda-0210",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti diventerebbe un filosofo dell'amore dopo due cocktail?"
+  },
+  {
+    "id": "sda-0211",
+    "category": "assurde",
+    "text": "Quale dei presenti riuscirebbe a trasformare una gita al supermercato in una storia incredibile?"
+  },
+  {
+    "id": "sda-0212",
+    "category": "tra-amici",
+    "text": "Quale dei presenti porteresti a una cena importante per evitare figuracce?"
+  },
+  {
+    "id": "sda-0213",
+    "category": "figuracce",
+    "text": "Qual è l'ultima cosa che hai finto di capire per non fare una figura di merda?"
+  },
+  {
+    "id": "sda-0214",
+    "category": "serate-disastri",
+    "text": "Qual è l'ultimo motivo ridicolo per cui una serata è saltata?"
+  },
+  {
+    "id": "sda-0215",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti sarebbe il più insistente nel chiedere «Allora, com'è andata?» dopo un appuntamento?"
+  },
+  {
+    "id": "sda-0216",
+    "category": "assurde",
+    "text": "Quale dei presenti manderebbe in fallimento una pizzeria gestendola da solo?"
+  },
+  {
+    "id": "sda-0217",
+    "category": "figuracce",
+    "text": "Qual è la foto della tua infanzia che non dovrebbe vedere nessuno?"
+  },
+  {
+    "id": "sda-0218",
+    "category": "gli-sbandati",
+    "text": "Qual è il tentativo più ridicolo che hai fatto per sembrare interessante?"
+  },
+  {
+    "id": "sda-0219",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti sarebbe il primo a dormire sul divano durante una festa?"
+  },
+  {
+    "id": "sda-0220",
+    "category": "tra-amici",
+    "text": "Quale dei presenti non lasceresti mai scegliere la musica in macchina?"
+  },
+  {
+    "id": "sda-0221",
+    "category": "gli-sbandati",
+    "text": "Qual è la cosa più triste che hai fatto dopo un «visualizzato»?"
+  },
+  {
+    "id": "sda-0222",
+    "category": "serate-disastri",
+    "text": "Qual è il gioco in cui non sopporti assolutamente di perdere?"
+  },
+  {
+    "id": "sda-0223",
+    "category": "assurde",
+    "text": "Se dovessi scegliere una frase da incidere sulla tua lapide per far ridere gli amici, quale sarebbe?"
+  },
+  {
+    "id": "sda-0224",
+    "category": "tra-amici",
+    "text": "Quale dei presenti ti farebbe sembrare intelligente per confronto durante una cena?"
+  },
+  {
+    "id": "sda-0225",
+    "category": "figuracce",
+    "text": "Qual è la figuraccia che ti hanno fatto fare i tuoi amici di proposito?"
+  },
+  {
+    "id": "sda-0226",
+    "category": "figuracce",
+    "text": "Qual è l'ultima volta che hai fatto il figo e ti è andata malissimo?"
+  },
+  {
+    "id": "sda-0227",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti riuscirebbe a perdere un treno pur essendo già in stazione?"
+  },
+  {
+    "id": "sda-0228",
+    "category": "gli-sbandati",
+    "text": "Qual è il messaggio romantico più cringe che hai scritto?"
+  },
+  {
+    "id": "sda-0229",
+    "category": "assurde",
+    "text": "Se dovessi scegliere una canzone come suoneria per tua madre, quale la farebbe incazzare di più?"
+  },
+  {
+    "id": "sda-0230",
+    "category": "tra-amici",
+    "text": "Quale amico sarebbe il peggiore con cui dividere una stanza in vacanza?"
+  },
+  {
+    "id": "sda-0231",
+    "category": "tra-amici",
+    "text": "Quale amico ti farebbe sembrare un santo se tua madre sentisse come parla?"
+  },
+  {
+    "id": "sda-0232",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa più disgustosa che hai trovato in una casa dopo una festa?"
+  },
+  {
+    "id": "sda-0233",
+    "category": "figuracce",
+    "text": "Qual è la peggiore frase che hai detto per rompere un silenzio imbarazzante?"
+  },
+  {
+    "id": "sda-0234",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti non vorresti incontrare durante un primo appuntamento?"
+  },
+  {
+    "id": "sda-0235",
+    "category": "assurde",
+    "text": "Quale dei presenti sarebbe capace di organizzare un funerale per una pianta secca?"
+  },
+  {
+    "id": "sda-0236",
+    "category": "assurde",
+    "text": "Quale dei presenti si farebbe fregare da un bambino a una bancarella?"
+  },
+  {
+    "id": "sda-0237",
+    "category": "gli-sbandati",
+    "text": "Qual è la peggiore conversazione di rimorchio che hai avuto?"
+  },
+  {
+    "id": "sda-0238",
+    "category": "figuracce",
+    "text": "Qual è la cosa più ridicola che hai cercato su Google nell'ultimo mese?"
+  },
+  {
+    "id": "sda-0239",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti potrebbe mangiare da solo il cibo destinato a tutti?"
+  },
+  {
+    "id": "sda-0240",
+    "category": "tra-amici",
+    "text": "Quale amico riuscirebbe a rovinare un segreto raccontandolo «solo a una persona»?"
+  },
+  {
+    "id": "sda-0241",
+    "category": "gli-sbandati",
+    "text": "Qual è la frase che non vorresti mai sentirti dire dopo un bacio?"
+  },
+  {
+    "id": "sda-0242",
+    "category": "assurde",
+    "text": "Se i tuoi amici potessero scrivere una recensione di te, quale sarebbe il voto medio?"
+  },
+  {
+    "id": "sda-0243",
+    "category": "serate-disastri",
+    "text": "Qual è la cosa più stupida per cui hai discusso durante una partita?"
+  },
+  {
+    "id": "sda-0244",
+    "category": "tra-amici",
+    "text": "Quale dei presenti potrebbe convincerti a fare una cazzata anche se sai già che finirà male?"
+  },
+  {
+    "id": "sda-0245",
+    "category": "figuracce",
+    "text": "Qual è stata la tua peggiore esperienza con un bagno pubblico?"
+  },
+  {
+    "id": "sda-0246",
+    "category": "assurde",
+    "text": "Se dovessi farti tatuare una sola parola ridicola sulla fronte, quale sceglieresti?"
+  },
+  {
+    "id": "sda-0247",
+    "category": "figuracce",
+    "text": "Qual è la peggiore bugia che hai detto per sembrare esperto?"
+  },
+  {
+    "id": "sda-0248",
+    "category": "tra-amici",
+    "text": "Quale dei presenti chiameresti per venirti a prendere alle quattro del mattino?"
+  },
+  {
+    "id": "sda-0249",
+    "category": "gli-sbandati",
+    "text": "Quale dei presenti non vorresti mai incaricare di portare da bere a un appuntamento?"
+  },
+  {
+    "id": "sda-0250",
+    "category": "serate-disastri",
+    "text": "Quale dei presenti sarebbe capace di finire tutti gli snack prima dell'inizio del film?"
+  }
+]
